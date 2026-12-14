@@ -131,10 +131,10 @@ This project's code calls several models with their own terms. N-ATLaS is built 
 
 Built during the **NCAIR** internship by:
 
-- David Adeyemi
+- Michael Kennedy(MK-53)
 - King Akara-Nwaogu
 - Dumtochukwu Nwogwugwu
-- Micheal Kennedy
+- David Adeyemi
 - Abdulhafiz Danladi
 - Jesse Dakwat
 
