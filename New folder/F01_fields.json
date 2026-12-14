@@ -1,0 +1,637 @@
+{
+  "form": {
+    "source_file": "samples\\real\\F01.pdf",
+    "pdf_kind": "flat_text",
+    "pages": [
+      {
+        "page": 1,
+        "dpi": 200,
+        "width_px": 1267,
+        "height_px": 1667,
+        "width_pt": 456.0,
+        "height_pt": 600.0,
+        "rotation": 0,
+        "widgets": 0,
+        "word_source": "pdf_text+ocr_images",
+        "kind": "flat_text"
+      },
+      {
+        "page": 2,
+        "dpi": 200,
+        "width_px": 1267,
+        "height_px": 1667,
+        "width_pt": 456.0,
+        "height_pt": 600.0,
+        "rotation": 0,
+        "widgets": 0,
+        "word_source": "pdf_text",
+        "kind": "flat_text"
+      }
+    ],
+    "method": "layoutlm",
+    "notes": [
+      "p1 'Card Type' is not a field: its answer is printed text ('MasterCard Dollar').",
+      "p1 'PIN Type' is not a field: its answer is printed text ('MasterCard Dollar')."
+    ]
+  },
+  "sections": [],
+  "fields": [
+    {
+      "id": "card_pin_release_form",
+      "label": "Card/PIN Release Form",
+      "label_box": [
+        104,
+        119,
+        516,
+        158
+      ],
+      "answer_box": [
+        1110,
+        110,
+        1146,
+        146
+      ],
+      "type": "yes_no",
+      "source": "layoutlm",
+      "confidence": 0.984,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "checkboxes",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "card_pin_release_form"
+    },
+    {
+      "id": "date",
+      "label": "Date",
+      "label_box": [
+        100,
+        292,
+        162,
+        320
+      ],
+      "answer_box": [
+        186,
+        272,
+        1071,
+        314
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "checkboxes",
+      "options": [
+        "BVN:"
+      ],
+      "option_boxes": [
+        [
+          471,
+          272,
+          506,
+          307
+        ]
+      ],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "date"
+    },
+    {
+      "id": "day_month",
+      "label": "Day Month",
+      "label_box": [
+        201,
+        312,
+        361,
+        340
+      ],
+      "answer_box": [
+        201,
+        348,
+        399,
+        383
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "empty_below",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "day_month"
+    },
+    {
+      "id": "year",
+      "label": "Year",
+      "label_box": [
+        408,
+        312,
+        466,
+        340
+      ],
+      "answer_box": [
+        474,
+        312,
+        1158,
+        340
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "empty_right",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "year"
+    },
+    {
+      "id": "customer_details",
+      "label": "Customer Details",
+      "label_box": [
+        100,
+        392,
+        319,
+        420
+      ],
+      "answer_box": [
+        442,
+        379,
+        480,
+        415
+      ],
+      "type": "yes_no",
+      "source": "layoutlm",
+      "confidence": 0.97,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "checkboxes",
+      "options": [
+        "Please tick required section as appropriate"
+      ],
+      "option_boxes": [
+        [
+          442,
+          379,
+          480,
+          415
+        ]
+      ],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "customer_details"
+    },
+    {
+      "id": "account_no",
+      "label": "Account No.",
+      "label_box": [
+        100,
+        492,
+        267,
+        520
+      ],
+      "answer_box": [
+        270,
+        467,
+        682,
+        508
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "checkboxes",
+      "options": [
+        "Releasing Branch:"
+      ],
+      "option_boxes": [
+        [
+          641,
+          468,
+          682,
+          508
+        ]
+      ],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "account_no"
+    },
+    {
+      "id": "account_name",
+      "label": "Account Name",
+      "label_box": [
+        100,
+        559,
+        298,
+        587
+      ],
+      "answer_box": [
+        311,
+        537,
+        1169,
+        571
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.999,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "account_name"
+    },
+    {
+      "id": "proxy_details_for",
+      "label": "Proxy Details (For",
+      "label_box": [
+        100,
+        809,
+        325,
+        837
+      ],
+      "answer_box": [
+        325,
+        779,
+        385,
+        813
+      ],
+      "type": "yes_no",
+      "source": "layoutlm",
+      "confidence": 0.889,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [
+        "Please tick required section as appropriate"
+      ],
+      "option_boxes": [
+        [
+          620,
+          797,
+          659,
+          833
+        ]
+      ],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "proxy_details_for"
+    },
+    {
+      "id": "proxy_name",
+      "label": "Proxy Name",
+      "label_box": [
+        100,
+        942,
+        262,
+        970
+      ],
+      "answer_box": [
+        265,
+        949,
+        742,
+        983
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "proxy_name"
+    },
+    {
+      "id": "phone_no",
+      "label": "Phone No.",
+      "label_box": [
+        100,
+        1009,
+        250,
+        1037
+      ],
+      "answer_box": [
+        267,
+        983,
+        738,
+        1024
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.993,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "checkboxes",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "phone_no"
+    },
+    {
+      "id": "declaration",
+      "label": "Declaration",
+      "label_box": [
+        100,
+        1081,
+        258,
+        1109
+      ],
+      "answer_box": [
+        266,
+        1081,
+        1158,
+        1109
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.982,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "empty_right",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "declaration"
+    },
+    {
+      "id": "authorized_signatory",
+      "label": "Authorized Signatory",
+      "label_box": [
+        200,
+        1420,
+        478,
+        1448
+      ],
+      "answer_box": [
+        100,
+        1376,
+        533,
+        1410
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "line_above",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "authorized_signatory"
+    },
+    {
+      "id": "authorized_signatory_2",
+      "label": "Authorized Signatory",
+      "label_box": [
+        800,
+        1420,
+        1078,
+        1448
+      ],
+      "answer_box": [
+        724,
+        1377,
+        1169,
+        1411
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.996,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "line_above",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "authorized_signatory_2"
+    },
+    {
+      "id": "cis",
+      "label": "CIS",
+      "label_box": [
+        106,
+        227,
+        152,
+        255
+      ],
+      "answer_box": [
+        154,
+        211,
+        598,
+        245
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.993,
+      "needs_review": false,
+      "page": 2,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "cis"
+    },
+    {
+      "id": "ops_head",
+      "label": "OPS Head",
+      "label_box": [
+        637,
+        227,
+        771,
+        255
+      ],
+      "answer_box": [
+        789,
+        211,
+        1164,
+        245
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.993,
+      "needs_review": false,
+      "page": 2,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "ops_head"
+    },
+    {
+      "id": "name_signature_date",
+      "label": "Name/Signature/Date",
+      "label_box": [
+        252,
+        260,
+        530,
+        288
+      ],
+      "answer_box": [
+        154,
+        211,
+        598,
+        245
+      ],
+      "type": "date",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": true,
+      "page": 2,
+      "answer_method": "line_above",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "name_signature_date"
+    },
+    {
+      "id": "name_signature_date_2",
+      "label": "Name/Signature/Date",
+      "label_box": [
+        829,
+        260,
+        1107,
+        288
+      ],
+      "answer_box": [
+        789,
+        211,
+        1164,
+        245
+      ],
+      "type": "date",
+      "source": "layoutlm",
+      "confidence": 0.996,
+      "needs_review": true,
+      "page": 2,
+      "answer_method": "line_above",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": null,
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "name_signature_date_2"
+    }
+  ]
+}

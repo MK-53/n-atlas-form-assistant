@@ -1,0 +1,11 @@
+{
+ "about": "The real forms scored against layout_key.csv (the QA log's Ground truth tab). pages = the pages scored, from the QA Decisions tab (D-09: F03 page 3 left out; D-13: F04 page 1 only; D-14: F06 all pages). The PDFs and their saved words are looked for in --forms-dir (default 'New folder').",
+ "forms": {
+  "F01": {"file": "F01.pdf", "pages": null},
+  "F02": {"file": "F02.pdf", "pages": null},
+  "F03": {"file": "F03.pdf", "pages": [1, 2]},
+  "F04": {"file": "F04.pdf", "pages": [1]},
+  "F05": {"file": "F05.pdf", "pages": null},
+  "F06": {"file": "F06.pdf", "pages": null}
+ }
+}

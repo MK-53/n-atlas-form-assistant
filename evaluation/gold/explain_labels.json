@@ -1,0 +1,415 @@
+{
+ "about": "Human verdicts on exact translated text. A verdict applies wherever the same English and the same translation appear again (any form, any version), and to nothing else. An option row with \"field\" counts only in a field with that English label (Single -> Daya is wrong for marital status, not necessarily for type of birth). part = label, option or explanation. verdict = correct, awkward or wrong. Add rows from each new review (scripts/import_review.py output) and say who judged.",
+ "labels": [
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Full Name",
+   "text": "Cikakken Suna",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Full Name",
+   "text": "Rubuta cikakken sunan ku a nan.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Residential Address",
+   "text": "Adireshin Gida",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Residential Address",
+   "text": "Rubuta adireshin da kake zaune a ciki.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Ward/Village/Town",
+   "text": "Ward/Village/Town",
+   "verdict": "wrong",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Ward/Village/Town",
+   "text": "Unguwa/Kauye/Gari",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form): her correction"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Local Government Area",
+   "text": "Yankin Gudanarwa na Gida",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Local Government Area",
+   "text": "Wannan filin yana buƙatar ku bayyana yankin gudanarwa na gida inda kuke son yin rajista. Misali, \"Yankin Gudanarwa na Gida\" yana nufin yankin da gwamnati ta gida ke gudanarwa.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "State",
+   "text": "Jihar",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "State",
+   "text": "Rubuta sunan jihar da kake ciki. Misali, \"Lagos\" idan kana zaune a Legas.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "E-mail",
+   "text": "Imel",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "E-mail",
+   "text": "Don Allah a shigar da adireshin imel ɗinku na musamman.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Date of Birth",
+   "text": "Ranar Haihuwa",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Date of Birth",
+   "text": "Don Allah a ba da ranar haihuwarku a cikin tsarin YYYY-MM-DD.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Telephone",
+   "text": "Lambar Waya",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Telephone",
+   "text": "Don Allah a rubuta lambar wayarka a cikin wannan filin.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Agric. Business/Farm Address",
+   "text": "Adireshin Kasuwancin Noma/Farm",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Agric. Business/Farm Address",
+   "text": "Rubuta adireshin kasuwancin noma ko gonar da kuke da ita.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Major Commodity Association",
+   "text": "Babban Kungiyar Kayayyakin Kayayyaki",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Major Commodity Association",
+   "text": "Wannan filin yana neman bayanin kungiyar da ke da alaka da babban kasuwanci. Rubuta sunan kungiyar, cibiyar kasuwanci, ko kowace kungiyar da ta shafi kasuwanci.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Other Commodity Association",
+   "text": "Sauran Kungiyoyin Kayayyakin",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Other Commodity Association",
+   "text": "Wannan filin yana neman bayani game da kowace kungiyar da ke da alaka da kayayyaki banda wadanda aka ambata a baya.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "How Long",
+   "text": "Yawan Lokaci",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "How Long",
+   "text": "Don Allah a ba da tsawon lokacin ku a matsayin shekaru, watanni, da kwanaki.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Registration No.",
+   "text": "Rajistar No.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Registration No.",
+   "text": "Shigar da lambar rajista ta musamman da aka ba ku don zama mamba.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Rank in the Association",
+   "text": "Matsayin a cikin Kungiyar",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Rank in the Association",
+   "text": "Rubuta matsayin ku a cikin kungiyar. Idan ba ku da tabbacin matsayin ku, rubuta abin da aka ba ku.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)",
+   "text": "Shin kai mai samar da sabis ne (Mai shigo da noma, dillali, mai sarrafa, mai tallatawa, na sauran (Bayyana))",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)",
+   "text": "Wannan filin yana tambayar ko kai mai samar da sabis ne a fannin noma. Idan kai mai samar da sabis ne, ka lissafa fannin aikinka. Idan ba ka ba, kar ka rubuta komai.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Size of Farm(s) /Agric. Business",
+   "text": "Girman Gona(s) / Kasuwancin Agric.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Size of Farm(s) /Agric. Business",
+   "text": "Wannan filin yana tambayar ku don ku bayyana girman gonakin ku ko kasuwancin da suka shafi noma. Idan kuna da gonaki da yawa, ku lissafa jimillar filin duk gonakin. Idan kuna da kasuwancin noma, ku bayyana girman kasuwancin.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Type / Livestock",
+   "text": "Nau'in / Dabbobi",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Type / Livestock",
+   "text": "Rubuta nau'in ko dabbobin da kuke so. Idan ba ku da takamaiman, rubuta duk wani nau'in ko dabbobi da kuke sha'awar.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Bank Details",
+   "text": "Banki Bayani",
+   "verdict": "awkward",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Bank Details",
+   "text": "Bayanan banki",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form): her correction"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Input Uses - Types, Quantities and Sources",
+   "text": "Shigar Amfani - Nau'o'i, Yawa da Hanyoyin",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Input Uses - Types, Quantities and Sources",
+   "text": "Wannan filin yana tambayar ku don bayyana yadda kuke amfani da kayayyaki ko ayyuka a cikin aikinku. Ku bayyana nau'ikan, adadin, da inda kuka samo su.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Have you ever taken Insurance on your farm or Agric. Business",
+   "text": "Shin kun taba shigar da inshorar gonar ku ko kasuwancin noma?",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Have you ever taken Insurance on your farm or Agric. Business",
+   "text": "Amsa da \"Eh\" idan kun taba shigar da inshora, kuma \"A'a\" idan ba ku taba shigar da inshora ba.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Next of Kin",
+   "text": "Mafi kusa da dangi",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "explanation",
+   "english": "Next of Kin",
+   "text": "Wannan filin yana neman bayanin dangin ku mafi kusa, kamar sunansa, adireshinsa, da lambarsa.",
+   "verdict": "correct",
+   "source": "Maryam Bawa, review of AFAN Hausa v1 (2 Nov 2026; wording only, she did not see the form)"
+  },
+  {
+   "language": "hausa",
+   "part": "option",
+   "english": "Widowed",
+   "text": "Yaro",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker",
+   "field": "Marital Status"
+  },
+  {
+   "language": "hausa",
+   "part": "option",
+   "english": "Maternity Home",
+   "text": "Daki na Uwa",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Occupation",
+   "text": "Matsayin Uwa",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Occupation",
+   "text": "Matsayin Uba",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Ethnic Origin",
+   "text": "Asalin Jinsi",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Relationship to child",
+   "text": "Haɗin kai da yaro",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Name in Full (Surname First)",
+   "text": "Sunan Cikakken (Sunan Sunan)",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "label",
+   "english": "Full name (Surname First)",
+   "text": "Sunan Cikakken (Sunan Sunan)",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker"
+  },
+  {
+   "language": "hausa",
+   "part": "option",
+   "english": "Single",
+   "text": "Daya",
+   "verdict": "wrong",
+   "source": "project log, REPORT 5 Nov 2026 (back-translation check): judged wrong by the developer, not by a Hausa speaker",
+   "field": "Marital Status"
+  }
+ ]
+}

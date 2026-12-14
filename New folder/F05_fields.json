@@ -1,0 +1,469 @@
+{
+  "form": {
+    "source_file": "samples\\real\\F05.pdf",
+    "pdf_kind": "flat_text",
+    "pages": [
+      {
+        "page": 1,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 0,
+        "word_source": "pdf_text+ocr_images",
+        "kind": "flat_text"
+      }
+    ],
+    "method": "layoutlm",
+    "notes": [
+      "p1 'APPLICANT’S NAME' is not a field: its answer is printed text ('………………………..……………..……...SIGNATURE/DATE…………………………')."
+    ]
+  },
+  "sections": [
+    {
+      "id": "section_enlistment_into_the_nigeria_police_force",
+      "title": "ENLISTMENT INTO THE NIGERIA POLICE FORCE",
+      "box": [
+        326,
+        126,
+        1411,
+        176
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.944,
+      "needs_review": false
+    },
+    {
+      "id": "section_guarantor_s_form_2025_recruitment_exerci",
+      "title": "GUARANTOR’S FORM: 2025 RECRUITMENT EXERCISE",
+      "box": [
+        327,
+        212,
+        1407,
+        257
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.899,
+      "needs_review": false
+    },
+    {
+      "id": "section_study_carefully_before_filling_this_form",
+      "title": "STUDY CAREFULLY BEFORE FILLING THIS FORM",
+      "box": [
+        251,
+        364,
+        1242,
+        408
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.865,
+      "needs_review": false
+    },
+    {
+      "id": "section_applicant_s",
+      "title": "APPLICANT’S",
+      "box": [
+        1410,
+        410,
+        1555,
+        435
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.985,
+      "needs_review": true
+    },
+    {
+      "id": "section_of_home_address_and",
+      "title": "OF HOME ADDRESS AND",
+      "box": [
+        159,
+        1008,
+        1338,
+        1109
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.769,
+      "needs_review": true
+    },
+    {
+      "id": "section_guarantor_s",
+      "title": "GUARANTOR’S",
+      "box": [
+        1395,
+        1046,
+        1555,
+        1071
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.991,
+      "needs_review": true
+    },
+    {
+      "id": "section_who_is_being_considered_for_recruitment",
+      "title": "WHO IS BEING CONSIDERED FOR RECRUITMENT INTO THE NIGERIA POLICE FORCE",
+      "box": [
+        159,
+        1255,
+        1572,
+        1294
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.756,
+      "needs_review": false
+    },
+    {
+      "id": "section_name_of_first_guarantor",
+      "title": "NAME OF FIRST GUARANTOR",
+      "box": [
+        159,
+        1316,
+        1580,
+        1355
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.897,
+      "needs_review": true
+    },
+    {
+      "id": "section_signature_phone_date",
+      "title": "SIGNATURE PHONE DATE",
+      "box": [
+        159,
+        1378,
+        1576,
+        1417
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "larger_text_no_drawn_area",
+      "confidence": 0.642,
+      "needs_review": true
+    },
+    {
+      "id": "section_i_of_home_address_and",
+      "title": "I OF HOME ADDRESS AND",
+      "box": [
+        159,
+        1532,
+        1338,
+        1632
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.993,
+      "needs_review": true
+    },
+    {
+      "id": "section_guarantor_s_2",
+      "title": "GUARANTOR’S",
+      "box": [
+        1395,
+        1570,
+        1555,
+        1595
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.85,
+      "needs_review": true
+    },
+    {
+      "id": "section_office_address",
+      "title": "OFFICE ADDRESS",
+      "box": [
+        159,
+        1655,
+        1338,
+        1694
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.994,
+      "needs_review": true
+    },
+    {
+      "id": "section_signature_phone_date_2",
+      "title": "SIGNATURE PHONE DATE",
+      "box": [
+        159,
+        1901,
+        1576,
+        1940
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "larger_text_no_drawn_area",
+      "confidence": 0.678,
+      "needs_review": true
+    },
+    {
+      "id": "section_applicant_s_name_signature_date",
+      "title": "APPLICANT’S NAME SIGNATURE/DATE",
+      "box": [
+        168,
+        2010,
+        1557,
+        2049
+      ],
+      "page": 1,
+      "source": "rules",
+      "reason": "caps_line",
+      "confidence": 0.5,
+      "needs_review": true
+    }
+  ],
+  "fields": [
+    {
+      "id": "ref_number",
+      "label": "REF NUMBER",
+      "label_box": [
+        1399,
+        705,
+        1567,
+        731
+      ],
+      "answer_box": [
+        1399,
+        739,
+        1588,
+        779
+      ],
+      "type": "number",
+      "source": "layoutlm",
+      "confidence": 0.996,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "empty_below",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_applicant_s",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "ref_number"
+    },
+    {
+      "id": "acceptable_guarantors_includes",
+      "label": "Acceptable Guarantors Includes",
+      "label_box": [
+        167,
+        751,
+        585,
+        779
+      ],
+      "answer_box": [
+        556,
+        816,
+        698,
+        844
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.969,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "layoutlm_answer",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_applicant_s",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "acceptable_guarantors_includes"
+    },
+    {
+      "id": "if_you_understand_the_important_informat",
+      "label": "IF YOU UNDERSTAND THE IMPORTANT INFORMATION ABOVE, PLEASE FILL ACCORDINGLY",
+      "label_box": [
+        235,
+        926,
+        1502,
+        957
+      ],
+      "answer_box": [
+        235,
+        891,
+        1505,
+        925
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.521,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "line_above",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_applicant_s",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "if_you_understand_the_important_informat"
+    },
+    {
+      "id": "stand_as_guarantor_for",
+      "label": "STAND AS GUARANTOR FOR",
+      "label_box": [
+        159,
+        1193,
+        1335,
+        1232
+      ],
+      "answer_box": [
+        1348,
+        1203,
+        1604,
+        1237
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.874,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_guarantor_s",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "stand_as_guarantor_for"
+    },
+    {
+      "id": "stand_as_guarantor_for_2",
+      "label": "STAND AS GUARANTOR FOR",
+      "label_box": [
+        159,
+        1716,
+        1334,
+        1755
+      ],
+      "answer_box": [
+        1348,
+        1728,
+        1603,
+        1762
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_office_address",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "stand_as_guarantor_for_2"
+    },
+    {
+      "id": "who_is_being_considered_for_recruitment_2",
+      "label": "WHO IS BEING CONSIDERED FOR RECRUITMENT INTO THE NIGERIA POLICE FORCE",
+      "label_box": [
+        159,
+        1778,
+        1572,
+        1817
+      ],
+      "answer_box": [
+        726,
+        1839,
+        1577,
+        1878
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.768,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "layoutlm_answer",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_office_address",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "who_is_being_considered_for_recruitment_2"
+    },
+    {
+      "id": "name_of_second_guarantor",
+      "label": "NAME OF SECOND GUARANTOR",
+      "label_box": [
+        159,
+        1839,
+        718,
+        1878
+      ],
+      "answer_box": [
+        726,
+        1839,
+        1577,
+        1878
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "layoutlm_answer",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_office_address",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "name_of_second_guarantor"
+    }
+  ]
+}

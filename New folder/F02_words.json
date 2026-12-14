@@ -1,0 +1,3146 @@
+[
+  {
+    "text": "BVN Linking/Correction Form",
+    "box": [
+      100,
+      129,
+      643,
+      168
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "BVN",
+        "box": [
+          100,
+          129,
+          178,
+          168
+        ]
+      },
+      {
+        "text": "Linking/Correction",
+        "box": [
+          189,
+          129,
+          528,
+          168
+        ]
+      },
+      {
+        "text": "Form",
+        "box": [
+          550,
+          129,
+          643,
+          168
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Date:",
+    "box": [
+      100,
+      220,
+      170,
+      248
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Date:",
+        "box": [
+          100,
+          220,
+          170,
+          248
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Day",
+    "box": [
+      226,
+      250,
+      276,
+      278
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Day",
+        "box": [
+          226,
+          250,
+          276,
+          278
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Month",
+    "box": [
+      306,
+      250,
+      394,
+      278
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Month",
+        "box": [
+          306,
+          250,
+          394,
+          278
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Year",
+    "box": [
+      464,
+      250,
+      522,
+      278
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Year",
+        "box": [
+          464,
+          250,
+          522,
+          278
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Guaranty Trust Bank Ltd",
+    "box": [
+      1365,
+      248,
+      1554,
+      264
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Guaranty",
+        "box": [
+          1365,
+          248,
+          1438,
+          264
+        ]
+      },
+      {
+        "text": "Trust",
+        "box": [
+          1442,
+          248,
+          1481,
+          264
+        ]
+      },
+      {
+        "text": "Bank",
+        "box": [
+          1485,
+          248,
+          1524,
+          264
+        ]
+      },
+      {
+        "text": "Ltd",
+        "box": [
+          1529,
+          248,
+          1554,
+          264
+        ]
+      }
+    ]
+  },
+  {
+    "text": "BVN:",
+    "box": [
+      100,
+      320,
+      163,
+      348
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "BVN:",
+        "box": [
+          100,
+          320,
+          163,
+          348
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Account No:",
+    "box": [
+      947,
+      320,
+      1106,
+      348
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Account",
+        "box": [
+          947,
+          320,
+          1053,
+          348
+        ]
+      },
+      {
+        "text": "No:",
+        "box": [
+          1061,
+          320,
+          1106,
+          348
+        ]
+      }
+    ]
+  },
+  {
+    "text": "BVN Linking - Please tick appropriate option",
+    "box": [
+      100,
+      387,
+      674,
+      418
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "BVN",
+        "box": [
+          100,
+          387,
+          156,
+          415
+        ]
+      },
+      {
+        "text": "Linking",
+        "box": [
+          163,
+          387,
+          259,
+          415
+        ]
+      },
+      {
+        "text": "-",
+        "box": [
+          267,
+          387,
+          276,
+          415
+        ]
+      },
+      {
+        "text": "Please",
+        "box": [
+          284,
+          390,
+          364,
+          418
+        ]
+      },
+      {
+        "text": "tick",
+        "box": [
+          372,
+          390,
+          418,
+          418
+        ]
+      },
+      {
+        "text": "appropriate",
+        "box": [
+          426,
+          390,
+          580,
+          418
+        ]
+      },
+      {
+        "text": "option",
+        "box": [
+          588,
+          390,
+          674,
+          418
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Agreement Clauses:",
+    "box": [
+      100,
+      454,
+      356,
+      482
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Agreement",
+        "box": [
+          100,
+          454,
+          247,
+          482
+        ]
+      },
+      {
+        "text": "Clauses:",
+        "box": [
+          254,
+          454,
+          356,
+          482
+        ]
+      }
+    ]
+  },
+  {
+    "text": "•",
+    "box": [
+      100,
+      487,
+      114,
+      515
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "•",
+        "box": [
+          100,
+          487,
+          114,
+          515
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I agree to submit my Biometric information to the bank as may be required for account opening, mainte-",
+    "box": [
+      150,
+      487,
+      1513,
+      515
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          150,
+          487,
+          158,
+          515
+        ]
+      },
+      {
+        "text": "agree",
+        "box": [
+          165,
+          487,
+          240,
+          515
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          247,
+          487,
+          275,
+          515
+        ]
+      },
+      {
+        "text": "submit",
+        "box": [
+          283,
+          487,
+          371,
+          515
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          379,
+          487,
+          417,
+          515
+        ]
+      },
+      {
+        "text": "Biometric",
+        "box": [
+          425,
+          487,
+          548,
+          515
+        ]
+      },
+      {
+        "text": "information",
+        "box": [
+          556,
+          487,
+          712,
+          515
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          720,
+          487,
+          748,
+          515
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          755,
+          487,
+          799,
+          515
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          806,
+          487,
+          871,
+          515
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          879,
+          487,
+          905,
+          515
+        ]
+      },
+      {
+        "text": "may",
+        "box": [
+          913,
+          487,
+          967,
+          515
+        ]
+      },
+      {
+        "text": "be",
+        "box": [
+          975,
+          487,
+          1007,
+          515
+        ]
+      },
+      {
+        "text": "required",
+        "box": [
+          1015,
+          487,
+          1126,
+          515
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          1134,
+          487,
+          1172,
+          515
+        ]
+      },
+      {
+        "text": "account",
+        "box": [
+          1180,
+          487,
+          1282,
+          515
+        ]
+      },
+      {
+        "text": "opening,",
+        "box": [
+          1290,
+          487,
+          1405,
+          515
+        ]
+      },
+      {
+        "text": "mainte-",
+        "box": [
+          1413,
+          487,
+          1513,
+          515
+        ]
+      }
+    ]
+  },
+  {
+    "text": "nance and operation purposes, to enhance the security of my account and transactions from time to time.",
+    "box": [
+      150,
+      520,
+      1521,
+      548
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "nance",
+        "box": [
+          150,
+          520,
+          227,
+          548
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          235,
+          520,
+          284,
+          548
+        ]
+      },
+      {
+        "text": "operation",
+        "box": [
+          292,
+          520,
+          420,
+          548
+        ]
+      },
+      {
+        "text": "purposes,",
+        "box": [
+          428,
+          520,
+          551,
+          548
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          559,
+          520,
+          587,
+          548
+        ]
+      },
+      {
+        "text": "enhance",
+        "box": [
+          595,
+          520,
+          704,
+          548
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          712,
+          520,
+          755,
+          548
+        ]
+      },
+      {
+        "text": "security",
+        "box": [
+          763,
+          520,
+          862,
+          548
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          870,
+          520,
+          897,
+          548
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          905,
+          520,
+          944,
+          548
+        ]
+      },
+      {
+        "text": "account",
+        "box": [
+          951,
+          520,
+          1053,
+          548
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1061,
+          520,
+          1110,
+          548
+        ]
+      },
+      {
+        "text": "transactions",
+        "box": [
+          1118,
+          520,
+          1274,
+          548
+        ]
+      },
+      {
+        "text": "from",
+        "box": [
+          1282,
+          520,
+          1345,
+          548
+        ]
+      },
+      {
+        "text": "time",
+        "box": [
+          1353,
+          520,
+          1411,
+          548
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          1419,
+          520,
+          1447,
+          548
+        ]
+      },
+      {
+        "text": "time.",
+        "box": [
+          1455,
+          520,
+          1521,
+          548
+        ]
+      }
+    ]
+  },
+  {
+    "text": "•",
+    "box": [
+      100,
+      554,
+      114,
+      582
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "•",
+        "box": [
+          100,
+          554,
+          114,
+          582
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I give permission for the bank to securely store and transmit this Biometric data for the purposes of operat-",
+    "box": [
+      150,
+      554,
+      1540,
+      582
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          150,
+          554,
+          158,
+          582
+        ]
+      },
+      {
+        "text": "give",
+        "box": [
+          165,
+          554,
+          220,
+          582
+        ]
+      },
+      {
+        "text": "permission",
+        "box": [
+          227,
+          554,
+          366,
+          582
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          374,
+          554,
+          413,
+          582
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          420,
+          554,
+          463,
+          582
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          471,
+          554,
+          536,
+          582
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          544,
+          554,
+          572,
+          582
+        ]
+      },
+      {
+        "text": "securely",
+        "box": [
+          579,
+          554,
+          683,
+          582
+        ]
+      },
+      {
+        "text": "store",
+        "box": [
+          690,
+          554,
+          755,
+          582
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          763,
+          554,
+          812,
+          582
+        ]
+      },
+      {
+        "text": "transmit",
+        "box": [
+          820,
+          554,
+          928,
+          582
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          936,
+          554,
+          982,
+          582
+        ]
+      },
+      {
+        "text": "Biometric",
+        "box": [
+          990,
+          554,
+          1114,
+          582
+        ]
+      },
+      {
+        "text": "data",
+        "box": [
+          1121,
+          554,
+          1180,
+          582
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          1188,
+          554,
+          1226,
+          582
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1234,
+          554,
+          1277,
+          582
+        ]
+      },
+      {
+        "text": "purposes",
+        "box": [
+          1285,
+          554,
+          1401,
+          582
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          1408,
+          554,
+          1436,
+          582
+        ]
+      },
+      {
+        "text": "operat-",
+        "box": [
+          1444,
+          554,
+          1540,
+          582
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ing my bank account.",
+    "box": [
+      150,
+      587,
+      428,
+      615
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ing",
+        "box": [
+          150,
+          587,
+          192,
+          615
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          199,
+          587,
+          238,
+          615
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          246,
+          587,
+          311,
+          615
+        ]
+      },
+      {
+        "text": "account.",
+        "box": [
+          318,
+          587,
+          428,
+          615
+        ]
+      }
+    ]
+  },
+  {
+    "text": "•",
+    "box": [
+      100,
+      621,
+      114,
+      648
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "•",
+        "box": [
+          100,
+          621,
+          114,
+          648
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I understand that a Biometric is a unique physiological data such as fingerprints, iris and scans or face and",
+    "box": [
+      150,
+      621,
+      1518,
+      648
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          150,
+          621,
+          158,
+          648
+        ]
+      },
+      {
+        "text": "understand",
+        "box": [
+          165,
+          621,
+          314,
+          648
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          321,
+          621,
+          375,
+          648
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          383,
+          621,
+          399,
+          648
+        ]
+      },
+      {
+        "text": "Biometric",
+        "box": [
+          406,
+          621,
+          530,
+          648
+        ]
+      },
+      {
+        "text": "is",
+        "box": [
+          538,
+          621,
+          556,
+          648
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          564,
+          621,
+          579,
+          648
+        ]
+      },
+      {
+        "text": "unique",
+        "box": [
+          587,
+          621,
+          678,
+          648
+        ]
+      },
+      {
+        "text": "physiological",
+        "box": [
+          686,
+          621,
+          854,
+          648
+        ]
+      },
+      {
+        "text": "data",
+        "box": [
+          862,
+          621,
+          921,
+          648
+        ]
+      },
+      {
+        "text": "such",
+        "box": [
+          928,
+          621,
+          985,
+          648
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          993,
+          621,
+          1019,
+          648
+        ]
+      },
+      {
+        "text": "fingerprints,",
+        "box": [
+          1027,
+          621,
+          1188,
+          648
+        ]
+      },
+      {
+        "text": "iris",
+        "box": [
+          1195,
+          621,
+          1232,
+          648
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1240,
+          621,
+          1290,
+          648
+        ]
+      },
+      {
+        "text": "scans",
+        "box": [
+          1297,
+          621,
+          1364,
+          648
+        ]
+      },
+      {
+        "text": "or",
+        "box": [
+          1371,
+          621,
+          1399,
+          648
+        ]
+      },
+      {
+        "text": "face",
+        "box": [
+          1407,
+          621,
+          1461,
+          648
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1469,
+          621,
+          1518,
+          648
+        ]
+      }
+    ]
+  },
+  {
+    "text": "voice recognition, used to positively identify a particular person.",
+    "box": [
+      150,
+      654,
+      982,
+      682
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "voice",
+        "box": [
+          150,
+          654,
+          216,
+          682
+        ]
+      },
+      {
+        "text": "recognition,",
+        "box": [
+          224,
+          654,
+          382,
+          682
+        ]
+      },
+      {
+        "text": "used",
+        "box": [
+          389,
+          654,
+          450,
+          682
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          457,
+          654,
+          485,
+          682
+        ]
+      },
+      {
+        "text": "positively",
+        "box": [
+          493,
+          654,
+          615,
+          682
+        ]
+      },
+      {
+        "text": "identify",
+        "box": [
+          622,
+          654,
+          723,
+          682
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          731,
+          654,
+          746,
+          682
+        ]
+      },
+      {
+        "text": "particular",
+        "box": [
+          754,
+          654,
+          879,
+          682
+        ]
+      },
+      {
+        "text": "person.",
+        "box": [
+          887,
+          654,
+          982,
+          682
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Disclaimer Clause:",
+    "box": [
+      100,
+      721,
+      332,
+      748
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Disclaimer",
+        "box": [
+          100,
+          721,
+          233,
+          748
+        ]
+      },
+      {
+        "text": "Clause:",
+        "box": [
+          241,
+          721,
+          332,
+          748
+        ]
+      }
+    ]
+  },
+  {
+    "text": "The bank shall not be liable for breaches/disclosures that may occur if it is compelled by law or regulation to",
+    "box": [
+      100,
+      754,
+      1500,
+      782
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "The",
+        "box": [
+          100,
+          754,
+          148,
+          782
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          156,
+          754,
+          220,
+          782
+        ]
+      },
+      {
+        "text": "shall",
+        "box": [
+          228,
+          754,
+          287,
+          782
+        ]
+      },
+      {
+        "text": "not",
+        "box": [
+          295,
+          754,
+          339,
+          782
+        ]
+      },
+      {
+        "text": "be",
+        "box": [
+          347,
+          754,
+          380,
+          782
+        ]
+      },
+      {
+        "text": "liable",
+        "box": [
+          387,
+          754,
+          458,
+          782
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          466,
+          754,
+          505,
+          782
+        ]
+      },
+      {
+        "text": "breaches/disclosures",
+        "box": [
+          512,
+          754,
+          772,
+          782
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          779,
+          754,
+          833,
+          782
+        ]
+      },
+      {
+        "text": "may",
+        "box": [
+          841,
+          754,
+          895,
+          782
+        ]
+      },
+      {
+        "text": "occur",
+        "box": [
+          903,
+          754,
+          972,
+          782
+        ]
+      },
+      {
+        "text": "if",
+        "box": [
+          980,
+          754,
+          999,
+          782
+        ]
+      },
+      {
+        "text": "it",
+        "box": [
+          1006,
+          754,
+          1025,
+          782
+        ]
+      },
+      {
+        "text": "is",
+        "box": [
+          1033,
+          754,
+          1051,
+          782
+        ]
+      },
+      {
+        "text": "compelled",
+        "box": [
+          1059,
+          754,
+          1193,
+          782
+        ]
+      },
+      {
+        "text": "by",
+        "box": [
+          1201,
+          754,
+          1232,
+          782
+        ]
+      },
+      {
+        "text": "law",
+        "box": [
+          1240,
+          754,
+          1286,
+          782
+        ]
+      },
+      {
+        "text": "or",
+        "box": [
+          1294,
+          754,
+          1321,
+          782
+        ]
+      },
+      {
+        "text": "regulation",
+        "box": [
+          1329,
+          754,
+          1465,
+          782
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          1473,
+          754,
+          1500,
+          782
+        ]
+      }
+    ]
+  },
+  {
+    "text": "disclose customer biometrics data to third parties. However, the bank shall exercise due care to ensure that the",
+    "box": [
+      100,
+      787,
+      1533,
+      815
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "disclose",
+        "box": [
+          100,
+          787,
+          199,
+          815
+        ]
+      },
+      {
+        "text": "customer",
+        "box": [
+          207,
+          787,
+          325,
+          815
+        ]
+      },
+      {
+        "text": "biometrics",
+        "box": [
+          333,
+          787,
+          467,
+          815
+        ]
+      },
+      {
+        "text": "data",
+        "box": [
+          475,
+          787,
+          534,
+          815
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          542,
+          787,
+          569,
+          815
+        ]
+      },
+      {
+        "text": "third",
+        "box": [
+          577,
+          787,
+          640,
+          815
+        ]
+      },
+      {
+        "text": "parties.",
+        "box": [
+          648,
+          787,
+          744,
+          815
+        ]
+      },
+      {
+        "text": "However,",
+        "box": [
+          752,
+          787,
+          873,
+          815
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          880,
+          787,
+          923,
+          815
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          931,
+          787,
+          996,
+          815
+        ]
+      },
+      {
+        "text": "shall",
+        "box": [
+          1004,
+          787,
+          1062,
+          815
+        ]
+      },
+      {
+        "text": "exercise",
+        "box": [
+          1070,
+          787,
+          1172,
+          815
+        ]
+      },
+      {
+        "text": "due",
+        "box": [
+          1180,
+          787,
+          1229,
+          815
+        ]
+      },
+      {
+        "text": "care",
+        "box": [
+          1237,
+          787,
+          1291,
+          815
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          1299,
+          787,
+          1327,
+          815
+        ]
+      },
+      {
+        "text": "ensure",
+        "box": [
+          1334,
+          787,
+          1421,
+          815
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          1428,
+          787,
+          1482,
+          815
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1490,
+          787,
+          1533,
+          815
+        ]
+      }
+    ]
+  },
+  {
+    "text": "customers biometric data is secure and protected.",
+    "box": [
+      100,
+      821,
+      742,
+      848
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "customers",
+        "box": [
+          100,
+          821,
+          230,
+          848
+        ]
+      },
+      {
+        "text": "biometric",
+        "box": [
+          237,
+          821,
+          361,
+          848
+        ]
+      },
+      {
+        "text": "data",
+        "box": [
+          369,
+          821,
+          427,
+          848
+        ]
+      },
+      {
+        "text": "is",
+        "box": [
+          435,
+          821,
+          454,
+          848
+        ]
+      },
+      {
+        "text": "secure",
+        "box": [
+          461,
+          821,
+          543,
+          848
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          551,
+          821,
+          600,
+          848
+        ]
+      },
+      {
+        "text": "protected.",
+        "box": [
+          608,
+          821,
+          742,
+          848
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I hereby attest that the above information is true and complete",
+    "box": [
+      200,
+      887,
+      1023,
+      915
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          200,
+          887,
+          208,
+          915
+        ]
+      },
+      {
+        "text": "hereby",
+        "box": [
+          216,
+          887,
+          305,
+          915
+        ]
+      },
+      {
+        "text": "attest",
+        "box": [
+          313,
+          887,
+          387,
+          915
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          395,
+          887,
+          449,
+          915
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          456,
+          887,
+          500,
+          915
+        ]
+      },
+      {
+        "text": "above",
+        "box": [
+          507,
+          887,
+          586,
+          915
+        ]
+      },
+      {
+        "text": "information",
+        "box": [
+          594,
+          887,
+          750,
+          915
+        ]
+      },
+      {
+        "text": "is",
+        "box": [
+          757,
+          887,
+          776,
+          915
+        ]
+      },
+      {
+        "text": "true",
+        "box": [
+          784,
+          887,
+          838,
+          915
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          846,
+          887,
+          895,
+          915
+        ]
+      },
+      {
+        "text": "complete",
+        "box": [
+          903,
+          887,
+          1023,
+          915
+        ]
+      }
+    ]
+  },
+  {
+    "text": "BVN Correction - Please tick options to be corrected",
+    "box": [
+      100,
+      954,
+      769,
+      984
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "BVN",
+        "box": [
+          100,
+          954,
+          156,
+          982
+        ]
+      },
+      {
+        "text": "Correction",
+        "box": [
+          163,
+          954,
+          299,
+          982
+        ]
+      },
+      {
+        "text": "-",
+        "box": [
+          307,
+          954,
+          316,
+          982
+        ]
+      },
+      {
+        "text": "Please",
+        "box": [
+          324,
+          957,
+          404,
+          984
+        ]
+      },
+      {
+        "text": "tick",
+        "box": [
+          412,
+          957,
+          458,
+          984
+        ]
+      },
+      {
+        "text": "options",
+        "box": [
+          466,
+          957,
+          563,
+          984
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          571,
+          957,
+          599,
+          984
+        ]
+      },
+      {
+        "text": "be",
+        "box": [
+          606,
+          957,
+          639,
+          984
+        ]
+      },
+      {
+        "text": "corrected",
+        "box": [
+          647,
+          957,
+          769,
+          984
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Surname",
+    "box": [
+      200,
+      1021,
+      314,
+      1048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Surname",
+        "box": [
+          200,
+          1021,
+          314,
+          1048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "First Name",
+    "box": [
+      400,
+      1021,
+      538,
+      1048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "First",
+        "box": [
+          400,
+          1021,
+          454,
+          1048
+        ]
+      },
+      {
+        "text": "Name",
+        "box": [
+          462,
+          1021,
+          538,
+          1048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Middle Name",
+    "box": [
+      700,
+      1021,
+      875,
+      1048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Middle",
+        "box": [
+          700,
+          1021,
+          791,
+          1048
+        ]
+      },
+      {
+        "text": "Name",
+        "box": [
+          799,
+          1021,
+          875,
+          1048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Phone Number",
+    "box": [
+      1000,
+      1021,
+      1195,
+      1048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Phone",
+        "box": [
+          1000,
+          1021,
+          1082,
+          1048
+        ]
+      },
+      {
+        "text": "Number",
+        "box": [
+          1090,
+          1021,
+          1195,
+          1048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Email",
+    "box": [
+      1300,
+      1021,
+      1371,
+      1048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Email",
+        "box": [
+          1300,
+          1021,
+          1371,
+          1048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Gender:",
+    "box": [
+      100,
+      1071,
+      203,
+      1098
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Gender:",
+        "box": [
+          100,
+          1071,
+          203,
+          1098
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Male",
+    "box": [
+      300,
+      1071,
+      365,
+      1098
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Male",
+        "box": [
+          300,
+          1071,
+          365,
+          1098
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Female",
+    "box": [
+      500,
+      1071,
+      593,
+      1098
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Female",
+        "box": [
+          500,
+          1071,
+          593,
+          1098
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Kindly provide changes below",
+    "box": [
+      100,
+      1132,
+      489,
+      1160
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Kindly",
+        "box": [
+          100,
+          1132,
+          182,
+          1160
+        ]
+      },
+      {
+        "text": "provide",
+        "box": [
+          190,
+          1132,
+          288,
+          1160
+        ]
+      },
+      {
+        "text": "changes",
+        "box": [
+          296,
+          1132,
+          401,
+          1160
+        ]
+      },
+      {
+        "text": "below",
+        "box": [
+          409,
+          1132,
+          489,
+          1160
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Current Detail",
+    "box": [
+      100,
+      1196,
+      284,
+      1223
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Current",
+        "box": [
+          100,
+          1196,
+          199,
+          1223
+        ]
+      },
+      {
+        "text": "Detail",
+        "box": [
+          207,
+          1196,
+          284,
+          1223
+        ]
+      }
+    ]
+  },
+  {
+    "text": "New Detail",
+    "box": [
+      900,
+      1196,
+      1044,
+      1223
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "New",
+        "box": [
+          900,
+          1196,
+          959,
+          1223
+        ]
+      },
+      {
+        "text": "Detail",
+        "box": [
+          967,
+          1196,
+          1044,
+          1223
+        ]
+      }
+    ]
+  },
+  {
+    "text": "First Name:",
+    "box": [
+      100,
+      1257,
+      245,
+      1285
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "First",
+        "box": [
+          100,
+          1257,
+          154,
+          1285
+        ]
+      },
+      {
+        "text": "Name:",
+        "box": [
+          162,
+          1257,
+          245,
+          1285
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Middle Name:",
+    "box": [
+      100,
+      1312,
+      282,
+      1340
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Middle",
+        "box": [
+          100,
+          1312,
+          191,
+          1340
+        ]
+      },
+      {
+        "text": "Name:",
+        "box": [
+          199,
+          1312,
+          282,
+          1340
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Surname:",
+    "box": [
+      100,
+      1368,
+      222,
+      1396
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Surname:",
+        "box": [
+          100,
+          1368,
+          222,
+          1396
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Email:",
+    "box": [
+      100,
+      1423,
+      179,
+      1451
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Email:",
+        "box": [
+          100,
+          1423,
+          179,
+          1451
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Phone Number:",
+    "box": [
+      100,
+      1479,
+      302,
+      1507
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Phone",
+        "box": [
+          100,
+          1479,
+          182,
+          1507
+        ]
+      },
+      {
+        "text": "Number:",
+        "box": [
+          190,
+          1479,
+          302,
+          1507
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Others (Please specify)",
+    "box": [
+      100,
+      1535,
+      389,
+      1562
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Others",
+        "box": [
+          100,
+          1535,
+          186,
+          1562
+        ]
+      },
+      {
+        "text": "(Please",
+        "box": [
+          194,
+          1535,
+          284,
+          1562
+        ]
+      },
+      {
+        "text": "specify)",
+        "box": [
+          292,
+          1535,
+          389,
+          1562
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Reason for Change",
+    "box": [
+      100,
+      1590,
+      346,
+      1618
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Reason",
+        "box": [
+          100,
+          1590,
+          193,
+          1618
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          200,
+          1590,
+          239,
+          1618
+        ]
+      },
+      {
+        "text": "Change",
+        "box": [
+          247,
+          1590,
+          346,
+          1618
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Kindly take this as an instruction to reflect the above correction on my account(s) with the bank",
+    "box": [
+      200,
+      1657,
+      1441,
+      1685
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Kindly",
+        "box": [
+          200,
+          1657,
+          282,
+          1685
+        ]
+      },
+      {
+        "text": "take",
+        "box": [
+          290,
+          1657,
+          347,
+          1685
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          354,
+          1657,
+          401,
+          1685
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          409,
+          1657,
+          435,
+          1685
+        ]
+      },
+      {
+        "text": "an",
+        "box": [
+          443,
+          1657,
+          475,
+          1685
+        ]
+      },
+      {
+        "text": "instruction",
+        "box": [
+          483,
+          1657,
+          622,
+          1685
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          629,
+          1657,
+          657,
+          1685
+        ]
+      },
+      {
+        "text": "reflect",
+        "box": [
+          665,
+          1657,
+          748,
+          1685
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          756,
+          1657,
+          799,
+          1685
+        ]
+      },
+      {
+        "text": "above",
+        "box": [
+          807,
+          1657,
+          886,
+          1685
+        ]
+      },
+      {
+        "text": "correction",
+        "box": [
+          893,
+          1657,
+          1025,
+          1685
+        ]
+      },
+      {
+        "text": "on",
+        "box": [
+          1032,
+          1657,
+          1066,
+          1685
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          1074,
+          1657,
+          1113,
+          1685
+        ]
+      },
+      {
+        "text": "account(s)",
+        "box": [
+          1120,
+          1657,
+          1251,
+          1685
+        ]
+      },
+      {
+        "text": "with",
+        "box": [
+          1259,
+          1657,
+          1318,
+          1685
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1326,
+          1657,
+          1369,
+          1685
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          1377,
+          1657,
+          1441,
+          1685
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I understand that I am obliged to reflect the changes made herein on my account(s) with other bank(s)",
+    "box": [
+      200,
+      1712,
+      1531,
+      1740
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          200,
+          1712,
+          208,
+          1740
+        ]
+      },
+      {
+        "text": "understand",
+        "box": [
+          216,
+          1712,
+          364,
+          1740
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          371,
+          1712,
+          425,
+          1740
+        ]
+      },
+      {
+        "text": "I",
+        "box": [
+          433,
+          1712,
+          441,
+          1740
+        ]
+      },
+      {
+        "text": "am",
+        "box": [
+          449,
+          1712,
+          489,
+          1740
+        ]
+      },
+      {
+        "text": "obliged",
+        "box": [
+          497,
+          1712,
+          595,
+          1740
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          603,
+          1712,
+          631,
+          1740
+        ]
+      },
+      {
+        "text": "reflect",
+        "box": [
+          639,
+          1712,
+          722,
+          1740
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          730,
+          1712,
+          773,
+          1740
+        ]
+      },
+      {
+        "text": "changes",
+        "box": [
+          781,
+          1712,
+          886,
+          1740
+        ]
+      },
+      {
+        "text": "made",
+        "box": [
+          893,
+          1712,
+          966,
+          1740
+        ]
+      },
+      {
+        "text": "herein",
+        "box": [
+          974,
+          1712,
+          1057,
+          1740
+        ]
+      },
+      {
+        "text": "on",
+        "box": [
+          1065,
+          1712,
+          1099,
+          1740
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          1106,
+          1712,
+          1145,
+          1740
+        ]
+      },
+      {
+        "text": "account(s)",
+        "box": [
+          1153,
+          1712,
+          1284,
+          1740
+        ]
+      },
+      {
+        "text": "with",
+        "box": [
+          1292,
+          1712,
+          1350,
+          1740
+        ]
+      },
+      {
+        "text": "other",
+        "box": [
+          1358,
+          1712,
+          1429,
+          1740
+        ]
+      },
+      {
+        "text": "bank(s)",
+        "box": [
+          1437,
+          1712,
+          1531,
+          1740
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Authorized Signatory",
+    "box": [
+      700,
+      1907,
+      978,
+      1935
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Authorized",
+        "box": [
+          700,
+          1907,
+          847,
+          1935
+        ]
+      },
+      {
+        "text": "Signatory",
+        "box": [
+          855,
+          1907,
+          978,
+          1935
+        ]
+      }
+    ]
+  },
+  {
+    "text": "For Official Use",
+    "box": [
+      100,
+      1974,
+      297,
+      2001
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "For",
+        "box": [
+          100,
+          1974,
+          142,
+          2001
+        ]
+      },
+      {
+        "text": "Official",
+        "box": [
+          149,
+          1974,
+          243,
+          2001
+        ]
+      },
+      {
+        "text": "Use",
+        "box": [
+          251,
+          1974,
+          297,
+          2001
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Type of Discrepancy:",
+    "box": [
+      100,
+      2040,
+      364,
+      2068
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Type",
+        "box": [
+          100,
+          2040,
+          160,
+          2068
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          167,
+          2040,
+          195,
+          2068
+        ]
+      },
+      {
+        "text": "Discrepancy:",
+        "box": [
+          203,
+          2040,
+          364,
+          2068
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Major",
+    "box": [
+      400,
+      2040,
+      477,
+      2068
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Major",
+        "box": [
+          400,
+          2040,
+          477,
+          2068
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Minor",
+    "box": [
+      600,
+      2040,
+      679,
+      2068
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Minor",
+        "box": [
+          600,
+          2040,
+          679,
+          2068
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Customer ID:",
+    "box": [
+      800,
+      2040,
+      967,
+      2068
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Customer",
+        "box": [
+          800,
+          2040,
+          924,
+          2068
+        ]
+      },
+      {
+        "text": "ID:",
+        "box": [
+          931,
+          2040,
+          967,
+          2068
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Remarks:",
+    "box": [
+      100,
+      2129,
+      217,
+      2157
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Remarks:",
+        "box": [
+          100,
+          2129,
+          217,
+          2157
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Verification Officer:",
+    "box": [
+      100,
+      2207,
+      355,
+      2235
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Verification",
+        "box": [
+          100,
+          2207,
+          250,
+          2235
+        ]
+      },
+      {
+        "text": "Officer:",
+        "box": [
+          258,
+          2207,
+          355,
+          2235
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Operations Head:",
+    "box": [
+      900,
+      2207,
+      1127,
+      2235
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Operations",
+        "box": [
+          900,
+          2207,
+          1044,
+          2235
+        ]
+      },
+      {
+        "text": "Head:",
+        "box": [
+          1052,
+          2207,
+          1127,
+          2235
+        ]
+      }
+    ]
+  },
+  {
+    "text": "GTCO",
+    "box": [
+      1436,
+      166,
+      1546,
+      220
+    ],
+    "score": 0.9996012449264526,
+    "page": 1,
+    "source": "ocr"
+  }
+]

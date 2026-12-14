@@ -1,0 +1,184 @@
+{
+  "review": {
+    "sheet": "AFAN_Hausa_Review_by_Maryam_Bawa.xlsx",
+    "explanations": "samples\\manual\\afan.pdf",
+    "language": "hausa",
+    "reviewer": "Maryam Bawa",
+    "note": "Reviewed on 2 November 2026 from the spreadsheet only: she did not see the form and did not know it was for a form, so she judged the Hausa wording and whether she understood the explanations, not whether they fit the form. She said she understood the explanations well. Backslashes in her corrections were meant as slashes.",
+    "counts": {
+      "awkward": 1,
+      "correct": 19,
+      "wrong": 1
+    }
+  },
+  "fields": {
+    "full_name": {
+      "label": "Full Name",
+      "reviewed_label": "Cikakken Suna",
+      "reviewed_explanation": "Rubuta cikakken sunan ku a nan.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "residential_address": {
+      "label": "Residential Address",
+      "reviewed_label": "Adireshin Gida",
+      "reviewed_explanation": "Rubuta adireshin da kake zaune a ciki.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "ward_village_town": {
+      "label": "Ward/Village/Town",
+      "reviewed_label": "Ward/Village/Town",
+      "reviewed_explanation": "Rubuta sunan Ward, Village, ko Town inda kake. Misali, idan kana zaune a Abuja, za ka iya rubuta \"Abuja\".",
+      "verdict": "wrong",
+      "correction": "Unguwa/Kauye/Gari",
+      "comment": "Field name correction"
+    },
+    "local_government_area": {
+      "label": "Local Government Area",
+      "reviewed_label": "Yankin Gudanarwa na Gida",
+      "reviewed_explanation": "Wannan filin yana buƙatar ku bayyana yankin gudanarwa na gida inda kuke son yin rajista. Misali, \"Yankin Gudanarwa na Gida\" yana nufin yankin da gwamnati ta gida ke gudanarwa.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "state": {
+      "label": "State",
+      "reviewed_label": "Jihar",
+      "reviewed_explanation": "Rubuta sunan jihar da kake ciki. Misali, \"Lagos\" idan kana zaune a Legas.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "e_mail": {
+      "label": "E-mail",
+      "reviewed_label": "Imel",
+      "reviewed_explanation": "Don Allah a shigar da adireshin imel ɗinku na musamman.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "date_of_birth": {
+      "label": "Date of Birth",
+      "reviewed_label": "Ranar Haihuwa",
+      "reviewed_explanation": "Don Allah a ba da ranar haihuwarku a cikin tsarin YYYY-MM-DD.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "telephone": {
+      "label": "Telephone",
+      "reviewed_label": "Lambar Waya",
+      "reviewed_explanation": "Don Allah a rubuta lambar wayarka a cikin wannan filin.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "agric_business_farm_address": {
+      "label": "Agric. Business/Farm Address",
+      "reviewed_label": "Adireshin Kasuwancin Noma/Farm",
+      "reviewed_explanation": "Rubuta adireshin kasuwancin noma ko gonar da kuke da ita.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "major_commodity_association": {
+      "label": "Major Commodity Association",
+      "reviewed_label": "Babban Kungiyar Kayayyakin Kayayyaki",
+      "reviewed_explanation": "Wannan filin yana neman bayanin kungiyar da ke da alaka da babban kasuwanci. Rubuta sunan kungiyar, cibiyar kasuwanci, ko kowace kungiyar da ta shafi kasuwanci.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "other_commodity_association": {
+      "label": "Other Commodity Association",
+      "reviewed_label": "Sauran Kungiyoyin Kayayyakin",
+      "reviewed_explanation": "Wannan filin yana neman bayani game da kowace kungiyar da ke da alaka da kayayyaki banda wadanda aka ambata a baya.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "how_long": {
+      "label": "How Long",
+      "reviewed_label": "Yawan Lokaci",
+      "reviewed_explanation": "Don Allah a ba da tsawon lokacin ku a matsayin shekaru, watanni, da kwanaki.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "registration_no": {
+      "label": "Registration No.",
+      "reviewed_label": "Rajistar No.",
+      "reviewed_explanation": "Shigar da lambar rajista ta musamman da aka ba ku don zama mamba.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "rank_in_the_association": {
+      "label": "Rank in the Association",
+      "reviewed_label": "Matsayin a cikin Kungiyar",
+      "reviewed_explanation": "Rubuta matsayin ku a cikin kungiyar. Idan ba ku da tabbacin matsayin ku, rubuta abin da aka ba ku.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "are_you_a_service_provider_agric_input_d": {
+      "label": "Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)",
+      "reviewed_label": "Shin kai mai samar da sabis ne (Mai shigo da noma, dillali, mai sarrafa, mai tallatawa, na sauran (Bayyana))",
+      "reviewed_explanation": "Wannan filin yana tambayar ko kai mai samar da sabis ne a fannin noma. Idan kai mai samar da sabis ne, ka lissafa fannin aikinka. Idan ba ka ba, kar ka rubuta komai.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "size_of_farm_s_agric_business": {
+      "label": "Size of Farm(s) /Agric. Business",
+      "reviewed_label": "Girman Gona(s) / Kasuwancin Agric.",
+      "reviewed_explanation": "Wannan filin yana tambayar ku don ku bayyana girman gonakin ku ko kasuwancin da suka shafi noma. Idan kuna da gonaki da yawa, ku lissafa jimillar filin duk gonakin. Idan kuna da kasuwancin noma, ku bayyana girman kasuwancin.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "type_livestock": {
+      "label": "Type / Livestock",
+      "reviewed_label": "Nau'in / Dabbobi",
+      "reviewed_explanation": "Rubuta nau'in ko dabbobin da kuke so. Idan ba ku da takamaiman, rubuta duk wani nau'in ko dabbobi da kuke sha'awar.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "bank_details": {
+      "label": "Bank Details",
+      "reviewed_label": "Banki Bayani",
+      "reviewed_explanation": "Don Allah a ba da bayanin bankin ku, ciki har da sunan banki, lamba, sunan mai amfani, da adadin.",
+      "verdict": "awkward",
+      "correction": "bayanan banki",
+      "comment": "Field name correction"
+    },
+    "input_uses_types_quantities_and_sources": {
+      "label": "Input Uses - Types, Quantities and Sources",
+      "reviewed_label": "Shigar Amfani - Nau'o'i, Yawa da Hanyoyin",
+      "reviewed_explanation": "Wannan filin yana tambayar ku don bayyana yadda kuke amfani da kayayyaki ko ayyuka a cikin aikinku. Ku bayyana nau'ikan, adadin, da inda kuka samo su.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "have_you_ever_taken_insurance_on_your_fa": {
+      "label": "Have you ever taken Insurance on your farm or Agric. Business",
+      "reviewed_label": "Shin kun taba shigar da inshorar gonar ku ko kasuwancin noma?",
+      "reviewed_explanation": "Amsa da \"Eh\" idan kun taba shigar da inshora, kuma \"A'a\" idan ba ku taba shigar da inshora ba.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    },
+    "next_of_kin": {
+      "label": "Next of Kin",
+      "reviewed_label": "Mafi kusa da dangi",
+      "reviewed_explanation": "Wannan filin yana neman bayanin dangin ku mafi kusa, kamar sunansa, adireshinsa, da lambarsa.",
+      "verdict": "correct",
+      "correction": null,
+      "comment": null
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "about": "Pass marks per metric: {\"pass\": ..., \"goal\": ...}. Form reading: proposed by QA on 4 Nov 2026 (QA log, Metrics tab, decision D-08), not yet agreed by the group. Every other subsystem: not set yet; agree them after a first baseline, then add them here.",
+ "layout": {
+  "recall": {"pass": 0.8, "goal": 0.9},
+  "precision": {"pass": 0.7, "goal": 0.85},
+  "F1": {"pass": 0.75, "goal": 0.87},
+  "label accuracy": {"pass": 0.9, "goal": 0.95},
+  "type accuracy": {"pass": 0.8, "goal": 0.9},
+  "options accuracy": {"pass": 0.8, "goal": 0.9},
+  "skip accuracy": {"pass": 0.9, "goal": 1.0}
+ }
+}

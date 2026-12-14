@@ -1,0 +1,31 @@
+5 of 5 fields are asked; explaining them in Hausa...
+  [1/5]   29.9s  ok         'Please enter your name'
+  [2/5]   36.9s  ok         'Please select an item from the combo/dropdown list'
+  [3/5]   32.7s  ok         'Check all that apply'
+  [4/5]   12.5s  ok         'Name of Dependent'
+  [5/5]   14.9s  ok         'Age of Dependent'
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Please enter your name         | Don Allah a shigar da sunan ku | Rubuta sunan ku a nan.                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Please select an item from the | Don zaɓar wani abu daga jerin  | Don Allah zaɓi wani abu daga jerin zaɓuɓɓukan da aka bayar. 
+combo/dropdown list            | haɗin gwiwa/zaɓi               |                                                             
+  option: Choice 1             | Zabi 1                         | -                                                           
+  option: Choice 2             | Zabi 2                         | -                                                           
+  option: Choice 3             | Zabi 3                         | -                                                           
+  option: Choice 4             | Zabi 4                         | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Check all that apply           | Zaɓi duk abin da ya dace       | Zaɓi ɗaya ko fiye daga cikin zaɓuɓɓukan da ke ƙasa.         
+  option: Option 1             | Zaɓi 1                         | -                                                           
+  option: Option 2             | Zaɓi 2                         | -                                                           
+  option: Option 3             | Zaɓi 3                         | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Name of Dependent              | Sunan Mai dogaro               | Ku shigar da sunan wanda ke dogara da ku.                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Age of Dependent               | Shekarun Dogaro                | Don Allah a shigar da shekarun wanda kuke kula da shi.      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+5 fields (5 ok); per field: mean 25.4s, min 12.5s, max 36.9s; total 126.9s.
+0 of 5 flagged needs_review by the automatic checks (see review_reasons).
+0 fields not asked (office use, signature, read-only, hidden...).
+Saved samples\real\sample_form_1_explanations_hausa_v3.json. review_status: unreviewed_model_output - a fluent speaker must check it.

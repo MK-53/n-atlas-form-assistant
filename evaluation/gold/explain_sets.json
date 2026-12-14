@@ -1,0 +1,17 @@
+{
+ "about": "Which explanations are scored. 'saved' is scored without the model; with --slow the explanations are made again from 'fields' with N-ATLaS (about 15-25 s per field) and those are scored instead.",
+ "sets": [
+  {"name": "AFAN hausa", "language": "hausa",
+   "fields": "samples/actual_nigerian_forms/afan_fields.json",
+   "saved": "samples/actual_nigerian_forms/afan_explanations_hausa_v4.json"},
+  {"name": "AFAN yoruba", "language": "yoruba",
+   "fields": "samples/actual_nigerian_forms/afan_fields.json",
+   "saved": "samples/actual_nigerian_forms/afan_explanations_yoruba.json"},
+  {"name": "AFAN igbo", "language": "igbo",
+   "fields": "samples/actual_nigerian_forms/afan_fields.json",
+   "saved": "samples/actual_nigerian_forms/afan_explanations_igbo.json"},
+  {"name": "birthReg hausa", "language": "hausa",
+   "fields": "samples/actual_nigerian_forms/birthReg_fields_v2.json",
+   "saved": "samples/actual_nigerian_forms/birthReg_explanations_hausa_v2.json"}
+ ]
+}

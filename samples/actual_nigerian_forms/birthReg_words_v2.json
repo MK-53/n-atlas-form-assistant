@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "FEDERAL REPUBLIC OF NIGERIA",
+    "box": [
+      640,
+      257,
+      1012,
+      283
+    ],
+    "score": 0.9997116327285767,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "NATIONAL POPULATION COMMISSION",
+    "box": [
+      572,
+      295,
+      1084,
+      324
+    ],
+    "score": 0.9992395043373108,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "LIVE BIRTH REGISTRATION (FORM B.1)",
+    "box": [
+      564,
+      331,
+      1088,
+      366
+    ],
+    "score": 0.9905375242233276,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(All Entries in Block Letters)",
+    "box": [
+      622,
+      370,
+      1030,
+      409
+    ],
+    "score": 0.9937635064125061,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "BIRTH CERTIFICATE No.",
+    "box": [
+      763,
+      475,
+      1019,
+      500
+    ],
+    "score": 0.981969952583313,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Registration Centre",
+    "box": [
+      89,
+      513,
+      324,
+      543
+    ],
+    "score": 0.9999592304229736,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Birth Register Volume",
+    "box": [
+      784,
+      518,
+      1046,
+      548
+    ],
+    "score": 0.998108446598053,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Village/Town",
+    "box": [
+      84,
+      565,
+      245,
+      599
+    ],
+    "score": 0.9830145239830017,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Entry Number",
+    "box": [
+      781,
+      573,
+      952,
+      604
+    ],
+    "score": 0.9998044371604919,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Local Government Area",
+    "box": [
+      88,
+      618,
+      370,
+      648
+    ],
+    "score": 0.996938169002533,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Date of Registration",
+    "box": [
+      780,
+      625,
+      1017,
+      658
+    ],
+    "score": 0.9996546506881714,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Day",
+    "box": [
+      1112,
+      661,
+      1173,
+      694
+    ],
+    "score": 0.9999971985816956,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Month",
+    "box": [
+      1215,
+      661,
+      1299,
+      692
+    ],
+    "score": 0.99998539686203,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Year",
+    "box": [
+      1362,
+      658,
+      1430,
+      695
+    ],
+    "score": 0.9999980926513672,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "State",
+    "box": [
+      77,
+      687,
+      155,
+      723
+    ],
+    "score": 0.9999761581420898,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "PARTICULARS OF CHILD",
+    "box": [
+      628,
+      766,
+      1036,
+      796
+    ],
+    "score": 0.999935507774353,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "FOR OFFICIAL",
+    "box": [
+      1281,
+      767,
+      1454,
+      797
+    ],
+    "score": 0.9987411499023438,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "1.",
+    "box": [
+      80,
+      823,
+      107,
+      850
+    ],
+    "score": 0.9986079335212708,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Name of Child (Surname First)",
+    "box": [
+      177,
+      822,
+      499,
+      851
+    ],
+    "score": 0.9995900988578796,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "USE ONLY",
+    "box": [
+      1302,
+      831,
+      1427,
+      859
+    ],
+    "score": 0.999924898147583,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "2.",
+    "box": [
+      77,
+      889,
+      106,
+      918
+    ],
+    "score": 0.9998880624771118,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Date of Birth",
+    "box": [
+      171,
+      891,
+      306,
+      918
+    ],
+    "score": 0.9999505281448364,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "3. Sex: Male/Female",
+    "box": [
+      755,
+      891,
+      1000,
+      923
+    ],
+    "score": 0.9881935119628906,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Day",
+    "box": [
+      370,
+      926,
+      420,
+      955
+    ],
+    "score": 0.9999950528144836,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Month",
+    "box": [
+      454,
+      926,
+      526,
+      952
+    ],
+    "score": 0.999995231628418,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Year",
+    "box": [
+      571,
+      925,
+      631,
+      954
+    ],
+    "score": 0.9999959468841553,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Place of occurrence:",
+    "box": [
+      250,
+      956,
+      467,
+      983
+    ],
+    "score": 0.9996867179870605,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Maternity Home/Hospital/At Home/Traditional Doctor's Place",
+    "box": [
+      512,
+      959,
+      1133,
+      982
+    ],
+    "score": 0.9999343752861023,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Others",
+    "box": [
+      743,
+      991,
+      823,
+      1019
+    ],
+    "score": 0.9999330639839172,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(Specify)",
+    "box": [
+      853,
+      1023,
+      952,
+      1056
+    ],
+    "score": 0.9912305474281311,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(b)",
+    "box": [
+      167,
+      1051,
+      209,
+      1080
+    ],
+    "score": 0.9999859929084778,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Village/Town (in Registration Area)",
+    "box": [
+      261,
+      1052,
+      626,
+      1081
+    ],
+    "score": 0.9999203085899353,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "5.",
+    "box": [
+      77,
+      1116,
+      105,
+      1145
+    ],
+    "score": 0.9999388456344604,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Type of Birth: Single/Multiple",
+    "box": [
+      180,
+      1111,
+      478,
+      1141
+    ],
+    "score": 0.9866854548454285,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "6. Birth Order",
+    "box": [
+      617,
+      1116,
+      769,
+      1146
+    ],
+    "score": 0.9988881945610046,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "PARTICULARS OF MOTHER",
+    "box": [
+      453,
+      1164,
+      899,
+      1196
+    ],
+    "score": 0.9995686411857605,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "7.",
+    "box": [
+      78,
+      1212,
+      105,
+      1239
+    ],
+    "score": 0.9986608624458313,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Name in Full (Surname First)",
+    "box": [
+      175,
+      1215,
+      480,
+      1244
+    ],
+    "score": 0.987393319606781,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Phone No.",
+    "box": [
+      1116,
+      1215,
+      1237,
+      1246
+    ],
+    "score": 0.9999919533729553,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "8.",
+    "box": [
+      77,
+      1264,
+      106,
+      1293
+    ],
+    "score": 0.9997602105140686,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Address of Usual Place of Residence",
+    "box": [
+      180,
+      1266,
+      567,
+      1292
+    ],
+    "score": 0.9993608593940735,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "National ID",
+    "box": [
+      1109,
+      1283,
+      1237,
+      1310
+    ],
+    "score": 0.999728262424469,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "9.",
+    "box": [
+      75,
+      1338,
+      107,
+      1369
+    ],
+    "score": 0.9997650384902954,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Age at Birth of Child:",
+    "box": [
+      177,
+      1342,
+      393,
+      1369
+    ],
+    "score": 0.9999463558197021,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "10.",
+    "box": [
+      77,
+      1378,
+      119,
+      1407
+    ],
+    "score": 0.9998714923858643,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Marital Status: Single/Married/Separated/Divorced/Widowed",
+    "box": [
+      171,
+      1378,
+      811,
+      1408
+    ],
+    "score": 0.9976819753646851,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "11.",
+    "box": [
+      77,
+      1425,
+      118,
+      1458
+    ],
+    "score": 0.9999648928642273,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Nationality: Nigerian/Non Nigeria",
+    "box": [
+      179,
+      1428,
+      520,
+      1456
+    ],
+    "score": 0.999203085899353,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "12.",
+    "box": [
+      76,
+      1473,
+      119,
+      1506
+    ],
+    "score": 0.9997588992118835,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "If Nigerian (a) State of Origin",
+    "box": [
+      175,
+      1473,
+      477,
+      1503
+    ],
+    "score": 0.9997314214706421,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(b) Ethnic Origin",
+    "box": [
+      762,
+      1467,
+      962,
+      1506
+    ],
+    "score": 0.9972823858261108,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "13.",
+    "box": [
+      76,
+      1519,
+      120,
+      1552
+    ],
+    "score": 0.9999873638153076,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(a) Literate/Illiterate",
+    "box": [
+      165,
+      1524,
+      391,
+      1554
+    ],
+    "score": 0.979057252407074,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(b) If Literate, Level of Education",
+    "box": [
+      494,
+      1526,
+      845,
+      1553
+    ],
+    "score": 0.994426429271698,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "14.",
+    "box": [
+      76,
+      1570,
+      119,
+      1599
+    ],
+    "score": 0.9997641444206238,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Occupation",
+    "box": [
+      168,
+      1574,
+      301,
+      1602
+    ],
+    "score": 0.9999263882637024,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "PARTICULARS OF FATHER",
+    "box": [
+      457,
+      1603,
+      891,
+      1637
+    ],
+    "score": 0.9993544220924377,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "15.",
+    "box": [
+      76,
+      1643,
+      119,
+      1675
+    ],
+    "score": 0.9998929500579834,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Name in Full (Surname First)",
+    "box": [
+      173,
+      1646,
+      483,
+      1676
+    ],
+    "score": 0.9929714202880859,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Phone No.",
+    "box": [
+      1116,
+      1651,
+      1233,
+      1676
+    ],
+    "score": 0.9661948680877686,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "16.",
+    "box": [
+      77,
+      1683,
+      117,
+      1712
+    ],
+    "score": 0.9999445080757141,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Address of Usual Place of Residence",
+    "box": [
+      175,
+      1687,
+      568,
+      1712
+    ],
+    "score": 0.9999049305915833,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "National ID",
+    "box": [
+      1110,
+      1690,
+      1235,
+      1716
+    ],
+    "score": 0.9980488419532776,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "17.",
+    "box": [
+      75,
+      1718,
+      118,
+      1750
+    ],
+    "score": 0.9998785853385925,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Age",
+    "box": [
+      164,
+      1720,
+      223,
+      1754
+    ],
+    "score": 0.9999797344207764,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Year 18. Nationality: Nigerian/Non Nigeria",
+    "box": [
+      353,
+      1722,
+      850,
+      1751
+    ],
+    "score": 0.9849640727043152,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "19.",
+    "box": [
+      75,
+      1768,
+      118,
+      1800
+    ],
+    "score": 0.999148428440094,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "If Nigerian (a) State of Origin",
+    "box": [
+      174,
+      1770,
+      474,
+      1800
+    ],
+    "score": 0.9991204142570496,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(b) Ethnic Origin",
+    "box": [
+      762,
+      1765,
+      956,
+      1801
+    ],
+    "score": 0.982641339302063,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "20.",
+    "box": [
+      74,
+      1816,
+      117,
+      1848
+    ],
+    "score": 0.9996402263641357,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(a) Literate/Iliterate",
+    "box": [
+      212,
+      1818,
+      436,
+      1848
+    ],
+    "score": 0.9501680731773376,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(b) If Literate, Level of Education",
+    "box": [
+      477,
+      1820,
+      826,
+      1847
+    ],
+    "score": 0.9988631010055542,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "(b) Occupation",
+    "box": [
+      212,
+      1867,
+      379,
+      1898
+    ],
+    "score": 0.9919842481613159,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "PARTICULARS OF INFORMANT",
+    "box": [
+      431,
+      1904,
+      932,
+      1935
+    ],
+    "score": 0.9992905259132385,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "21.",
+    "box": [
+      74,
+      1963,
+      118,
+      1996
+    ],
+    "score": 0.9999521374702454,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Relationship to child",
+    "box": [
+      177,
+      1966,
+      395,
+      1990
+    ],
+    "score": 0.9999892115592957,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "22.",
+    "box": [
+      74,
+      2010,
+      117,
+      2042
+    ],
+    "score": 0.9997925162315369,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Full name (Surname First)",
+    "box": [
+      173,
+      2013,
+      450,
+      2043
+    ],
+    "score": 0.9997344017028809,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Phone No.",
+    "box": [
+      1114,
+      2015,
+      1235,
+      2046
+    ],
+    "score": 0.9999904632568359,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "23.",
+    "box": [
+      74,
+      2059,
+      117,
+      2090
+    ],
+    "score": 0.9999691843986511,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Address of Usual Place of Residence",
+    "box": [
+      176,
+      2061,
+      568,
+      2089
+    ],
+    "score": 0.9999251365661621,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "National ID",
+    "box": [
+      1108,
+      2064,
+      1235,
+      2091
+    ],
+    "score": 0.9992519021034241,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Signature or left thumb mark of Informant",
+    "box": [
+      104,
+      2161,
+      528,
+      2185
+    ],
+    "score": 0.9964901208877563,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Name, Signature and stamp of Registrar",
+    "box": [
+      710,
+      2161,
+      1129,
+      2188
+    ],
+    "score": 0.9996201395988464,
+    "page": 1,
+    "source": "ocr"
+  }
+]

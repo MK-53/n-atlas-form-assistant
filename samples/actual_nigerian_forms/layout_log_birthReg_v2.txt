@@ -1,0 +1,81 @@
+NOTE: pdfplumber reads 0 page(s) of samples/actual_nigerian_forms/birthRegFormNigeria.pdf, the render 1; no text layer is used (every page is OCR'd).
+INFO: Could not find files for the given pattern(s).
+C:\Users\LC\Documents\ncair internship\data_science_advanced\n-atlas-form-assistant\.venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-OCRv6_medium_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\LC\.paddlex\official_models\PP-OCRv6_medium_det`.[0m
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1103 07:08:24.512634  6732 onednn_context.cc:81] oneDNN v3.6.2
+[32mCreating model: ('PP-OCRv6_medium_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\LC\.paddlex\official_models\PP-OCRv6_medium_rec`.[0m
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+NOTE: pdfplumber reads 0 page(s) of samples/actual_nigerian_forms/birthRegFormNigeria.pdf, the render 1; no text layer is used (every page is OCR'd).
+Loading weights:   0%|          | 0/205 [00:00<?, ?it/s]Loading weights: 100%|##########| 205/205 [00:00<00:00, 20510.29it/s]
+pdf_kind=flat_scanned method=layoutlm pages: p1=flat_scanned/ocr
+p1 SECTION 'FEDERAL REPUBLIC OF NIGERIA NATIONAL POPULATION COMMISSION' [layoutlm_header]
+p1 SECTION 'LIVE BIRTH REGISTRATION (FORM B.1)' [layoutlm_header]
+p1 SECTION '(All Entries in Block Letters)' [layoutlm_header]
+p1 SECTION 'PARTICULARS OF CHILD' [layoutlm_header]
+p1 SECTION 'FOR OFFICIAL USE ONLY' [no_answer_area] (review)
+p1 SECTION 'PARTICULARS OF MOTHER' [layoutlm_header]
+p1 SECTION 'PARTICULARS OF FATHER' [layoutlm_header]
+p1 SECTION 'PARTICULARS OF INFORMANT' [layoutlm_header]
+p1 birth_certificate_no         'BIRTH CERTIFICATE No.'                       number   layoutlm/underline (review)
+p1 registration_centre          'Registration Centre'                         unknown  layoutlm/underline
+p1 birth_register_volume        'Birth Register Volume'                       unknown  layoutlm/underline
+p1 village_town                 'Village/Town'                                text     layoutlm/underline
+p1 entry_number                 'Entry Number'                                number   layoutlm/underline
+p1 local_government_area        'Local Government Area'                       unknown  layoutlm/underline
+p1 date_of_registration         'Date of Registration'                        date     layoutlm/underline
+p1 state                        'State'                                       text     layoutlm/underline (review)
+p1 name_of_child_surname_first  'Name of Child (Surname First)'               text     layoutlm/underline
+p1 date_of_birth                'Date of Birth'                               date     layoutlm/underline
+p1 sex                          'Sex'                                         choice   layoutlm/printed_options
+p1 place_of_occurrence          'Place of occurrence'                         choice   layoutlm/printed_options
+p1 others                       'Others'                                      unknown  layoutlm/underline
+p1 village_town_in_registration_area 'Village/Town (in Registration Area)'         text     layoutlm/empty_right (review)
+p1 type_of_birth                'Type of Birth'                               choice   layoutlm/printed_options
+p1 birth_order                  'Birth Order'                                 unknown  layoutlm/underline
+p1 name_in_full_surname_first   'Name in Full (Surname First)'                text     layoutlm/underline (review)
+p1 phone_no                     'Phone No.'                                   phone    layoutlm/underline (review)
+p1 address_of_usual_place_of_residence 'Address of Usual Place of Residence'         text     layoutlm/underline (review)
+p1 national_id                  'National ID'                                 unknown  layoutlm/comb (review)
+p1 age_at_birth_of_child        'Age at Birth of Child'                       number   layoutlm/underline
+p1 marital_status               'Marital Status'                              choice   layoutlm/printed_options
+p1 nationality                  'Nationality'                                 choice   layoutlm/printed_options (review)
+p1 ethnic_origin                'Ethnic Origin'                               unknown  layoutlm/underline (review)
+p1 if_nigerian_a_state_of_origin 'If Nigerian (a) State of Origin'             text     layoutlm/underline (review)
+p1 literate_illiterate          'Literate/Illiterate'                         choice   layoutlm/printed_options
+p1 if_literate_level_of_education 'If Literate, Level of Education'             unknown  layoutlm/underline (review)
+p1 occupation                   'Occupation'                                  text     layoutlm/underline (review)
+p1 name_in_full_surname_first_2 'Name in Full (Surname First)'                text     layoutlm/underline (review)
+p1 phone_no_2                   'Phone No.'                                   phone    layoutlm/underline (review)
+p1 address_of_usual_place_of_residence_2 'Address of Usual Place of Residence'         text     layoutlm/underline (review)
+p1 national_id_2                'National ID'                                 unknown  layoutlm/underline (review)
+p1 age                          'Age'                                         number   layoutlm/underline
+p1 nationality_2                'Nationality'                                 choice   layoutlm/printed_options (review)
+p1 ethnic_origin_2              'Ethnic Origin'                               unknown  layoutlm/underline (review)
+p1 if_nigerian_a_state_of_origin_2 'If Nigerian (a) State of Origin'             text     layoutlm/underline (review)
+p1 literate_iliterate           'Literate/Iliterate'                          choice   layoutlm/printed_options
+p1 if_literate_level_of_education_2 'If Literate, Level of Education'             unknown  layoutlm/underline (review)
+p1 occupation_2                 'Occupation'                                  text     layoutlm/underline (review)
+p1 relationship_to_child        'Relationship to child'                       unknown  layoutlm/underline
+p1 full_name_surname_first      'Full name (Surname First)'                   text     layoutlm/underline
+p1 phone_no_3                   'Phone No.'                                   phone    layoutlm/comb (review)
+p1 address_of_usual_place_of_residence_3 'Address of Usual Place of Residence'         text     layoutlm/underline (review)
+p1 national_id_3                'National ID'                                 unknown  layoutlm/comb (review)
+44 fields, 8 sections. Saved samples/actual_nigerian_forms/birthReg_fields_v2.json and samples/actual_nigerian_forms/birthReg_boxes_v2.png (red = label, blue = answer area, green = section).
+
+real	2m6.974s
+user	0m0.015s
+sys	0m0.016s

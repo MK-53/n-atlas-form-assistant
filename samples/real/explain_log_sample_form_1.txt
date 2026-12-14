@@ -1,0 +1,42 @@
+.venv\Scripts\python.exe : 
+At line:4 char:1
++ .venv\Scripts\python.exe explain.py samples\real\sample_form_1.pdf -- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/205 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 205/205 [00:00<00:00, 3233.24it/s]
+analysed samples\real\sample_form_1.pdf in 27.5s -> sample_form_1_fields_run.json
+5 of 5 fields are asked; explaining them in Hausa...
+  [1/5]   44.4s  ok         'Please enter your name'
+  [2/5]   41.2s  ok         'Please select an item from the combo/dropdown list'
+  [3/5]   28.1s  ok         'Check all that apply'
+  [4/5]   15.5s  ok         'Name of Dependent'
+  [5/5]   12.0s  ok         'Age of Dependent'
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Please enter your name         | Don Allah a shigar da sunan ku | Rubuta sunan ku na farko da na karshe a cikin wannan filin. 
+                               |                                | Misali, John Doe.                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Please select an item from the | Don Allah zaɓi abu daga jerin  | Zaɓi ɗaya daga cikin zaɓuɓɓukan da aka bayar.               
+combo/dropdown list            | haɗin gwiwa/zaɓi               |                                                             
+  option: Choice 1             | Zabin 1                        | -                                                           
+  option: Choice 2             | Zabin 2                        | -                                                           
+  option: Choice 3             | Zabin 3                        | -                                                           
+  option: Choice 4             | Zabin 4                        | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Check all that apply           | Duk wanda ya dace              | Zaɓi duk zaɓuɓɓukan da suka dace.                           
+  option: Option 1             | Zaɓi 1                         | -                                                           
+  option: Option 2             | Zaɓi 2                         | -                                                           
+  option: Option 3             | Zaɓi 3                         | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Name of Dependent              | Sunan Mai Dogaro               | Rubuta sunan wanda kuke dogara da shi. Misali, sunan abokin 
+                               |                                | tarayya ko yaro.                                            
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Age of Dependent               | Shekarun Dogaro                | Shigar da shekarun mutumin da kake son taimakawa.           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+5 fields (5 ok); per field: mean 28.2s, min 12.0s, max 44.4s; total 168.6s.
+0 fields not asked (office use, signature, read-only, hidden...).
+Saved samples\real\sample_form_1_explanations_hausa.json. review_status: unreviewed_model_output - a fluent speaker must check it.

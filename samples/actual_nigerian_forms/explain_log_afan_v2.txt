@@ -1,0 +1,89 @@
+21 of 25 fields are asked; explaining them in Hausa...
+  [1/21]   44.5s  ok         'Full Name'
+  [2/21]   14.5s  ok         'Residential Address'
+  [3/21]   13.7s  ok         'Ward/Village/Town'
+  [4/21]   23.6s  ok         'Local Government Area'
+  [5/21]   11.7s  ok         'State'
+  [6/21]   14.5s  ok         'E-mail'
+  [7/21]   12.4s  ok         'Date of Birth'
+  [8/21]   12.1s  ok         'Telephone'
+  [9/21]   16.1s  ok         'Agric. Business/Farm Address'
+  [10/21]   15.8s  ok         'Major Commodity Association'
+  [11/21]   17.2s  ok         'Other Commodity Association'
+  [12/21]   12.4s  ok         'How Long'
+  [13/21]   11.3s  ok         'Registration No.'
+  [14/21]   14.5s  ok         'Rank in the Association'
+  [15/21]   23.5s  ok         'Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)'
+  [16/21]   18.8s  ok         'Size of Farm(s) /Agric. Business'
+  [17/21]   18.6s  ok         'Type / Livestock'
+  [18/21]   16.2s  ok         'Bank Details'
+  [19/21]   24.0s  ok         'Input Uses - Types, Quantities and Sources'
+  [20/21]   25.9s  ok         'Have you ever taken Insurance on your farm or Agric. Business'
+  [21/21]   20.9s  ok         'Next of Kin'
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Full Name                      | Cikakken Suna                  | Ku rubuta cikakken sunan ku a nan.                          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Residential Address            | Adireshin Gida                 | Don Allah a ba da adireshin gidan ku a cikin wannan filin.  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Ward/Village/Town              | Ward/Village/Town              | Rubuta sunan Ward, Village, ko Town inda kake.              
+  NEEDS REVIEW                 | -                              | label left in English; informal address (kake)              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Local Government Area          | Yankin Gudanarwa na Gida       | Wannan filin yana buƙatar ku bayyana yankin gudanarwa da    
+                               |                                | kuke son rajista a ciki.                                    
+-------------------------------+--------------------------------+-------------------------------------------------------------
+State                          | Jihar                          | Wace jiha kake da ita?                                      
+  NEEDS REVIEW                 | -                              | informal address (kake)                                     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+E-mail                         | Imel                           | Ku shigar da adireshin imel ɗinku na musamman.              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Date of Birth                  | Ranar Haihuwa                  | Ranar da aka haife ku.                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Telephone                      | Lambar Waya                    | Shigar da lambar wayarka ta sirri.                          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Agric. Business/Farm Address   | Adireshin Kasuwancin Noma/Farm | Don Allah a ba da adireshin kasuwancin noma ko gonar ku.    
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Major Commodity Association    | Babban Sashen Kasuwanci        | Don Allah a ba da sunan kungiyar da kuke so ku yi rajista a 
+                               |                                | ciki.                                                       
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Other Commodity Association    | Sauran Kayayyakin Haɗin Gwiwa  | Don Allah ku bayyana wasu kayayyakin da suka shafi haɗin    
+                               |                                | gwiwa.                                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+How Long                       | Yawan Lokaci                   | Yawan lokacin da kuka kasance memba.                        
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Registration No.               | Rajistar No.                   | Lambar rajista ta ku.                                       
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Rank in the Association        | Matsayin a cikin Ƙungiyar      | Matsayin ku a cikin ƙungiyar.                               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Are you a service provider     | Shin kai mai samar da sabis ne | Bayyana ko kai mai samar da sabis ne ko a'a.                
+(Agric input, Dealer,          | (Shigar Noma, Dillali, Mai     |                                                             
+Processor, Marketer, Other     | sarrafa, Mai tallata, Sauran   |                                                             
+(Specify)                      | (A bayyana))?                  |                                                             
+  NEEDS REVIEW                 | -                              | informal address (kai)                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Size of Farm(s) /Agric.        | Girman Gona(s) / Kasuwancin    | Girman gonakin da kuka yi aiki da shi ko kasuwancin noma.   
+Business                       | Noma                           |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Type / Livestock               | Nau'in / Dabbobi               | Don Allah a ba da bayanai game da nau'in ko dabbobin da kuke
+                               |                                | son yin rajista.                                            
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Bank Details                   | Bayanan Banki                  | Don Allah a ba da bayanan bankin ku don biyan kuɗin ku.     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Input Uses - Types, Quantities | Shigar da Amfani - Nau'o'i,    | Don Allah a ba da bayanai game da amfani da ku, ciki har da 
+and Sources                    | Yawa da Hanyoyin               | nau'o'i, yawa, da hanyoyin da kuka samo su.                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Have you ever taken Insurance  | Kuna da ku taba daukar inshora | Ku amsa da "eh" ko "a'a" idan kun taba daukar inshora.      
+on your farm or Agric.         | a gonar ku ko kasuwancin noma? |                                                             
+Business                       |                                |                                                             
+  option: Yes                  | Ee                             | -                                                           
+  option: No                   | A'a                            | -                                                           
+  NEEDS REVIEW                 | -                              | quotes text not in the field data: 'eh'                     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Next of Kin                    | Mahaifiyar da ta gabata        | Wannan filin yana neman sunan wanda zai kasance don sanar da
+                               |                                | ku idan wani abu ya faru da ku.                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+21 fields (21 ok); per field: mean 18.2s, min 11.3s, max 44.5s; total 382.1s.
+4 of 21 flagged needs_review by the automatic checks (see review_reasons).
+4 fields not asked (office use, signature, read-only, hidden...).
+Saved samples\manual\afan_explanations_hausa_v2.json. review_status: unreviewed_model_output - a fluent speaker must check it.

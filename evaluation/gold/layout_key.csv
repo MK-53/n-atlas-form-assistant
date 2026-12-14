@@ -1,0 +1,198 @@
+Form,Page,Field label,Sub-field,Type,Options,Ask user?,Notes
+F01,1,Date,,date,,yes,Day/Month/Year boxes; captions printed under the boxes
+F01,1,BVN,,number,,yes,11 digit boxes
+F01,1,Please tick required section as appropriate (Customer Details),,yes_no,,yes,Single checkbox beside a heading bar; the printed text is not a normal label
+F01,1,Account No.,,number,,yes,Digit boxes; shares a line with Releasing Branch
+F01,1,Releasing Branch,,text,,yes,Same line as Account No.
+F01,1,Account Name,,text,,yes,
+F01,1,Card Type,,choice,MasterCard Dollar; Visa Card Dollar; Naira MasterCard,yes,Checkbox is to the RIGHT of each option; two blocks side by side
+F01,1,PIN Type,,choice,MasterCard Dollar; Visa Card Dollar; Naira MasterCard,yes,"Same option names as Card Type, repeated in the second block (known weakness: identical option text)"
+F01,1,Please tick required section as appropriate (Proxy Details),,yes_no,,yes,Single checkbox beside a heading bar
+F01,1,Proxy Name,,text,,yes,
+F01,1,Phone No.,,phone,,yes,Digit boxes
+F01,1,Authorized Signatory (left),,text,,no,Signature line; label under the line
+F01,1,Authorized Signatory (right),,text,,no,Two identical labels side by side
+F01,2,CIS,,text,,no,For Official Use; 'Name/Signature/Date' printed under the line
+F01,2,OPS Head,,text,,no,For Official Use; same layout as CIS
+F02,1,Date,,date,,yes,Day/Month/Year boxes
+F02,1,BVN,,number,,yes,11 digit boxes on the left
+F02,1,Account No,,number,,yes,"Digit boxes on the same row as BVN, far right"
+F02,1,I hereby attest that the above information is true and complete,,yes_no,,yes,Single checkbox to the left of the text
+F02,1,BVN Correction - Please tick options to be corrected,,choice,Surname; First Name; Middle Name; Phone Number; Email,yes,Five independent checkboxes in one row (multiple allowed)
+F02,1,Gender,,choice,Male; Female,yes,Checkbox before each option
+F02,1,First Name,Current Detail,text,,yes,Two-column table: Current Detail and New Detail share the row label
+F02,1,First Name,New Detail,text,,yes,Same label as the Current Detail field
+F02,1,Middle Name,Current Detail,text,,yes,Two-column table: Current Detail and New Detail share the row label
+F02,1,Middle Name,New Detail,text,,yes,Same label as the Current Detail field
+F02,1,Surname,Current Detail,text,,yes,Two-column table: Current Detail and New Detail share the row label
+F02,1,Surname,New Detail,text,,yes,Same label as the Current Detail field
+F02,1,Email,Current Detail,email,,yes,Two-column table: Current Detail and New Detail share the row label
+F02,1,Email,New Detail,email,,yes,Same label as the Current Detail field
+F02,1,Phone Number,Current Detail,phone,,yes,Two-column table: Current Detail and New Detail share the row label; digit boxes
+F02,1,Phone Number,New Detail,phone,,yes,Same label as the Current Detail field
+F02,1,Others (Please specify),,text,,yes,One line across both columns
+F02,1,Reason for Change,,text,,yes,
+F02,1,Kindly take this as an instruction to reflect the above correction on my account(s) with the bank,,yes_no,,yes,Checkbox to the left; long sentence
+F02,1,I understand that I am obliged to reflect the changes made herein on my account(s) with other bank(s),,yes_no,,yes,Checkbox to the left; long sentence
+F02,1,Authorized Signatory,,text,,no,Signature line
+F02,1,Type of Discrepancy,,choice,Major; Minor,no,For Official Use
+F02,1,Customer ID,,text,,no,For Official Use; same row as Type of Discrepancy
+F02,1,Remarks,,text,,no,For Official Use
+F02,1,Verification Officer,,text,,no,For Official Use; two fields on one row
+F02,1,Operations Head,,text,,no,For Official Use
+F03,1,Bank Draft Number,,text,,yes,"Underscore line top right, above Section A"
+F03,1,1. Name (Surname First),Surname First,text,,yes,One long line with two printed captions under it
+F03,1,1. Name (Other Names),Other Names,text,,yes,Second half of the same line
+F03,1,2. JAMB REG. NO.,,text,,yes,No line printed; answer goes in blank space
+F03,1,3. UTME SCORE (400),,number,,yes,No line printed; three score labels stacked
+F03,1,PUTME SCORE (400),,number,,yes,No line printed
+F03,1,AVERAGE SCORE,,number,,yes,No line printed
+F03,1,Subjects - 1. ENG,score,number,,yes,Table without lines; 'ENG' is pre-printed
+F03,1,Subjects - 2.,subject name,text,,yes,Table without lines
+F03,1,Subjects - 2.,score,number,,yes,Table without lines
+F03,1,Subjects - 3.,subject name,text,,yes,Table without lines
+F03,1,Subjects - 3.,score,number,,yes,Table without lines
+F03,1,Subjects - 4.,subject name,text,,yes,Table without lines
+F03,1,Subjects - 4.,score,number,,yes,Table without lines
+F03,1,Total (100%),,number,,yes,Underscore line
+F03,1,4. Choice of University - 1st,Faculty,text,,yes,'UNN' is pre-printed; columns without lines
+F03,1,4. Choice of University - 1st,Department,text,,yes,
+F03,1,4. Choice of University - 2nd,University,text,,yes,
+F03,1,4. Choice of University - 2nd,Faculty,text,,yes,
+F03,1,4. Choice of University - 2nd,Department,text,,yes,
+F03,1,SECTION B 1. Name of Staff (Parent/Staff),,text,,yes,Underscore line on the right
+F03,1,SECTION B 2. Department,,text,,yes,
+F03,1,SECTION B 3. Date of 1st Appointment to the University of Nigeria,,date,,yes,Superscript 'st' in the label
+F03,1,SECTION B 4. Number of Years served,,number,,yes,
+F03,1,SECTION B 5. Relationship of the candidate to the staff,,choice,spouse; child; staff,yes,"Options printed inside the label in brackets, not as boxes"
+F03,1,SECTION B 6. Staff File No,,text,,yes,
+F03,1,SECTION C Subjects - 1. English,score,number,,yes,Table without lines; 'English' pre-printed
+F03,1,SECTION C Subjects - 2.,subject name,text,,yes,Table without lines
+F03,1,SECTION C Subjects - 2.,score,number,,yes,Table without lines
+F03,1,SECTION C Subjects - 3.,subject name,text,,yes,Table without lines
+F03,1,SECTION C Subjects - 3.,score,number,,yes,Table without lines
+F03,1,SECTION C Subjects - 4.,subject name,text,,yes,Table without lines
+F03,1,SECTION C Subjects - 4.,score,number,,yes,Table without lines
+F03,1,SECTION C Total (100%),,number,,yes,Underscore line
+F03,2,1. Name (Surname first),Surname first,text,,yes,Repeat of the page 1 name block
+F03,2,1. Name (Other Names),Other Names,text,,yes,
+F03,2,2. JAMB Reg. No.,,text,,yes,No line printed
+F03,2,3. Choice of University - 1st,Faculty,text,,yes,
+F03,2,3. Choice of University - 1st,Department,text,,yes,
+F03,2,3. Choice of University - 2nd,Faculty,text,,yes,
+F03,2,3. Choice of University - 2nd,Department,text,,yes,
+F03,2,4. Direct Entry Qualifications,Subject/Course (3 rows),text,,yes,"Real table with ruled cells: 3 blank rows x 6 columns (Subject/Course, A' Level, HD, NCE, Degree, Others); decide how a table is represented before scoring"
+F03,2,4. Direct Entry Qualifications,Grade - A' Level (3 rows),text,,yes,Blank grid: counted as one field per column (decision D-12)
+F03,2,4. Direct Entry Qualifications,Grade - HD (3 rows),text,,yes,Blank grid: counted as one field per column (decision D-12)
+F03,2,4. Direct Entry Qualifications,Grade - NCE (3 rows),text,,yes,Blank grid: counted as one field per column (decision D-12)
+F03,2,4. Direct Entry Qualifications,Grade - Degree (3 rows),text,,yes,Blank grid: counted as one field per column (decision D-12)
+F03,2,4. Direct Entry Qualifications,Grade - Others (3 rows),text,,yes,Blank grid: counted as one field per column (decision D-12)
+F03,2,SECTION D I hereby certify that,,text,,no,Completed by Head of Department / Dean
+F03,2,SECTION D is a staff of the Department of,,text,,no,
+F03,2,SECTION D Name of Dean of Faculty,,text,,no,Label under the line
+F03,2,SECTION D Name of Head of Department,,text,,no,Label under the line
+F03,2,SECTION D Signature of Dean of Faculty,,text,,no,
+F03,2,SECTION D Signature of Head of Department,,text,,no,
+F03,2,SECTION D Date and Official Stamp,Dean of Faculty,date,,no,Under the Dean signature. Missing from the first draft of the key.
+F03,2,SECTION D Date and Official Stamp,Head of Department,date,,no,Under the Head of Department signature. Missing from the first draft.
+F03,2,SECTION E 1. That Prof/Rev/Dr/Mr/Mrs/Miss,,text,,no,Completed by the Registrar's office
+F03,2,SECTION E 2. candidate is the biological child/spouse of the staff,,yes_no,Yes; No,no,"'Yes ( ) No ( )' typed with brackets, not drawn boxes"
+F03,2,SECTION E 3. Any other information,,text,,no,
+F03,2,SECTION E Name of officer in full,,text,,no,Three labelled lines on two rows
+F03,2,SECTION E Signature,,text,,no,
+F03,2,SECTION E Date with official stamp,,text,,no,
+F03,3,Faculty,,text,,unclear,"Slip page; no lines at all, only 'label:'. Unclear who completes it - decide with the group"
+F03,3,Department,,text,,unclear,
+F03,3,Course Shopping into,,text,,unclear,
+F03,3,Name,,text,,unclear,
+F03,3,Sex,,text,,unclear,No options printed (Male/Female not shown)
+F03,3,State of Origin,,text,,unclear,
+F03,3,JAMB Reg. No.,,text,,unclear,
+F03,3,1st choice University,,text,,unclear,
+F03,3,1st Choice Course,,text,,unclear,
+F03,3,Screening Score (400),,number,,unclear,
+F03,3,UME Score (400),,number,,unclear,
+F03,3,Average Score,,number,,unclear,
+F03,3,Bank,,text,,unclear,
+F04,1,* TITLE (Mr / Mrs / Master / Miss / Ms),,choice,Mr; Mrs; Master; Miss; Ms,yes,Options only in the label; six small write-in boxes
+F04,1,* LASTNAME,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* FIRST NAME,,text,,yes,Write-in boxes (one letter per box)
+F04,1,MIDDLE NAME,,text,,yes,Write-in boxes (one letter per box)
+F04,1,OTHER NAMES,,text,,yes,Write-in boxes (one letter per box)
+F04,1,MAIDEN NAME,,text,,yes,Write-in boxes (one letter per box)
+F04,1,Previous Surname,,text,,yes,Section B: name changed before
+F04,1,Previous First Name,,text,,yes,Section B
+F04,1,Previous Middle Name,,text,,yes,Section B
+F04,1,ARE YOU HOMELESS? YES [ ] NO [ ],,yes_no,Yes; No,yes,Heading-style row with two small tick boxes
+F04,1,* TOWN/CITY OF RESIDENCE,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* COUNTRY OF RESIDENCE,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* STATE OF RESIDENCE,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* LOCAL GOVERNMENT AREA OF RESIDENCE,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* ADDRESS OF RESIDENCE,,text,,yes,Two rows of boxes
+F04,1,POSTAL CODE,,number,,yes,"Small box group at the right, labelled underneath"
+F04,1,* DATE OF BIRTH,D D M M Y Y Y Y,date,,yes,"Eight boxes with D, M, Y hints printed inside"
+F04,1,* DATE OF BIRTH VERIFICATION,,choice,Verified; Approximate; Declared,yes,"Three options, each with a box"
+F04,1,* PLACE OF BIRTH - COUNTRY,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* PLACE OF BIRTH - STATE,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* PLACE OF BIRTH - LGA,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* PLACE OF ORIGIN - COUNTRY,Applicant (Where are you from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - STATE,Applicant (Where are you from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - LGA,Applicant (Where are you from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - TOWN,Applicant (Where are you from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - COUNTRY,Father (Where is your father from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - STATE,Father (Where is your father from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - LGA,Father (Where is your father from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - TOWN,Father (Where is your father from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - COUNTRY,Mother (Where is your mother from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - STATE,Mother (Where is your mother from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - LGA,Mother (Where is your mother from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* PLACE OF ORIGIN - TOWN,Mother (Where is your mother from?),text,,yes,"Same label repeats in sections E, F and G"
+F04,1,* GENDER (M / F),,choice,M; F,yes,One box on the same row as TRIBAL MARKS and HAIR COLOUR
+F04,1,TRIBAL MARKS,,yes_no,,yes,Single tick box
+F04,1,HAIR COLOUR,,text,,yes,Write-in boxes on the same row
+F04,1,HUNCH BACK,,yes_no,,yes,Single tick box
+F04,1,* HEIGHT (centimetres),,number,,yes,Three boxes
+F04,1,VISIBLE SCARS,,yes_no,,yes,Single tick box
+F04,1,OTHERS (physical features),,text,,yes,"Write-in boxes after VISIBLE SCARS; label is just ""OTHERS"""
+F04,1,* RESIDENCE STATUS,,choice,Birth; Naturalization; Registration,yes,"Three options, each with a box"
+F04,1,* NATIONALITY,,text,,yes,Write-in boxes (one letter per box)
+F04,1,"PHYSICAL CHALLENGES (Blind, Deaf, Dumb, Paralyzed, Others)",,choice,Blind; Deaf; Dumb; Paralyzed; Others,yes,"Five separate tick boxes, more than one allowed. Heading reads ""NY PHYSICAL CHALLENGES?"""
+F04,1,PHYSICAL CHALLENGES - OTHERS (specify),,text,,yes,Write-in boxes after OTHERS
+F04,1,* CARD TYPE,,text,,yes,Write-in boxes (one letter per box)
+F04,1,* ISSUING BANK,,text,,yes,Write-in boxes (one letter per box)
+F04,1,NATIONAL IDENTIFICATION NUMBER (NIN),,number,,unclear,For applicant's personal data UPDATE only: unclear whether a new applicant is asked
+F05,1,APPLICANT'S REF NUMBER,,text,,yes,Blank line inside a box on the right
+F05,1,I ... OF (first guarantor full name),,text,,yes,"Label is only ""I""; line is typed dots"
+F05,1,HOME ADDRESS (first guarantor),,text,,yes,"Typed-dot line; label ""AND"" ends the line"
+F05,1,OFFICE ADDRESS (first guarantor),,text,,yes,Typed-dot line
+F05,1,STAND AS GUARANTOR FOR (first guarantor),,text,,yes,Applicant name; typed-dot line
+F05,1,NAME OF FIRST GUARANTOR,,text,,yes,Bold label; typed-dot line
+F05,1,SIGNATURE (first guarantor),,text,,no,Handwritten signature
+F05,1,PHONE (first guarantor),,phone,,yes,Same line as SIGNATURE and DATE
+F05,1,DATE (first guarantor),,date,,yes,Same line as SIGNATURE and PHONE
+F05,1,I ... OF (second guarantor full name),,text,,yes,"Label is only ""I""; line is typed dots"
+F05,1,HOME ADDRESS (second guarantor),,text,,yes,"Typed-dot line; label ""AND"" ends the line"
+F05,1,OFFICE ADDRESS (second guarantor),,text,,yes,Typed-dot line
+F05,1,STAND AS GUARANTOR FOR (second guarantor),,text,,yes,Applicant name; typed-dot line
+F05,1,NAME OF SECOND GUARANTOR,,text,,yes,Bold label; typed-dot line
+F05,1,SIGNATURE (second guarantor),,text,,no,Handwritten signature
+F05,1,PHONE (second guarantor),,phone,,yes,Same line as SIGNATURE and DATE
+F05,1,DATE (second guarantor),,date,,yes,Same line as SIGNATURE and PHONE
+F05,1,APPLICANT'S NAME,,text,,yes,Typed-dot line at the bottom
+F05,1,SIGNATURE/DATE (applicant),,text,,unclear,One line for signature and date together
+F06,1,1 Name of entity/individual,,text,,yes,Long printed label
+F06,1,"2 Business name/disregarded entity name, if different from above",,text,,yes,
+F06,1,3a Federal tax classification,,choice,Individual/sole proprietor; C corporation; S corporation; Partnership; Trust/estate; LLC; Other,yes,Seven tick boxes in one row; pick only one
+F06,1,"3a LLC: tax classification (C, S or P)",,text,,yes,Only if LLC is ticked
+F06,1,3a Other (see instructions),,text,,yes,Only if Other is ticked
+F06,1,"3b Foreign partners, owners or beneficiaries",,yes_no,,yes,Single tick box on the right
+F06,1,4 Exempt payee code (if any),,text,,yes,Small box on the right
+F06,1,4 Exemption from FATCA reporting code (if any),,text,,yes,Small box on the right
+F06,1,"5 Address (number, street, and apt. or suite no.)",,text,,yes,
+F06,1,"6 City, state, and ZIP code",,text,,yes,
+F06,1,Requester's name and address (optional),,text,,yes,"Box on the right, two lines"
+F06,1,7 List account number(s) here (optional),,text,,yes,
+F06,1,Social security number,,number,,yes,Boxes split 3-2-4
+F06,1,Employer identification number,,number,,yes,Boxes split 2-7
+F06,1,Part II Signature of U.S. person,,text,,no,Signature line
+F06,1,Part II Date,,date,,yes,Next to the signature

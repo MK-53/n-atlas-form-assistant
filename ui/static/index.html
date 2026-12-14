@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Form Assistant</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="4" y="3" width="28" height="30" rx="2" class="brand-slip"/><path d="M4 11h28" class="brand-perf"/><path d="M9 18h18M9 24h12" class="brand-rule"/><path d="M20 26.5l3 3 6-7" class="brand-tick"/></svg>
+    <span class="brand-text"><span class="brand-name">Form Assistant</span><span class="brand-sub">Works on this computer only</span></span>
+  </div>
+  <div class="topbar-side">
+    <button type="button" class="lang-chip" id="lang-chip" hidden></button>
+    <p class="models" id="models" aria-live="polite"></p>
+    <button type="button" class="btn btn-ghost btn-small" id="delete-data" hidden>Delete my data</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Steps" hidden>
+  <ol>
+    <li><button type="button" class="step" data-step="1"><span class="step-n">1</span><span class="step-t" data-l="tab_form">The form</span></button></li>
+    <li><button type="button" class="step" data-step="2"><span class="step-n">2</span><span class="step-t" data-l="tab_questions">The questions</span></button></li>
+    <li><button type="button" class="step" data-step="3"><span class="step-n">3</span><span class="step-t" data-l="tab_fill">Fill and download</span></button></li>
+  </ol>
+</nav>
+
+<main class="desk">
+  <section class="task" aria-live="polite">
+
+    <!-- Welcome: the language comes first -->
+    <div class="pane pane-welcome" data-pane="0">
+      <div class="cover">
+        <h1 class="greet-wall pane-title" tabindex="-1">
+          <span lang="ha">Sannu</span>
+          <span lang="yo">Ẹ kú àbọ̀</span>
+          <span lang="ig">Nnọọ</span>
+          <span lang="en">Welcome</span>
+        </h1>
+        <p class="cover-lead">This app helps you fill in a form. It asks you each question in your language and writes your answers into the form in English.</p>
+      </div>
+      <fieldset class="lang-slips" id="languages">
+        <legend class="lang-legend">Choose your language</legend>
+        <label class="lang-slip" data-tint="green"><input type="radio" name="language" value="hausa"><span class="slip-stub" lang="ha" aria-hidden="true">Sannu</span><span class="slip-body"><span class="tile-main" lang="ha">Harshen Hausa</span><span class="tile-sub">Hausa</span></span></label>
+        <label class="lang-slip" data-tint="pink"><input type="radio" name="language" value="yoruba"><span class="slip-stub" lang="yo" aria-hidden="true">Ẹ kú àbọ̀</span><span class="slip-body"><span class="tile-main" lang="yo">Èdè Yorùbá</span><span class="tile-sub">Yoruba</span></span></label>
+        <label class="lang-slip" data-tint="yellow"><input type="radio" name="language" value="igbo"><span class="slip-stub" lang="ig" aria-hidden="true">Nnọọ</span><span class="slip-body"><span class="tile-main" lang="ig">Asụsụ Igbo</span><span class="tile-sub">Igbo</span></span></label>
+        <label class="lang-slip" data-tint="blue"><input type="radio" name="language" value="english"><span class="slip-stub" aria-hidden="true">Hello</span><span class="slip-body"><span class="tile-main">English</span><span class="tile-sub">The questions as printed</span></span></label>
+      </fieldset>
+      <p class="note" id="local-note" hidden>The N-ATLaS model writes each question in <span id="local-note-name">Hausa</span> and explains it. This runs on this computer and takes about 20 seconds per question the first time.</p>
+      <div class="actions">
+        <button type="button" class="btn btn-primary btn-big" id="language-go" disabled><span class="bl">Choose a language</span></button>
+      </div>
+      <div id="language-progress" hidden></div>
+    </div>
+
+    <!-- Step 1: the form -->
+    <div class="pane" data-pane="1" hidden>
+      <article class="slip" data-tint="green">
+        <header class="slip-head"><span class="slip-title" data-l="tab_form">The form</span><span class="serial">No. 0001</span></header>
+        <div class="slip-body-in">
+          <div id="upload-start" class="intro">
+            <div class="intro-text">
+              <h1 class="pane-title" tabindex="-1">Upload the form</h1>
+              <p class="lead">Choose the PDF of the form you need to fill in. Forms with answer boxes, typed forms and scanned forms all work, and so does a photo of a paper form (JPEG or PNG): take it straight on, flat, in good light.</p>
+              <p class="note">The file stays on this computer. Nothing is sent to the internet.</p>
+            </div>
+            <label class="drop" id="drop">
+              <input type="file" id="file" accept="application/pdf,.pdf,image/jpeg,image/png,.jpg,.jpeg,.png" class="visually-hidden">
+              <svg class="drop-art" viewBox="0 0 160 120" aria-hidden="true">
+                <rect x="30" y="18" width="100" height="92" rx="3" class="art-slip art-back"/>
+                <rect x="20" y="10" width="100" height="92" rx="3" class="art-slip art-mid"/>
+                <rect x="10" y="2" width="100" height="92" rx="3" class="art-slip"/>
+                <path d="M10 22h100" class="art-perf"/>
+                <path d="M22 42h76M22 58h76M22 74h50" class="art-rule"/>
+                <path d="M26 54c8-6 16 4 24-2s14 2 20-2" class="art-carbon"/>
+              </svg>
+              <span class="drop-main"><span class="bl" data-l="choose_file">Choose a PDF or photo</span></span>
+              <span class="drop-hint">or drag it here</span>
+            </label>
+          </div>
+          <div id="upload-progress" hidden></div>
+          <div id="upload-done" hidden>
+            <h1 class="pane-title" tabindex="-1">The form is ready</h1>
+            <dl class="facts" id="facts"></dl>
+            <p class="note" id="analysis-note" hidden></p>
+            <p class="notice" id="language-notice" hidden></p>
+            <div class="actions">
+              <button type="button" class="btn btn-primary btn-big" data-go="2"><span class="bl" data-l="start_questions">Start the questions</span></button>
+              <button type="button" class="btn btn-quiet" id="another">Use another form</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Step 2: one slip per question -->
+    <div class="pane pane-questions" data-pane="2" hidden>
+      <h1 class="pane-title visually-hidden" tabindex="-1">Answer the questions</h1>
+      <details class="overview" id="overview">
+        <summary id="overview-summary">All questions</summary>
+        <div id="overview-list"></div>
+      </details>
+      <article class="slip question" id="question" data-tint="pink"></article>
+      <details class="where" id="where-narrow">
+        <summary>Show where this goes on the form</summary>
+        <div class="where-slot"></div>
+      </details>
+    </div>
+
+    <!-- Step 3: fill -->
+    <div class="pane" data-pane="3" hidden>
+      <article class="slip" data-tint="yellow">
+        <header class="slip-head"><span class="slip-title" data-l="tab_fill">Fill and download</span><span class="serial" id="fill-serial">No. 0003</span></header>
+        <div class="slip-body-in">
+          <h1 class="pane-title" tabindex="-1">Fill the form</h1>
+          <div id="fill-start">
+            <p class="lead" id="fill-count"></p>
+            <div class="warning" id="fill-warning" hidden></div>
+            <div class="actions">
+              <button type="button" class="btn btn-primary btn-big" id="fill-go"></button>
+              <button type="button" class="btn btn-quiet" data-go="2"><span class="bl" data-l="back_questions">Back to the questions</span></button>
+            </div>
+            <ol class="review" id="fill-review" aria-label="Your answers"></ol>
+          </div>
+          <div id="fill-progress" hidden></div>
+          <div id="fill-done" hidden>
+            <div class="actions">
+              <a class="btn btn-primary btn-big" id="download" href="#">Download</a>
+              <a class="btn btn-quiet" id="open-filled" href="#" target="_blank" rel="noopener">Open in a new tab</a>
+              <button type="button" class="btn btn-quiet" id="fill-again">Fill again</button>
+            </div>
+            <div class="result">
+              <div id="fill-report"></div>
+              <iframe class="filled-view" id="filled-view" title="The filled form"></iframe>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="error" id="error" role="alert" hidden></p>
+  </section>
+
+  <aside class="stubs" id="stubs" aria-label="All questions" hidden>
+    <p class="stubs-title" id="stubs-title">Questions</p>
+    <div id="stub-list"></div>
+  </aside>
+
+  <aside class="sheet" id="sheet" aria-label="The form page" hidden>
+    <div class="sheet-bar">
+      <span class="sheet-title" id="sheet-title">The form</span>
+      <span class="pager" id="pager"></span>
+    </div>
+    <div class="sheet-page" id="sheet-page"></div>
+  </aside>
+</main>
+
+
+<dialog class="confirm" id="confirm">
+  <form method="dialog">
+    <h2 class="confirm-title">Delete your data?</h2>
+    <p>This removes the uploaded form, your answers and the filled form from this computer. You cannot undo it.</p>
+    <div class="actions">
+      <button class="btn btn-danger" value="yes">Delete my data</button>
+      <button class="btn btn-quiet" value="no">Keep it</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

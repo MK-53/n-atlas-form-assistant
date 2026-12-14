@@ -1,0 +1,35 @@
+Please enter your name
+  label   same    'Don Allah a shigar da sunan ku' -> 'Don Allah a shigar da sunan ku'
+  explanation changed
+  checks old: gives an example ('misali')
+  checks new: -
+Please select an item from the combo/dropdown list
+  label   CHANGED 'Don Allah zaɓi abu daga jerin haɗin gwiwa/zaɓi' -> 'Don zaɓar wani abu daga jerin haɗin gwiwa/zaɓi'
+  explanation changed
+  checks old: -
+  checks new: -
+Check all that apply
+  label   CHANGED 'Duk wanda ya dace' -> 'Zaɓi duk abin da ya dace'
+  explanation changed
+  checks old: -
+  checks new: -
+Name of Dependent
+  label   same    'Sunan Mai Dogaro' -> 'Sunan Mai dogaro'
+  explanation changed
+  checks old: gives an example ('misali')
+  checks new: -
+Age of Dependent
+  label   same    'Shekarun Dogaro' -> 'Shekarun Dogaro'
+  explanation changed
+  checks old: informal address (kake)
+  checks new: -
+
+Totals:
+  fields: 5
+  labels changed: 2
+  explanations changed: 5
+  flagged, old: 3
+  flagged, new: 0
+Check reasons (old -> new):
+  gives an example: 2 -> 0
+  informal address: 1 -> 0

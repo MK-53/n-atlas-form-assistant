@@ -1,0 +1,100 @@
+.venv\Scripts\python.exe : NOTE: pdfplumber reads 0 page(s) of samples\actual_nigerian_forms\birthRegFormNigeria.pdf, 
+the render 1; no text layer is used (every page is OCR'd).
+At line:4 char:1
++ .venv\Scripts\python.exe layout.py "$d\birthRegFormNigeria.pdf" --fie ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (NOTE: pdfplumbe...page is OCR'd).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: Could not find files for the given pattern(s).
+C:\Users\LC\Documents\ncair internship\data_science_advanced\n-atlas-form-assistant\.venv\Lib\site-packages\paddle\util
+s\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source 
+files may be required. You can download and install ccache from: 
+https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv6_medium_det', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\LC\.paddlex\official_models\PP-OCRv6_medium_det`.
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1102 16:30:30.608034 19812 onednn_context.cc:81] oneDNN v3.6.2
+Creating model: ('PP-OCRv6_medium_rec', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\LC\.paddlex\official_models\PP-OCRv6_medium_rec`.
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+NOTE: pdfplumber reads 0 page(s) of samples\actual_nigerian_forms\birthRegFormNigeria.pdf, the render 1; no text layer 
+is used (every page is OCR'd).
+
+Loading weights:   0%|          | 0/205 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 205/205 [00:00<00:00, 9001.69it/s]
+pdf_kind=flat_scanned method=layoutlm pages: p1=flat_scanned/ocr
+NOTE: p1 'Sex' is not a field: its answer is printed text ('Male/Female').
+NOTE: p1 'Nationality' is not a field: its answer is printed text ('Nigerian/Non Nigeria').
+p1 SECTION 'FEDERAL REPUBLIC OF NIGERIA' [layoutlm_header]
+p1 SECTION 'NATIONAL POPULATION COMMISSION' [layoutlm_header]
+p1 SECTION 'LIVE BIRTH REGISTRATION (FORM B.1)' [layoutlm_header]
+p1 SECTION '(All Entries in Block Letters)' [layoutlm_header]
+p1 SECTION 'Year' [larger_text_no_drawn_area] (review)
+p1 SECTION 'PARTICULARS OF CHILD' [layoutlm_header]
+p1 SECTION 'FOR OFFICIAL' [no_answer_area] (review)
+p1 SECTION 'Day' [no_answer_area] (review)
+p1 SECTION 'Literate/Illiterate' [no_answer_area] (review)
+p1 SECTION 'Literate/Iliterate' [no_answer_area] (review)
+p1 birth_certificate_no         'BIRTH CERTIFICATE No.'                       number   layoutlm/underline (review)
+p1 registration_centre          'Registration Centre'                         unknown  layoutlm/underline
+p1 birth_register_volume        'Birth Register Volume'                       unknown  layoutlm/underline
+p1 village_town                 'Village/Town'                                text     layoutlm/underline
+p1 entry_number                 'Entry Number'                                number   layoutlm/underline
+p1 local_government_area        'Local Government Area'                       choice   layoutlm/checkboxes
+p1 date_of_registration         'Date of Registration'                        date     layoutlm/underline
+p1 day                          'Day'                                         unknown  layoutlm/empty_below (review)
+p1 month                        'Month'                                       unknown  layoutlm/empty_below (review)
+p1 state                        'State'                                       choice   layoutlm/checkboxes (review)
+p1 name_of_child_surname_first  'Name of Child (Surname First)'               text     layoutlm/underline
+p1 date_of_birth                'Date of Birth'                               date     layoutlm/underline
+p1 year_2                       'Year'                                        unknown  layoutlm/layoutlm_answer
+p1 month_2                      'Month'                                       unknown  layoutlm/layoutlm_answer (review)
+p1 place_of_occurrence          'Place of occurrence'                         unknown  layoutlm/layoutlm_answer
+p1 others                       'Others'                                      unknown  layoutlm/underline
+p1 specify                      '(Specify)'                                   text     layoutlm/line_above
+p1 village_town_in_registration_area 'Village/Town (in Registration Area)'         text     layoutlm/empty_right (review)
+p1 type_of_birth_single_multiple 'Type of Birth: Single/Multiple'              unknown  layoutlm/empty_right (review)
+p1 birth_order                  'Birth Order'                                 unknown  layoutlm/underline
+p1 particulars_of_mother        'PARTICULARS OF MOTHER'                       unknown  layoutlm/underline_below (review)
+p1 name_in_full_surname_first   'Name in Full (Surname First)'                text     layoutlm/underline (review)
+p1 phone_no                     'Phone No.'                                   choice   layoutlm/checkboxes (review)
+p1 address_of_usual_place_of_residence 'Address of Usual Place of Residence'         text     layoutlm/underline (review)
+p1 national_id                  'National ID'                                 choice   layoutlm/checkboxes (review)
+p1 age_at_birth_of_child        'Age at Birth of Child'                       number   layoutlm/layoutlm_answer
+p1 marital_status               'Marital Status'                              unknown  layoutlm/layoutlm_answer
+p1 ethnic_origin                'Ethnic Origin'                               unknown  layoutlm/underline (review)
+p1 if_nigerian_a_state_of_origin 'If Nigerian (a) State of Origin'             text     layoutlm/underline (review)
+p1 if_literate_level_of_education 'If Literate, Level of Education'             unknown  layoutlm/underline (review)
+p1 occupation                   'Occupation'                                  text     layoutlm/underline (review)
+p1 particulars_of_father        'PARTICULARS OF FATHER'                       unknown  layoutlm/underline_below (review)
+p1 name_in_full_surname_first_2 'Name in Full (Surname First)'                text     layoutlm/underline (review)
+p1 phone_no_2                   'Phone No.'                                   choice   layoutlm/checkboxes (review)
+p1 address_of_usual_place_of_residence_2 'Address of Usual Place of Residence'         text     layoutlm/underline (review)
+p1 national_id_2                'National ID'                                 choice   layoutlm/checkboxes (review)
+p1 age                          'Age'                                         number   layoutlm/underline
+p1 year_18_nationality          'Year 18. Nationality'                        choice   layoutlm/checkboxes
+p1 ethnic_origin_2              'Ethnic Origin'                               choice   layoutlm/checkboxes (review)
+p1 if_nigerian_a_state_of_origin_2 'If Nigerian (a) State of Origin'             text     layoutlm/underline (review)
+p1 if_literate_level_of_education_2 'If Literate, Level of Education'             yes_no   layoutlm/underline (review)
+p1 occupation_2                 'Occupation'                                  text     layoutlm/underline (review)
+p1 particulars_of_informant     'PARTICULARS OF INFORMANT'                    yes_no   layoutlm/underline_below (review)
+p1 relationship_to_child        'Relationship to child'                       unknown  layoutlm/underline
+p1 full_name_surname_first      'Full name (Surname First)'                   text     layoutlm/underline
+p1 phone_no_3                   'Phone No.'                                   choice   layoutlm/checkboxes (review)
+p1 address_of_usual_place_of_residence_3 'Address of Usual Place of Residence'         text     layoutlm/underline (review)
+p1 national_id_3                'National ID'                                 choice   layoutlm/checkboxes (review)
+48 fields, 10 sections. Saved samples\actual_nigerian_forms\birthReg_fields.json and samples\actual_nigerian_forms\birthReg_boxes.png (red = label, blue = answer area, green = section).

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" font-family="Segoe UI, Arial, sans-serif" fill="none" stroke="#1d3557">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1d3557" stroke="none"/>
+    </marker>
+  </defs>
+  <style>
+    .box { stroke-width: 2; fill: #ffffff; }
+    .doc { stroke-width: 1.5; fill: #ffffff; }
+    .ln { stroke-width: 1.6; marker-end: url(#a); }
+    .t { fill: #1d3557; stroke: none; font-size: 17px; font-weight: 600; }
+    .s { fill: #1d3557; stroke: none; font-size: 13px; }
+    .m { fill: #1d3557; stroke: none; font-size: 12.5px; font-family: Consolas, 'Cascadia Mono', monospace; }
+    .frame { stroke-width: 1.2; stroke-dasharray: 6 5; }
+  </style>
+
+  <!-- frame: everything runs on this computer; the web UI drives every step -->
+  <rect class="frame" x="8" y="8" width="944" height="704" rx="10"/>
+  <text class="s" x="22" y="702">Everything runs on this computer. The web UI (python -m ui, ui/) runs these steps one after another.</text>
+
+  <!-- left inputs -->
+  <path class="doc" d="M30 22 h150 l20 20 v48 h-170 z"/>
+  <text class="t" x="44" y="56">form.pdf</text>
+  <text class="s" x="44" y="76">fillable, flat or scanned</text>
+
+  <rect class="doc" x="30" y="292" width="190" height="66" rx="30"/>
+  <text class="t" x="52" y="320">Person speaks</text>
+  <text class="s" x="52" y="340">microphone or audio file</text>
+
+  <rect class="doc" x="30" y="472" width="190" height="66" rx="30"/>
+  <text class="t" x="52" y="500">…or types</text>
+  <text class="s" x="52" y="520">the answer in the UI</text>
+
+  <!-- centre spine -->
+  <rect class="box" x="320" y="22" width="320" height="68" rx="8"/>
+  <text class="t" x="336" y="50">1. Read the words</text>
+  <text class="m" x="336" y="74">ocr.py · pdf_input.py</text>
+
+  <rect class="box" x="320" y="112" width="320" height="68" rx="8"/>
+  <text class="t" x="336" y="140">2. Find the fields</text>
+  <text class="m" x="336" y="164">layout.py · layout_lm.py · pdf_fields.py</text>
+
+  <rect class="box" x="320" y="202" width="320" height="68" rx="8"/>
+  <text class="t" x="336" y="230">3. Explain each question</text>
+  <text class="m" x="336" y="254">explain.py · model.py (N-ATLaS)</text>
+
+  <rect class="box" x="320" y="292" width="320" height="68" rx="8"/>
+  <text class="t" x="336" y="320">4. Speech to text</text>
+  <text class="m" x="336" y="344">asr.py (NCAIR Whisper models)</text>
+
+  <rect class="box" x="320" y="382" width="320" height="68" rx="8"/>
+  <text class="t" x="336" y="410">5. Answer into English</text>
+  <text class="m" x="336" y="434">voice_answers.py (N-ATLaS)</text>
+
+  <rect class="box" x="320" y="472" width="320" height="68" rx="8"/>
+  <text class="t" x="336" y="500">6. Fill and check</text>
+  <text class="m" x="336" y="524">fill_form.py · field_types.py</text>
+
+  <!-- right outputs -->
+  <path class="doc" d="M700 112 h200 l20 20 v48 h-220 z"/>
+  <text class="m" x="714" y="142">form_fields.json</text>
+  <text class="s" x="714" y="164">+ form_boxes.png picture</text>
+
+  <path class="doc" d="M700 202 h200 l20 20 v48 h-220 z"/>
+  <text class="m" x="714" y="232">form_explanations.json</text>
+  <text class="s" x="714" y="254">labels + explanations</text>
+
+  <path class="doc" d="M700 382 h200 l20 20 v48 h-220 z"/>
+  <text class="m" x="714" y="412">answers.json</text>
+  <text class="s" x="714" y="434">English answers by field</text>
+
+  <path class="doc" d="M360 582 h240 l20 20 v48 h-260 z"/>
+  <text class="m" x="376" y="612">form_filled.pdf</text>
+  <text class="s" x="376" y="634">+ a report for every field</text>
+
+  <!-- arrows: spine -->
+  <path class="ln" d="M200 56 H318"/>
+  <path class="ln" d="M480 90 V110"/>
+  <path class="ln" d="M480 180 V200"/>
+  <path class="ln" d="M480 360 V380"/>
+  <path class="ln" d="M480 540 V580"/>
+  <!-- 3 -> 4: the person reads the question, then answers -->
+  <path class="ln" d="M480 270 V290"/>
+  <text class="s" x="490" y="285">the person reads it, then answers</text>
+  <!-- inputs -->
+  <path class="ln" d="M220 325 H318"/>
+  <path class="ln" d="M220 505 H318"/>
+  <!-- outputs -->
+  <path class="ln" d="M640 146 H698"/>
+  <path class="ln" d="M640 236 H698"/>
+  <path class="ln" d="M640 416 H698"/>
+  <!-- answers.json feeds the fill -->
+  <path class="ln" d="M810 430 V506 H642"/>
+  <!-- form_fields.json is read by steps 3, 5 and 6 -->
+  <path class="ln" d="M920 156 H940 V560 H560 V542" stroke-dasharray="3 4"/>
+  <text class="s" x="660" y="580">form_fields.json is also read by steps 3, 5, 6</text>
+</svg>

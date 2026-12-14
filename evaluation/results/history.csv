@@ -1,0 +1,355 @@
+run,commit,subsystem,dataset,metric,value,hits,total,mode
+2026-11-06_1544,e738dcd,layout,"real forms, this code",recall,0.6323,98,155,slow
+2026-11-06_1544,e738dcd,layout,"real forms, this code",precision,0.5537,98,177,slow
+2026-11-06_1544,e738dcd,layout,"real forms, this code",F1,0.5904,196,332,slow
+2026-11-06_1544,e738dcd,layout,"real forms, this code",label accuracy,0.8061,79,98,slow
+2026-11-06_1544,e738dcd,layout,"real forms, this code",type accuracy,0.5612,55,98,slow
+2026-11-06_1544,e738dcd,layout,"real forms, this code",options accuracy,0.0909,1,11,slow
+2026-11-06_1544,e738dcd,layout,"real forms, this code",skip accuracy,0.5556,15,27,slow
+2026-11-06_1544,e738dcd,layout,F01,seconds,23.8,,,slow
+2026-11-06_1544,e738dcd,layout,F01,recall,0.6364,7,11,slow
+2026-11-06_1544,e738dcd,layout,F01,precision,0.5833,7,12,slow
+2026-11-06_1544,e738dcd,layout,F01,F1,0.6087,14,23,slow
+2026-11-06_1544,e738dcd,layout,F01,label accuracy,1.0,7,7,slow
+2026-11-06_1544,e738dcd,layout,F01,type accuracy,0.7143,5,7,slow
+2026-11-06_1544,e738dcd,layout,F01,options accuracy,0.0,0,2,slow
+2026-11-06_1544,e738dcd,layout,F01,skip accuracy,0.5,2,4,slow
+2026-11-06_1544,e738dcd,layout,F02,seconds,2.0,,,slow
+2026-11-06_1544,e738dcd,layout,F02,recall,0.65,13,20,slow
+2026-11-06_1544,e738dcd,layout,F02,precision,0.65,13,20,slow
+2026-11-06_1544,e738dcd,layout,F02,F1,0.65,26,40,slow
+2026-11-06_1544,e738dcd,layout,F02,label accuracy,0.9231,12,13,slow
+2026-11-06_1544,e738dcd,layout,F02,type accuracy,0.7692,10,13,slow
+2026-11-06_1544,e738dcd,layout,F02,options accuracy,0.5,1,2,slow
+2026-11-06_1544,e738dcd,layout,F02,skip accuracy,1.0,6,6,slow
+2026-11-06_1544,e738dcd,layout,F03,seconds,9.1,,,slow
+2026-11-06_1544,e738dcd,layout,F03,recall,0.4681,22,47,slow
+2026-11-06_1544,e738dcd,layout,F03,precision,0.4314,22,51,slow
+2026-11-06_1544,e738dcd,layout,F03,F1,0.449,44,98,slow
+2026-11-06_1544,e738dcd,layout,F03,label accuracy,0.5,11,22,slow
+2026-11-06_1544,e738dcd,layout,F03,type accuracy,0.2273,5,22,slow
+2026-11-06_1544,e738dcd,layout,F03,options accuracy,0.0,0,1,slow
+2026-11-06_1544,e738dcd,layout,F03,skip accuracy,0.3571,5,14,slow
+2026-11-06_1544,e738dcd,layout,F04,seconds,7.5,,,slow
+2026-11-06_1544,e738dcd,layout,F04,recall,0.8478,39,46,slow
+2026-11-06_1544,e738dcd,layout,F04,precision,0.8478,39,46,slow
+2026-11-06_1544,e738dcd,layout,F04,F1,0.8478,78,92,slow
+2026-11-06_1544,e738dcd,layout,F04,label accuracy,0.8974,35,39,slow
+2026-11-06_1544,e738dcd,layout,F04,type accuracy,0.6667,26,39,slow
+2026-11-06_1544,e738dcd,layout,F04,options accuracy,0.0,0,5,slow
+2026-11-06_1544,e738dcd,layout,F04,skip accuracy,,0,0,slow
+2026-11-06_1544,e738dcd,layout,F05,seconds,3.7,,,slow
+2026-11-06_1544,e738dcd,layout,F05,recall,0.3125,5,16,slow
+2026-11-06_1544,e738dcd,layout,F05,precision,0.8333,5,6,slow
+2026-11-06_1544,e738dcd,layout,F05,F1,0.4545,10,22,slow
+2026-11-06_1544,e738dcd,layout,F05,label accuracy,0.8,4,5,slow
+2026-11-06_1544,e738dcd,layout,F05,type accuracy,0.2,1,5,slow
+2026-11-06_1544,e738dcd,layout,F05,options accuracy,,0,0,slow
+2026-11-06_1544,e738dcd,layout,F05,skip accuracy,1.0,2,2,slow
+2026-11-06_1544,e738dcd,layout,F06,seconds,36.5,,,slow
+2026-11-06_1544,e738dcd,layout,F06,recall,0.8,12,15,slow
+2026-11-06_1544,e738dcd,layout,F06,precision,0.2857,12,42,slow
+2026-11-06_1544,e738dcd,layout,F06,F1,0.4211,24,57,slow
+2026-11-06_1544,e738dcd,layout,F06,label accuracy,0.8333,10,12,slow
+2026-11-06_1544,e738dcd,layout,F06,type accuracy,0.6667,8,12,slow
+2026-11-06_1544,e738dcd,layout,F06,options accuracy,0.0,0,1,slow
+2026-11-06_1544,e738dcd,layout,F06,skip accuracy,0.0,0,1,slow
+2026-11-06_1544,e738dcd,layout,generated fillable,recall,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated fillable,precision,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated fillable,label accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated fillable,answer area accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated fillable,type accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated fillable,options accuracy,1.0,9,9,slow
+2026-11-06_1544,e738dcd,layout,generated flat,recall,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated flat,precision,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated flat,label accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated flat,answer area accuracy,0.9706,33,34,slow
+2026-11-06_1544,e738dcd,layout,generated flat,type accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated flat,options accuracy,1.0,8,8,slow
+2026-11-06_1544,e738dcd,layout,generated image,recall,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated image,precision,0.9189,34,37,slow
+2026-11-06_1544,e738dcd,layout,generated image,label accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated image,answer area accuracy,1.0,34,34,slow
+2026-11-06_1544,e738dcd,layout,generated image,type accuracy,0.9706,33,34,slow
+2026-11-06_1544,e738dcd,layout,generated image,options accuracy,0.875,7,8,slow
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,valid answers filled,1.0,34,34,fast
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,written exactly in place,1.0,34,34,fast
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,own verification agrees,1.0,34,34,fast
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,invalid answers refused,1.0,15,15,fast
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,refused answers not written,1.0,15,15,fast
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,runs without a crash,1.0,8,8,fast
+2026-11-06_1551,e738dcd+changes,fill,generated fillable,original PDF unchanged,1.0,8,8,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,valid answers filled,1.0,34,34,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,written exactly in place,1.0,34,34,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,own verification agrees,1.0,34,34,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,invalid answers refused,1.0,15,15,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,refused answers not written,1.0,15,15,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,runs without a crash,0.8235,14,17,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,original PDF unchanged,1.0,14,14,fast
+2026-11-06_1551,e738dcd+changes,fill,generated flat,hard answers handled,0.3333,3,9,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN hausa,complete,1.0,21,21,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN hausa,flagged,0.2381,5,21,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN hausa,judged by a person,0.3182,14,44,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN hausa,judged correct,0.9286,13,14,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN hausa,flag recall,1.0,1,1,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN hausa,false flags,0.1538,2,13,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN yoruba,complete,1.0,21,21,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN yoruba,flagged,0.4286,9,21,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN yoruba,judged by a person,0.0,0,44,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN yoruba,judged correct,,0,0,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN yoruba,flag recall,,0,0,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN yoruba,false flags,,0,0,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN igbo,complete,1.0,21,21,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN igbo,flagged,0.4762,10,21,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN igbo,judged by a person,0.0,0,44,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN igbo,judged correct,,0,0,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN igbo,flag recall,,0,0,fast
+2026-11-06_1551,e738dcd+changes,explain,AFAN igbo,false flags,,0,0,fast
+2026-11-06_1551,e738dcd+changes,explain,birthReg hausa,complete,0.9773,43,44,fast
+2026-11-06_1551,e738dcd+changes,explain,birthReg hausa,flagged,0.1136,5,44,fast
+2026-11-06_1551,e738dcd+changes,explain,birthReg hausa,judged by a person,0.1111,12,108,fast
+2026-11-06_1551,e738dcd+changes,explain,birthReg hausa,judged correct,0.25,3,12,fast
+2026-11-06_1551,e738dcd+changes,explain,birthReg hausa,flag recall,0.375,3,8,fast
+2026-11-06_1551,e738dcd+changes,explain,birthReg hausa,false flags,0.0,0,3,fast
+2026-11-06_1551,e738dcd+changes,answers,hausa seed cases (no model),right,1.0,7,7,fast
+2026-11-06_1551,e738dcd+changes,answers,hausa seed cases (no model),accepted wrong,0.0,0,7,fast
+2026-11-06_1551,e738dcd+changes,answers,hausa seed cases (no model),held for review,0.0,0,7,fast
+2026-11-06_1551,e738dcd+changes,asr,recordings,cases,0,,,fast
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",recall,0.6323,98,155,slow
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",precision,0.5537,98,177,slow
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",F1,0.5904,196,332,slow
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",label accuracy,0.8061,79,98,slow
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",type accuracy,0.5612,55,98,slow
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",options accuracy,0.0909,1,11,slow
+2026-11-08_1235,0a9ed17,layout,"real forms, this code",skip accuracy,0.5556,15,27,slow
+2026-11-08_1235,0a9ed17,layout,F01,seconds,29.9,,,slow
+2026-11-08_1235,0a9ed17,layout,F01,recall,0.6364,7,11,slow
+2026-11-08_1235,0a9ed17,layout,F01,precision,0.5833,7,12,slow
+2026-11-08_1235,0a9ed17,layout,F01,F1,0.6087,14,23,slow
+2026-11-08_1235,0a9ed17,layout,F01,label accuracy,1.0,7,7,slow
+2026-11-08_1235,0a9ed17,layout,F01,type accuracy,0.7143,5,7,slow
+2026-11-08_1235,0a9ed17,layout,F01,options accuracy,0.0,0,2,slow
+2026-11-08_1235,0a9ed17,layout,F01,skip accuracy,0.5,2,4,slow
+2026-11-08_1235,0a9ed17,layout,F02,seconds,2.3,,,slow
+2026-11-08_1235,0a9ed17,layout,F02,recall,0.65,13,20,slow
+2026-11-08_1235,0a9ed17,layout,F02,precision,0.65,13,20,slow
+2026-11-08_1235,0a9ed17,layout,F02,F1,0.65,26,40,slow
+2026-11-08_1235,0a9ed17,layout,F02,label accuracy,0.9231,12,13,slow
+2026-11-08_1235,0a9ed17,layout,F02,type accuracy,0.7692,10,13,slow
+2026-11-08_1235,0a9ed17,layout,F02,options accuracy,0.5,1,2,slow
+2026-11-08_1235,0a9ed17,layout,F02,skip accuracy,1.0,6,6,slow
+2026-11-08_1235,0a9ed17,layout,F03,seconds,9.2,,,slow
+2026-11-08_1235,0a9ed17,layout,F03,recall,0.4681,22,47,slow
+2026-11-08_1235,0a9ed17,layout,F03,precision,0.4314,22,51,slow
+2026-11-08_1235,0a9ed17,layout,F03,F1,0.449,44,98,slow
+2026-11-08_1235,0a9ed17,layout,F03,label accuracy,0.5,11,22,slow
+2026-11-08_1235,0a9ed17,layout,F03,type accuracy,0.2273,5,22,slow
+2026-11-08_1235,0a9ed17,layout,F03,options accuracy,0.0,0,1,slow
+2026-11-08_1235,0a9ed17,layout,F03,skip accuracy,0.3571,5,14,slow
+2026-11-08_1235,0a9ed17,layout,F04,seconds,6.2,,,slow
+2026-11-08_1235,0a9ed17,layout,F04,recall,0.8478,39,46,slow
+2026-11-08_1235,0a9ed17,layout,F04,precision,0.8478,39,46,slow
+2026-11-08_1235,0a9ed17,layout,F04,F1,0.8478,78,92,slow
+2026-11-08_1235,0a9ed17,layout,F04,label accuracy,0.8974,35,39,slow
+2026-11-08_1235,0a9ed17,layout,F04,type accuracy,0.6667,26,39,slow
+2026-11-08_1235,0a9ed17,layout,F04,options accuracy,0.0,0,5,slow
+2026-11-08_1235,0a9ed17,layout,F04,skip accuracy,,0,0,slow
+2026-11-08_1235,0a9ed17,layout,F05,seconds,3.9,,,slow
+2026-11-08_1235,0a9ed17,layout,F05,recall,0.3125,5,16,slow
+2026-11-08_1235,0a9ed17,layout,F05,precision,0.8333,5,6,slow
+2026-11-08_1235,0a9ed17,layout,F05,F1,0.4545,10,22,slow
+2026-11-08_1235,0a9ed17,layout,F05,label accuracy,0.8,4,5,slow
+2026-11-08_1235,0a9ed17,layout,F05,type accuracy,0.2,1,5,slow
+2026-11-08_1235,0a9ed17,layout,F05,options accuracy,,0,0,slow
+2026-11-08_1235,0a9ed17,layout,F05,skip accuracy,1.0,2,2,slow
+2026-11-08_1235,0a9ed17,layout,F06,seconds,45.3,,,slow
+2026-11-08_1235,0a9ed17,layout,F06,recall,0.8,12,15,slow
+2026-11-08_1235,0a9ed17,layout,F06,precision,0.2857,12,42,slow
+2026-11-08_1235,0a9ed17,layout,F06,F1,0.4211,24,57,slow
+2026-11-08_1235,0a9ed17,layout,F06,label accuracy,0.8333,10,12,slow
+2026-11-08_1235,0a9ed17,layout,F06,type accuracy,0.6667,8,12,slow
+2026-11-08_1235,0a9ed17,layout,F06,options accuracy,0.0,0,1,slow
+2026-11-08_1235,0a9ed17,layout,F06,skip accuracy,0.0,0,1,slow
+2026-11-08_1235,0a9ed17,layout,generated fillable,recall,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated fillable,precision,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated fillable,label accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated fillable,answer area accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated fillable,type accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated fillable,options accuracy,1.0,9,9,slow
+2026-11-08_1235,0a9ed17,layout,generated flat,recall,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated flat,precision,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated flat,label accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated flat,answer area accuracy,0.9706,33,34,slow
+2026-11-08_1235,0a9ed17,layout,generated flat,type accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated flat,options accuracy,1.0,8,8,slow
+2026-11-08_1235,0a9ed17,layout,generated image,recall,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated image,precision,0.9189,34,37,slow
+2026-11-08_1235,0a9ed17,layout,generated image,label accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated image,answer area accuracy,1.0,34,34,slow
+2026-11-08_1235,0a9ed17,layout,generated image,type accuracy,0.9706,33,34,slow
+2026-11-08_1235,0a9ed17,layout,generated image,options accuracy,0.875,7,8,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",recall,0.6,93,155,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",precision,0.5314,93,175,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",F1,0.5636,186,330,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",label accuracy,0.7957,74,93,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",type accuracy,0.5591,52,93,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",options accuracy,0.0909,1,11,slow
+2026-11-08_1243,0a9ed17+changes,layout,"real forms, this code",skip accuracy,0.5556,15,27,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,seconds,16.1,,,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,recall,0.6364,7,11,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,precision,0.5385,7,13,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,F1,0.5833,14,24,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,label accuracy,1.0,7,7,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,type accuracy,0.7143,5,7,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,options accuracy,0.0,0,2,slow
+2026-11-08_1243,0a9ed17+changes,layout,F01,skip accuracy,0.5,2,4,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,seconds,1.8,,,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,recall,0.65,13,20,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,precision,0.6842,13,19,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,F1,0.6667,26,39,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,label accuracy,0.9231,12,13,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,type accuracy,0.7692,10,13,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,options accuracy,0.5,1,2,slow
+2026-11-08_1243,0a9ed17+changes,layout,F02,skip accuracy,0.8333,5,6,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,seconds,10.3,,,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,recall,0.4681,22,47,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,precision,0.4314,22,51,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,F1,0.449,44,98,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,label accuracy,0.5,11,22,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,type accuracy,0.2273,5,22,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,options accuracy,0.0,0,1,slow
+2026-11-08_1243,0a9ed17+changes,layout,F03,skip accuracy,0.3571,5,14,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,seconds,6.3,,,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,recall,0.8261,38,46,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,precision,0.8444,38,45,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,F1,0.8352,76,91,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,label accuracy,0.8947,34,38,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,type accuracy,0.6842,26,38,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,options accuracy,0.0,0,5,slow
+2026-11-08_1243,0a9ed17+changes,layout,F04,skip accuracy,,0,0,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,seconds,3.3,,,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,recall,0.1875,3,16,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,precision,0.6,3,5,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,F1,0.2857,6,21,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,label accuracy,0.6667,2,3,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,type accuracy,0.0,0,3,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,options accuracy,,0,0,slow
+2026-11-08_1243,0a9ed17+changes,layout,F05,skip accuracy,1.0,2,2,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,seconds,38.4,,,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,recall,0.6667,10,15,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,precision,0.2381,10,42,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,F1,0.3509,20,57,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,label accuracy,0.8,8,10,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,type accuracy,0.6,6,10,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,options accuracy,0.0,0,1,slow
+2026-11-08_1243,0a9ed17+changes,layout,F06,skip accuracy,1.0,1,1,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated fillable,recall,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated fillable,precision,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated fillable,label accuracy,0.9706,33,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated fillable,answer area accuracy,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated fillable,type accuracy,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated fillable,options accuracy,1.0,9,9,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated flat,recall,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated flat,precision,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated flat,label accuracy,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated flat,answer area accuracy,0.9706,33,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated flat,type accuracy,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated flat,options accuracy,1.0,8,8,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated image,recall,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated image,precision,0.9714,34,35,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated image,label accuracy,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated image,answer area accuracy,1.0,34,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated image,type accuracy,0.9706,33,34,slow
+2026-11-08_1243,0a9ed17+changes,layout,generated image,options accuracy,0.875,7,8,slow
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",recall,0.6129,95,155,fast
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",precision,0.4974,95,191,fast
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",F1,0.5491,190,346,fast
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",label accuracy,0.8,76,95,fast
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",type accuracy,0.5053,48,95,fast
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",options accuracy,0.0909,1,11,fast
+2026-11-10_0509,a34542b+changes,layout,"real forms, SAVED fields",skip accuracy,0.2963,8,27,fast
+2026-11-10_0509,a34542b+changes,layout,F01,recall,0.4545,5,11,fast
+2026-11-10_0509,a34542b+changes,layout,F01,precision,0.2941,5,17,fast
+2026-11-10_0509,a34542b+changes,layout,F01,F1,0.3571,10,28,fast
+2026-11-10_0509,a34542b+changes,layout,F01,label accuracy,1.0,5,5,fast
+2026-11-10_0509,a34542b+changes,layout,F01,type accuracy,0.4,2,5,fast
+2026-11-10_0509,a34542b+changes,layout,F01,options accuracy,0.0,0,2,fast
+2026-11-10_0509,a34542b+changes,layout,F01,skip accuracy,0.0,0,4,fast
+2026-11-10_0509,a34542b+changes,layout,F02,recall,0.65,13,20,fast
+2026-11-10_0509,a34542b+changes,layout,F02,precision,0.4643,13,28,fast
+2026-11-10_0509,a34542b+changes,layout,F02,F1,0.5417,26,48,fast
+2026-11-10_0509,a34542b+changes,layout,F02,label accuracy,0.9231,12,13,fast
+2026-11-10_0509,a34542b+changes,layout,F02,type accuracy,0.5385,7,13,fast
+2026-11-10_0509,a34542b+changes,layout,F02,options accuracy,0.5,1,2,fast
+2026-11-10_0509,a34542b+changes,layout,F02,skip accuracy,0.1667,1,6,fast
+2026-11-10_0509,a34542b+changes,layout,F03,recall,0.4681,22,47,fast
+2026-11-10_0509,a34542b+changes,layout,F03,precision,0.4314,22,51,fast
+2026-11-10_0509,a34542b+changes,layout,F03,F1,0.449,44,98,fast
+2026-11-10_0509,a34542b+changes,layout,F03,label accuracy,0.5,11,22,fast
+2026-11-10_0509,a34542b+changes,layout,F03,type accuracy,0.2273,5,22,fast
+2026-11-10_0509,a34542b+changes,layout,F03,options accuracy,0.0,0,1,fast
+2026-11-10_0509,a34542b+changes,layout,F03,skip accuracy,0.3571,5,14,fast
+2026-11-10_0509,a34542b+changes,layout,F04,recall,0.8478,39,46,fast
+2026-11-10_0509,a34542b+changes,layout,F04,precision,0.8478,39,46,fast
+2026-11-10_0509,a34542b+changes,layout,F04,F1,0.8478,78,92,fast
+2026-11-10_0509,a34542b+changes,layout,F04,label accuracy,0.8974,35,39,fast
+2026-11-10_0509,a34542b+changes,layout,F04,type accuracy,0.641,25,39,fast
+2026-11-10_0509,a34542b+changes,layout,F04,options accuracy,0.0,0,5,fast
+2026-11-10_0509,a34542b+changes,layout,F04,skip accuracy,,0,0,fast
+2026-11-10_0509,a34542b+changes,layout,F05,recall,0.25,4,16,fast
+2026-11-10_0509,a34542b+changes,layout,F05,precision,0.5714,4,7,fast
+2026-11-10_0509,a34542b+changes,layout,F05,F1,0.3478,8,23,fast
+2026-11-10_0509,a34542b+changes,layout,F05,label accuracy,0.75,3,4,fast
+2026-11-10_0509,a34542b+changes,layout,F05,type accuracy,0.25,1,4,fast
+2026-11-10_0509,a34542b+changes,layout,F05,options accuracy,,0,0,fast
+2026-11-10_0509,a34542b+changes,layout,F05,skip accuracy,1.0,2,2,fast
+2026-11-10_0509,a34542b+changes,layout,F06,recall,0.8,12,15,fast
+2026-11-10_0509,a34542b+changes,layout,F06,precision,0.2857,12,42,fast
+2026-11-10_0509,a34542b+changes,layout,F06,F1,0.4211,24,57,fast
+2026-11-10_0509,a34542b+changes,layout,F06,label accuracy,0.8333,10,12,fast
+2026-11-10_0509,a34542b+changes,layout,F06,type accuracy,0.6667,8,12,fast
+2026-11-10_0509,a34542b+changes,layout,F06,options accuracy,0.0,0,1,fast
+2026-11-10_0509,a34542b+changes,layout,F06,skip accuracy,0.0,0,1,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,valid answers filled,1.0,34,34,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,written exactly in place,1.0,34,34,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,own verification agrees,1.0,34,34,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,invalid answers refused,1.0,15,15,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,refused answers not written,1.0,15,15,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,runs without a crash,1.0,8,8,fast
+2026-11-10_0509,a34542b+changes,fill,generated fillable,original PDF unchanged,1.0,8,8,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,valid answers filled,1.0,34,34,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,written exactly in place,1.0,34,34,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,own verification agrees,1.0,34,34,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,invalid answers refused,1.0,15,15,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,refused answers not written,1.0,15,15,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,runs without a crash,0.8235,14,17,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,original PDF unchanged,1.0,14,14,fast
+2026-11-10_0509,a34542b+changes,fill,generated flat,hard answers handled,0.3333,3,9,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN hausa,complete,1.0,21,21,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN hausa,flagged,0.2381,5,21,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN hausa,judged by a person,0.3182,14,44,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN hausa,judged correct,0.9286,13,14,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN hausa,flag recall,1.0,1,1,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN hausa,false flags,0.1538,2,13,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN yoruba,complete,1.0,21,21,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN yoruba,flagged,0.4286,9,21,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN yoruba,judged by a person,0.0,0,44,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN yoruba,judged correct,,0,0,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN yoruba,flag recall,,0,0,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN yoruba,false flags,,0,0,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN igbo,complete,1.0,21,21,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN igbo,flagged,0.4762,10,21,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN igbo,judged by a person,0.0,0,44,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN igbo,judged correct,,0,0,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN igbo,flag recall,,0,0,fast
+2026-11-10_0509,a34542b+changes,explain,AFAN igbo,false flags,,0,0,fast
+2026-11-10_0509,a34542b+changes,explain,birthReg hausa,complete,0.9773,43,44,fast
+2026-11-10_0509,a34542b+changes,explain,birthReg hausa,flagged,0.1136,5,44,fast
+2026-11-10_0509,a34542b+changes,explain,birthReg hausa,judged by a person,0.1111,12,108,fast
+2026-11-10_0509,a34542b+changes,explain,birthReg hausa,judged correct,0.25,3,12,fast
+2026-11-10_0509,a34542b+changes,explain,birthReg hausa,flag recall,0.375,3,8,fast
+2026-11-10_0509,a34542b+changes,explain,birthReg hausa,false flags,0.0,0,3,fast
+2026-11-10_0509,a34542b+changes,answers,hausa seed cases (no model),right,1.0,7,7,fast
+2026-11-10_0509,a34542b+changes,answers,hausa seed cases (no model),accepted wrong,0.0,0,7,fast
+2026-11-10_0509,a34542b+changes,answers,hausa seed cases (no model),held for review,0.0,0,7,fast
+2026-11-10_0509,a34542b+changes,asr,recordings,cases,0,,,fast

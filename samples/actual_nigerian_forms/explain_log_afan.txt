@@ -1,0 +1,132 @@
+.venv\Scripts\python.exe : INFO: Could not find files for the given pattern(s).
+At line:4 char:1
++ .venv\Scripts\python.exe explain.py samples\manual\afan.pdf --lang ha ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: Could not...ven pattern(s).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\LC\Documents\ncair internship\data_science_advanced\n-atlas-form-assistant\.venv\Lib\site-packages\paddle\util
+s\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source 
+files may be required. You can download and install ccache from: 
+https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv6_medium_det', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\LC\.paddlex\official_models\PP-OCRv6_medium_det`.
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1102 13:11:58.605849 18688 onednn_context.cc:81] oneDNN v3.6.2
+Creating model: ('PP-OCRv6_medium_rec', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\LC\.paddlex\official_models\PP-OCRv6_medium_rec`.
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+
+Loading weights:   0%|          | 0/205 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 205/205 [00:00<00:00, 2805.39it/s]
+analysed samples\manual\afan.pdf in 100.9s -> afan_fields_run.json
+21 of 25 fields are asked; explaining them in Hausa...
+  [1/21]   39.9s  ok         'Full Name'
+  [2/21]   13.9s  ok         'Residential Address'
+  [3/21]   16.8s  ok         'Ward/Village/Town'
+  [4/21]   28.1s  ok         'Local Government Area'
+  [5/21]   18.0s  ok         'State'
+  [6/21]   15.4s  ok         'E-mail'
+  [7/21]   17.8s  ok         'Date of Birth'
+  [8/21]   11.9s  ok         'Telephone'
+  [9/21]   13.8s  ok         'Agric. Business/Farm Address'
+  [10/21]   26.4s  ok         'Major Commodity Association'
+  [11/21]   18.1s  ok         'Other Commodity Association'
+  [12/21]   15.7s  ok         'How Long'
+  [13/21]   11.3s  ok         'Registration No.'
+  [14/21]   16.8s  ok         'Rank in the Association'
+  [15/21]   28.8s  ok         'Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)'
+  [16/21]   31.3s  ok         'Size of Farm(s) /Agric. Business'
+  [17/21]   20.7s  ok         'Type / Livestock'
+  [18/21]   25.9s  ok         'Bank Details'
+  [19/21]   29.1s  ok         'Input Uses - Types, Quantities and Sources'
+  [20/21]   30.0s  ok         'Have you ever taken Insurance on your farm or Agric. Business'
+  [21/21]   17.1s  ok         'Next of Kin'
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Full Name                      | Cikakken Suna                  | Rubuta cikakken sunan ku a nan.                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Residential Address            | Adireshin Gida                 | Rubuta adireshin da kake zaune a ciki.                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Ward/Village/Town              | Ward/Village/Town              | Rubuta sunan Ward, Village, ko Town inda kake. Misali, idan 
+                               |                                | kana zaune a Abuja, za ka iya rubuta "Abuja".               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Local Government Area          | Yankin Gudanarwa na Gida       | Wannan filin yana buƙatar ku bayyana yankin gudanarwa na    
+                               |                                | gida inda kuke son yin rajista. Misali, "Yankin Gudanarwa na
+                               |                                | Gida" yana nufin yankin da gwamnati ta gida ke gudanarwa.   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+State                          | Jihar                          | Rubuta sunan jihar da kake ciki. Misali, "Lagos" idan kana  
+                               |                                | zaune a Legas.                                              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+E-mail                         | Imel                           | Don Allah a shigar da adireshin imel ɗinku na musamman.     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Date of Birth                  | Ranar Haihuwa                  | Don Allah a ba da ranar haihuwarku a cikin tsarin YYYY-MM-  
+                               |                                | DD.                                                         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Telephone                      | Lambar Waya                    | Don Allah a rubuta lambar wayarka a cikin wannan filin.     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Agric. Business/Farm Address   | Adireshin Kasuwancin Noma/Farm | Rubuta adireshin kasuwancin noma ko gonar da kuke da ita.   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Major Commodity Association    | Babban Kungiyar Kayayyakin     | Wannan filin yana neman bayanin kungiyar da ke da alaka da  
+                               | Kayayyaki                      | babban kasuwanci. Rubuta sunan kungiyar, cibiyar kasuwanci, 
+                               |                                | ko kowace kungiyar da ta shafi kasuwanci.                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Other Commodity Association    | Sauran Kungiyoyin Kayayyakin   | Wannan filin yana neman bayani game da kowace kungiyar da ke
+                               |                                | da alaka da kayayyaki banda wadanda aka ambata a baya.      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+How Long                       | Yawan Lokaci                   | Don Allah a ba da tsawon lokacin ku a matsayin shekaru,     
+                               |                                | watanni, da kwanaki.                                        
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Registration No.               | Rajistar No.                   | Shigar da lambar rajista ta musamman da aka ba ku don zama  
+                               |                                | mamba.                                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Rank in the Association        | Matsayin a cikin Kungiyar      | Rubuta matsayin ku a cikin kungiyar. Idan ba ku da tabbacin 
+                               |                                | matsayin ku, rubuta abin da aka ba ku.                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Are you a service provider     | Shin kai mai samar da sabis ne | Wannan filin yana tambayar ko kai mai samar da sabis ne a   
+(Agric input, Dealer,          | (Mai shigo da noma, dillali,   | fannin noma. Idan kai mai samar da sabis ne, ka lissafa     
+Processor, Marketer, Other     | mai sarrafa, mai tallatawa, na | fannin aikinka. Idan ba ka ba, kar ka rubuta komai.         
+(Specify)                      | sauran (Bayyana))              |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Size of Farm(s) /Agric.        | Girman Gona(s) / Kasuwancin    | Wannan filin yana tambayar ku don ku bayyana girman gonakin 
+Business                       | Agric.                         | ku ko kasuwancin da suka shafi noma. Idan kuna da gonaki da 
+                               |                                | yawa, ku lissafa jimillar filin duk gonakin. Idan kuna da   
+                               |                                | kasuwancin noma, ku bayyana girman kasuwancin.              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Type / Livestock               | Nau'in / Dabbobi               | Rubuta nau'in ko dabbobin da kuke so. Idan ba ku da         
+                               |                                | takamaiman, rubuta duk wani nau'in ko dabbobi da kuke       
+                               |                                | sha'awar.                                                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Bank Details                   | Banki Bayani                   | Don Allah a ba da bayanin bankin ku, ciki har da sunan      
+                               |                                | banki, lamba, sunan mai amfani, da adadin.                  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Input Uses - Types, Quantities | Shigar Amfani - Nau'o'i, Yawa  | Wannan filin yana tambayar ku don bayyana yadda kuke amfani 
+and Sources                    | da Hanyoyin                    | da kayayyaki ko ayyuka a cikin aikinku. Ku bayyana nau'ikan,
+                               |                                | adadin, da inda kuka samo su.                               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Have you ever taken Insurance  | Shin kun taba shigar da        | Amsa da "Eh" idan kun taba shigar da inshora, kuma "A'a"    
+on your farm or Agric.         | inshorar gonar ku ko           | idan ba ku taba shigar da inshora ba.                       
+Business                       | kasuwancin noma?               |                                                             
+  option: Yes                  | Eh                             | -                                                           
+  option: No                   | A'a                            | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Next of Kin                    | Mafi kusa da dangi             | Wannan filin yana neman bayanin dangin ku mafi kusa, kamar  
+                               |                                | sunansa, adireshinsa, da lambarsa.                          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+21 fields (21 ok); per field: mean 21.3s, min 11.3s, max 39.9s; total 547.8s.
+4 fields not asked (office use, signature, read-only, hidden...).
+Saved samples\manual\afan_explanations_hausa.json. review_status: unreviewed_model_output - a fluent speaker must check it.

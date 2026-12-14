@@ -1,0 +1,182 @@
+48 of 48 fields are asked; explaining them in Hausa...
+  [1/48]   56.5s  ok         'BIRTH CERTIFICATE No.'
+  [2/48]   16.6s  ok         'Registration Centre'
+  [3/48]   12.6s  ok         'Birth Register Volume'
+  [4/48]   15.6s  ok         'Village/Town'
+  [5/48]   17.4s  ok         'Entry Number'
+  [6/48]   18.3s  ok         'Local Government Area'
+  [7/48]   14.2s  ok         'Date of Registration'
+  [8/48]   11.1s  ok         'Day'
+  [9/48]   12.4s  ok         'Month'
+  [10/48]   12.2s  ok         'State'
+  [11/48]   22.2s  ok         'Name of Child (Surname First)'
+  [12/48]   19.3s  ok         'Date of Birth'
+  [13/48]   11.7s  ok         'Year'
+  [14/48]   11.8s  ok         'Month'
+  [15/48]   14.4s  ok         'Place of occurrence'
+  [16/48]   16.4s  ok         'Others'
+  [17/48]   12.6s  ok         '(Specify)'
+  [18/48]   21.5s  ok         'Village/Town (in Registration Area)'
+  [19/48]   19.9s  ok         'Type of Birth: Single/Multiple'
+  [20/48]   16.4s  ok         'Birth Order'
+  [21/48]   16.2s  ok         'PARTICULARS OF MOTHER'
+  [22/48]   25.0s  ok         'Name in Full (Surname First)'
+  [23/48]   22.9s  ok         'Phone No.'
+  [24/48]   20.7s  ok         'Address of Usual Place of Residence'
+  [25/48]   12.8s  ok         'National ID'
+  [26/48]   15.0s  ok         'Age at Birth of Child'
+  [27/48]   14.8s  ok         'Marital Status'
+  [28/48]   12.1s  ok         'Ethnic Origin'
+  [29/48]   11.7s  ok         'If Nigerian (a) State of Origin'
+  [30/48]   26.9s  incomplete 'If Literate, Level of Education'
+  [31/48]   42.3s  ok         'Occupation'  (asked again, kept second)
+  [32/48]   16.4s  ok         'PARTICULARS OF FATHER'
+  [33/48]   19.3s  ok         'Name in Full (Surname First)'
+  [34/48]   33.8s  ok         'Phone No.'  (asked again, kept first)
+  [35/48]   18.6s  ok         'Address of Usual Place of Residence'
+  [36/48]   17.5s  incomplete 'National ID'
+  [37/48]   15.6s  ok         'Age'
+  [38/48]   22.5s  incomplete 'Year 18. Nationality'
+  [39/48]   16.1s  ok         'Ethnic Origin'
+  [40/48]   16.5s  ok         'If Nigerian (a) State of Origin'
+  [41/48]   24.6s  incomplete 'If Literate, Level of Education'
+  [42/48]   45.9s  ok         'Occupation'  (asked again, kept second)
+  [43/48]   25.8s  incomplete 'PARTICULARS OF INFORMANT'
+  [44/48]   16.2s  incomplete 'Relationship to child'
+  [45/48]   23.7s  ok         'Full name (Surname First)'
+  [46/48]   15.9s  ok         'Phone No.'
+  [47/48]   24.2s  ok         'Address of Usual Place of Residence'
+  [48/48]   48.9s  incomplete 'National ID'  (asked again, kept first)
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+BIRTH CERTIFICATE No.          | Takardar Haihuwa No.           | Shigar da lambar takardar shaidar haihuwa a cikin lambobi.  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Registration Centre            | Cibiyar Rajista                | Wurin da kuka yi rajista don samun takardar shaidar haihuwa.
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Birth Register Volume          | Rajistar Haihuwa               | Rubuta adadin rajistar haihuwa.                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Village/Town                   | Ƙauye/Kauye                    | Rubuta sunan ƙauyen ko garin inda aka haife ku.             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Entry Number                   | Lambar Shigarwa                | Don Allah a shigar da lambar shigar da aka bayar a cikin    
+                               |                                | wannan fili.                                                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Local Government Area          | Yankin Gudanarwa na Gida       | Ku rubuta sunan yankin gudanarwa na gida inda aka haife ku. 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Date of Registration           | Ranar Rajista                  | Ranar da aka yi rajista don haihuwa.                        
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Day                            | Ranar                          | Ranar haihuwa.                                              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Month                          | Watan                          | Don Allah a ba da watan da aka haifi ku.                    
+-------------------------------+--------------------------------+-------------------------------------------------------------
+State                          | Shekara                        | Shekarar haihuwa                                            
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Name of Child (Surname First)  | Sunan Yaro (Sunan Ƙarshe)      | Don Allah a rubuta sunan yaron da sunan mahaifi a cikin     
+                               |                                | wannan filin.                                               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Date of Birth                  | Ranar Haihuwa                  | Ranar da aka haife ku, wato rana, wata, da shekara.         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Year                           | Shekara                        | Shekarar da aka haifi mutum.                                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Month                          | Watan                          | Watan da aka haifi mutum.                                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Place of occurrence            | Wurin faruwar lamarin          | Ku bayyana inda aka haifi jaririn.                          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Others                         | Wasu                           | Don Allah a ba da ranar haihuwa idan ba a sani ba.          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+(Specify)                      | Ranar Haihuwa                  | Ranar da aka haife ku.                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Village/Town (in Registration  | Ƙauyen/Ƙauyen (a Yankin        | Don Allah a ba da sunan ƙauyen ko garin inda aka yi rajistar
+Area)                          | Rajista)                       | ku.                                                         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Type of Birth: Single/Multiple | Nau'in Haihuwa:                | Don Allah a fayyace ko haihuwar mutum daya ce ko fiye.      
+                               | Single/Multiple                |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Birth Order                    | Odar Haihuwa                   | Wane odar haihuwa ne yaron ko 'yar ku?                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+PARTICULARS OF MOTHER          | RANAR UBA                      | Ku rubuta ranar da aka haifi yaron.                         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Name in Full (Surname First)   | Sunan Cikakken (Sunan Sunan)   | Don Allah a rubuta sunan ku na cikakken suna, tare da sunan 
+                               |                                | ku na karshe da farko.                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Phone No.                      | Lambar Waya                    | Don Allah a ba da lambar wayarka don ci gaba da rajistar    
+                               |                                | haihuwa.                                                    
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Address of Usual Place of      | Adireshin Wurin Zama na yau da | Don Allah a ba da adireshin inda kuka saba zama.            
+Residence                      | kullum                         |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+National ID                    | Ranar Haihuwa                  | Ranar da aka haife ku.                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Age at Birth of Child          | Ranar Haihuwa                  | Ranar da aka haifi yaron ku                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Marital Status                 | Matsayin Auren                 | Don Allah a fayyace matsayin aure ku.                       
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Ethnic Origin                  | Ranar Haihuwa                  | Ranar da aka haife ku                                       
+-------------------------------+--------------------------------+-------------------------------------------------------------
+If Nigerian (a) State of       | Ranar Haihuwa                  | Ranar da aka haife ku                                       
+Origin                         |                                |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+If Literate, Level of          | -                              | Idan kun san yadda ake karatu da rubutu, ku ayyana matakin  
+Education                      |                                | ilimin ku, kamar makarantar sakandare, jami'a, da sauransu. 
+  NEEDS REVIEW                 | -                              | the reply is missing a part                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Occupation                     | <Matsayin Aiki>                | <Don Allah ku ba da bayanin aikin ku na yanzu ko na baya.>  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+PARTICULARS OF FATHER          | BAYANIN UBA                    | Don Allah a ba da cikakkun bayanai game da uban ku.         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Name in Full (Surname First)   | Cikakken Suna (Sunan Karshe)   | Rubuta sunan ku na karshe da farko.                         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Phone No.                      | Lambar Wayar                   | Don Allah a ba da lambar wayarka idan kana da.              
+  NEEDS REVIEW                 | -                              | informal address (kana)                                     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Address of Usual Place of      | Adireshin wurin zama na yau da | Wurin da kuke zama a yau da kullum.                         
+Residence                      | kullum                         |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+National ID                    | -                              | Don Allah ku shigar da lambar ID ɗinku ta ƙasa.             
+  NEEDS REVIEW                 | -                              | the reply is missing a part                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Age                            | Shekara                        | Rubuta shekarun ku a lamba.                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Year 18. Nationality           | -                              | Don Allah a shigar da shekarunku a cikin shekaru a cikin    
+                               |                                | shekarar da aka haife ku da ƙasar ku.                       
+  NEEDS REVIEW                 | -                              | the reply is missing a part                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Ethnic Origin                  | Asalin Jinsi                   | Wannan filin yana tambayar ku don ku bayyana wace kabila ce 
+                               |                                | ku.                                                         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+If Nigerian (a) State of       | Idan dan Najeriya ne (a) Jihar | Ku bayyana jihar da aka haife ku.                           
+Origin                         | Asalin                         |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+If Literate, Level of          | -                              | Idan kuna iya karatu, ku nuna matakin ilimin ku.            
+Education                      |                                |                                                             
+  option: Yes                  | Ee                             | -                                                           
+  option: No                   | A'a                            | -                                                           
+  NEEDS REVIEW                 | -                              | the reply is missing a part                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Occupation                     | <Matsayin Aiki>                | <Don Allah ku ba da bayanin aikin ku na yanzu ko na baya.>  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+PARTICULARS OF INFORMANT       | -                              | Idan mutum yana iya karatu ko rubutu ko a'a.                
+  option: Yes                  | Ee                             | -                                                           
+  option: No                   | A'a                            | -                                                           
+  NEEDS REVIEW                 | -                              | the reply is missing a part                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Relationship to child          | -                              | Don Allah ku bayyana dangantakar ku da yaron.               
+  NEEDS REVIEW                 | -                              | the reply is missing a part                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Full name (Surname First)      | Cikakken suna (Sunan mahaifi   | Don Allah a rubuta cikakken sunan ku tare da sunan mahaifi  
+                               | na farko)                      | na farko.                                                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Phone No.                      | Lambar Waya                    | Don Allah a ba da lambar wayarka idan akwai.                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Address of Usual Place of      | Adireshin wurin zama na yau da | Ku rubuta adireshin inda kuka saba zama.                    
+Residence                      | kullum                         |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+National ID                    | -                              | Idan ka iya karatu da rubutu, ka rubuta "Literate"; idan ba 
+                               |                                | haka ba, ka rubuta "Illiterate".                            
+  NEEDS REVIEW                 | -                              | the reply is missing a part; quotes text not in the field   
+                               |                                | data: 'Illiterate'; informal address (ka)                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+48 fields (41 ok, 7 incomplete); per field: mean 20.3s, min 11.1s, max 56.5s; total 974.9s.
+8 of 48 flagged needs_review by the automatic checks (see review_reasons).
+0 fields not asked (office use, signature, read-only, hidden...).
+Saved samples\actual_nigerian_forms\birthReg_explanations_hausa.json. review_status: unreviewed_model_output - a fluent speaker must check it.

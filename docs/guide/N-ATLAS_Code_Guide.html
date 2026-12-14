@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>N-ATLAS Form Assistant: Code Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+
+<!-- ============================================================ COVER -->
+<section class="cover">
+  <div class="kicker">NCAIR internship · team guide</div>
+  <h1>N-ATLAS Form Assistant<br>How the code works</h1>
+  <div class="rule"></div>
+  <p class="sub">A guide for every team member, including people who did not write the code and are new to the tools it uses. It follows a form from the PDF that comes in to the filled PDF that goes out.</p>
+  <p class="meta">State of the code: commit <code>3de6584</code> (6 November 2026), branch <code>master</code>.<br>
+  Every output in this guide comes from running that code on this project's own sample forms, with made-up answers.<br>
+  Source of this guide: <code>docs/guide/N-ATLAS_Code_Guide.html</code>. Rebuild it with <code>docs/guide/build_guide.py</code>.</p>
+</section>
+
+<!-- ============================================================ TOC -->
+<nav class="toc">
+  <h2 id="contents">Contents</h2>
+  <ol>
+    <li><a href="#s-read">How to read this guide</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s1">1. The big picture</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s2">2. Setting up and running it on Windows 11</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s3">3. A map of the project</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s4">4. Stage 1: reading the form</a><span class="dots"></span><span class="pg"></span></li>
+    <li class="sub"><a href="#s4-1">4.1 Words and their boxes: text layer or OCR</a><span class="dots"></span><span class="pg"></span></li>
+    <li class="sub"><a href="#s4-2">4.2 LayoutLM: which text is a question</a><span class="dots"></span><span class="pg"></span></li>
+    <li class="sub"><a href="#s4-3">4.3 Fillable PDFs: the form's own fields</a><span class="dots"></span><span class="pg"></span></li>
+    <li class="sub"><a href="#s4-4">4.4 Flat and scanned PDFs: where each answer goes</a><span class="dots"></span><span class="pg"></span></li>
+    <li class="sub"><a href="#s4-5">4.5 Types, options, sections and the final marks</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s5">5. Stage 4: explaining the questions in Hausa (or Yoruba, Igbo)</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s6">6. Spoken answers: speech model, then N-ATLaS to English</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s7">7. Stage 2: filling the form</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s8">8. The web UI</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s9">9. The data files</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s10">10. Worked example: afan.pdf from start to end</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s11">11. How to change things safely</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s12">12. Known limits and open problems</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s13">13. Licences and project rules</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s14">14. Glossary</a><span class="dots"></span><span class="pg"></span></li>
+    <li><a href="#s15">15. Who to ask, where to look</a><span class="dots"></span><span class="pg"></span></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ HOW TO READ -->
+<h2 id="s-read">How to read this guide</h2>
+<p>Read sections 1 to 3 first: they say what the project does, how to run it, and where each file is. Sections 4 to 8 follow the stages of the program in order. Section 9 describes the three data files the stages pass to each other, and section 10 follows one real form through everything. Keep the glossary (section 14) open while you read: every technical word is explained once where it first appears, and again there.</p>
+<p>Code excerpts are short and copied from the real files. Above each one is the file and line where it starts. Under each one is an explanation in plain words. Function names are written like <code>analyse_form</code>; a file is written like <code>layout.py</code>.</p>
+<div class="note">
+<p><b>How sure is each statement?</b> This guide only says what the code does. Where the code is a stub, unfinished or not tested, the guide says so. Where the project's own documents (README.md, REPORT.md) say something different from the code, the code was followed, and the difference is listed in section 15.</p>
+</div>
+
+<!-- ============================================================ 1 -->
+<h2 class="chapter newpage" id="s1">1. The big picture</h2>
+<h3>What the project does</h3>
+<p>Many people find official forms hard: bank forms, government forms, membership forms. The English is formal, and some people would rather read in Hausa, Yoruba or Igbo, or speak instead of write. This project is a <b>prototype</b> (an early working version, not a finished product) of an assistant that:</p>
+<ol>
+<li><b>reads a PDF form</b> and works out what each field asks, where its answer goes, and what kind of answer it takes;</li>
+<li><b>explains each question</b> in Hausa, Yoruba or Igbo, using the N-ATLaS language model;</li>
+<li><b>takes the answers</b>, typed or spoken in the person's language, and turns spoken ones into the English the form needs;</li>
+<li><b>writes the answers into the PDF</b> and checks that each one landed in the right place.</li>
+</ol>
+<p>It is meant for people in Nigeria who need to fill in forms, and for the staff or volunteers who help them. Today it is a prototype on one laptop. It has been tried on a few real Nigerian forms, but not yet with real users or real recorded speech.</p>
+
+<h3>Words you need for this page</h3>
+<ul>
+<li><span class="term">PDF form:</span> a form saved as a PDF file. A <b>fillable</b> PDF has boxes you can type into (called <b>AcroForm</b> fields, the PDF standard's name for form fields). A <b>flat</b> PDF is only a printed page: there are lines and boxes, but nothing to type into.</li>
+<li><span class="term">Language model:</span> a program trained on a lot of text that writes text in reply to an instruction. <b>N-ATLaS</b> is a language model from NCAIR (Nigeria's National Centre for Artificial Intelligence and Robotics), based on Meta's Llama 3, trained to work with Nigerian languages.</li>
+<li><span class="term">JSON:</span> a plain-text file format for structured data: lists in <code>[ ]</code>, and named values in <code>{ "name": value }</code>. Every stage of this project writes its result as a JSON file that the next stage reads.</li>
+</ul>
+
+<h3>The whole flow</h3>
+<figure class="plain">
+<img src="img/pipeline.svg" alt="Flow diagram: form.pdf, read the words, find the fields, explain each question, speech to text, answer into English, fill and check, form_filled.pdf" style="width:100%">
+<figcaption>Figure 1. From the PDF that comes in to the filled PDF that goes out. Each box names the files that do the work.</figcaption>
+</figure>
+<p>The numbers in the boxes are the order in which the program runs. The project's documents also use older <b>stage numbers</b>, from the plan the work started with: <b>stage 1</b> = understand the form (boxes 1 and 2), <b>stage 2</b> = fill the form (box 6), <b>stage 3</b> = talk to the user (boxes 4 and 5), <b>stage 4</b> = explain in the user's language (box 3). This guide uses both, because the code comments use the stage numbers.</p>
+<p>Three ideas run through the whole design:</p>
+<ul>
+<li><b>Everything runs locally.</b> No step sends the form, the answers or the voice to an online service. The models are files on the laptop's disk, and the code turns network access off when it loads them (section 13).</li>
+<li><b>The form is filled in English.</b> Hausa, Yoruba and Igbo are used to explain the questions and to hear the answers. What is written into the PDF is always the English answer.</li>
+<li><b>Nothing knows a particular form.</b> There are no field names, wording or positions from a sample form in the logic. Rules use the page's geometry, measured in multiples of the page's own text height, and general English wording (e.g. "for official use").</li>
+</ul>
+
+<!-- ============================================================ 2 -->
+<h2 class="chapter" id="s2">2. Setting up and running it on Windows 11</h2>
+<p>The project was developed and tested on <b>Windows 11 with Python 3.11.9, on the CPU only</b> (no graphics card is needed). All commands below are typed in a terminal (PowerShell or Command Prompt) <b>in the project folder</b>. They all use the Python inside the project's <b>virtual environment</b> <code>.venv</code> (a private copy of Python with this project's packages, so they do not clash with other projects).</p>
+
+<h3>2.1 Install once</h3>
+<p class="src">From README.md section 4. These install commands were <b>not</b> re-run for this guide; the run commands in 2.3 to 2.5 were.</p>
+<pre><code>python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu --only-binary=llama-cpp-python
+
+REM LayoutLM model, downloaded once into the Hugging Face cache (later runs are offline)
+.venv\Scripts\python.exe -c "import layout_lm; layout_lm.download_models()"
+
+REM N-ATLaS model file (4.9 GB) into models\
+.venv\Scripts\python.exe -c "from huggingface_hub import hf_hub_download; hf_hub_download('tosinamuda/N-ATLaS-GGUF', 'N-ATLaS-GGUF-Q4_K_M.gguf', local_dir='models')"
+.venv\Scripts\python.exe model.py --verify
+
+REM Speech models (gated: accept NCAIR's terms on huggingface.co first, with your own account)
+.venv\Scripts\hf.exe auth login
+.venv\Scripts\python.exe asr.py --lang hausa --download
+.venv\Scripts\python.exe asr.py --lang yoruba --download
+.venv\Scripts\python.exe asr.py --lang igbo --download</code></pre>
+<p class="explain"><code>requirements.txt</code> lists the exact package versions that are installed in the working <code>.venv</code>. One package, <code>llama-cpp-python</code> (it runs N-ATLaS), needs a ready-made "wheel" (a pre-built package) from its own site, because building it would need a C++ compiler; the two extra options point pip there. The model files are big and are <b>not in git</b> (the <code>models/</code> folder is ignored). PaddleOCR downloads its own small models the first time it reads a scanned page, into <code>%USERPROFILE%\.paddlex</code>.</p>
+<div class="note"><p><b>Without the big models</b> the form reading and filling still work. Without the N-ATLaS file only explaining and spoken answers stop. Without a speech model only speaking stops; typing still works.</p></div>
+
+<h3>2.2 Run the tests</h3>
+<pre><code>REM fast tests: generated PDFs, fake models (about 1.5 minutes on the project laptop)
+.venv\Scripts\python.exe -m unittest discover -s tests
+
+REM all tests, including real PaddleOCR, LayoutLM, N-ATLaS and speech models (several minutes)
+REM   Command Prompt:   set RUN_SLOW=1
+REM   PowerShell:       $env:RUN_SLOW = "1"
+.venv\Scripts\python.exe -m unittest discover -s tests</code></pre>
+<p>Real result on 6 November 2026, fast tests:</p>
+<pre><code>Ran 177 tests in 88.290s
+
+OK (skipped=8)</code></pre>
+<p class="explain">A <b>unit test</b> is a small program that runs a piece of the code and checks the result. The 8 skipped tests are the slow ones; they only run when <code>RUN_SLOW=1</code> is set. The fast tests never load the big models: they use <b>generated test PDFs</b> (made by <code>make_test_pdfs.py</code>, with the right answers known in advance) and <b>fake models</b> (small stand-ins that return fixed replies).</p>
+
+<h3>2.3 Run the web UI</h3>
+<pre><code>.venv\Scripts\python.exe -m ui
+REM options: --port 8765   --no-browser   --no-preload</code></pre>
+<p class="explain">This starts a small web server on your own computer and opens <b>http://127.0.0.1:8765/</b> in the browser. <code>127.0.0.1</code> means "this computer only", so nobody on the network can reach it. Stop it with Ctrl+C in the terminal. <code>--no-preload</code> loads N-ATLaS only when it is first needed (less memory at start).</p>
+
+<h3>2.4 Run the command-line tools</h3>
+<pre><code>REM 1. find the fields  -> JSON + a picture of the boxes + the words read
+.venv\Scripts\python.exe layout.py samples\actual_nigerian_forms\afan.pdf --fields afan_fields.json --boxes afan_boxes.png --ocr-out afan_words.json
+
+REM 2. explain the asked fields in Hausa (or yoruba, igbo) with N-ATLaS
+.venv\Scripts\python.exe explain.py samples\actual_nigerian_forms\afan.pdf --lang hausa --fields afan_fields.json --out afan_explanations_hausa.json
+
+REM 3. fill it from an answers file  -> afan_filled.pdf next to the input, plus a report
+.venv\Scripts\python.exe fill_form.py samples\actual_nigerian_forms\afan.pdf --form afan_fields.json --answers answers.json --report fill_report.json
+
+REM spoken answers: record each asked field, turn it into English, then fill
+.venv\Scripts\python.exe voice_answers.py --fields afan_fields.json --lang hausa --record --explanations afan_explanations_hausa.json --fill samples\actual_nigerian_forms\afan.pdf</code></pre>
+<p class="explain">Each tool reads the previous tool's file. <code>fill_form.py</code> always writes a <b>new</b> file, <code>&lt;name&gt;_filled.pdf</code>; it refuses to overwrite the original. Note that <code>fill_form.py</code> writes the filled PDF <b>next to the input PDF</b>, so with the command above it lands inside <code>samples\actual_nigerian_forms\</code>; add <code>--out</code> to put it elsewhere.</p>
+
+<h3>2.5 Other useful commands</h3>
+<table>
+<tr><th>Command</th><th>What it does</th></tr>
+<tr><td><code>python model.py --verify</code></td><td>Checks the N-ATLaS file (header, size), prints its SHA256 fingerprint, loads it and asks for one short reply.</td></tr>
+<tr><td><code>python asr.py --lang hausa --verify</code></td><td>Loads a speech model offline and runs it on silence and on a tone, to prove it works.</td></tr>
+<tr><td><code>python asr.py --lang hausa --record 5</code></td><td>Records 5 s from the microphone and prints the text heard.</td></tr>
+<tr><td><code>python scripts\run_corpus.py FOLDER --fill</code></td><td>Runs stage 1 (and a fill with placeholder answers) on every PDF in a folder; one CSV row per form.</td></tr>
+<tr><td><code>python scripts\list_widgets.py FORM.pdf</code></td><td>Lists a fillable PDF's form fields using only pypdf: an independent check of what stage 1 found.</td></tr>
+</table>
+<p>(Write <code>.venv\Scripts\python.exe</code> where the table says <code>python</code>.)</p>
+
+<!-- ============================================================ 3 -->
+<h2 class="chapter" id="s3">3. A map of the project</h2>
+<p>All program files are in the project's top folder (there is no package folder), so they import each other by name. The table lists every folder and file in git, plus the untracked ones you will see on the project laptop.</p>
+<h3>3.1 The program</h3>
+<table>
+<tr><th style="width:30%">File</th><th>What it is for</th></tr>
+<tr><td><code>layout.py</code></td><td><b>Main entry point of stage 1.</b> <code>analyse_form()</code> runs the whole form reading and returns one JSON object. Also the flat-page field finder, sections, office-use and signature marks, and the <code>layout.py</code> command.</td></tr>
+<tr><td><code>ocr.py</code></td><td>Turns a PDF or photo into page images (200 DPI), cleans photos, runs PaddleOCR, and <code>read_form()</code>: the words with their boxes.</td></tr>
+<tr><td><code>pdf_input.py</code></td><td>PDF-specific reading: words from the text layer (pdfplumber) or OCR, the watermark filter, page sizes, how many fillable widgets each page has.</td></tr>
+<tr><td><code>layout_lm.py</code></td><td>Loads LayoutLM offline and tags every word as question, answer, header or other.</td></tr>
+<tr><td><code>layout_rules.py</code></td><td>Rule-based fallback for labels when LayoutLM fails; label cleaning (item numbers, colons); options printed as "A/B/C"; draws the boxes picture.</td></tr>
+<tr><td><code>answer_areas.py</code></td><td>Finds lines, table cells, write-in boxes, digit boxes and checkboxes on a page image, and picks the answer area for each label.</td></tr>
+<tr><td><code>pdf_fields.py</code></td><td>Fillable PDFs: reads every AcroForm field with pypdf, groups checkboxes, finds each field's printed label, type and "not asked" marks.</td></tr>
+<tr><td><code>field_types.py</code></td><td>The 8 answer types; guesses a type from label words; <code>check_value()</code> checks an answer against its type.</td></tr>
+<tr><td><code>explain.py</code></td><td>Stage 4: the prompts to N-ATLaS, reading its reply, the automatic checks, asking again, back-translation; writes <code>form_explanations.json</code>.</td></tr>
+<tr><td><code>model.py</code></td><td>Loads the N-ATLaS file once with llama-cpp-python; <code>ask()</code> sends a chat and returns the reply; frees it on request.</td></tr>
+<tr><td><code>asr.py</code></td><td>Speech to text in Hausa, Yoruba or Igbo with NCAIR's three Whisper models; recording that stops when you stop; long audio cut at pauses.</td></tr>
+<tr><td><code>voice_answers.py</code></td><td>Turns what was said into the English answer for each field (options, digits, number words, N-ATLaS), checks it, writes <code>answers.json</code>.</td></tr>
+<tr><td><code>fill_form.py</code></td><td>Stage 2: validates answers, writes them into the PDF, verifies the written file, reports every field.</td></tr>
+<tr><td><code>ui/</code></td><td>The web UI: <code>__main__.py</code> (starts it), <code>app.py</code> (web routes, background jobs), <code>pipeline.py</code> (the only calls into the program above), <code>store.py</code> (session files, cache, auto-delete), <code>static/</code> (the page: <code>index.html</code>, <code>app.css</code>, <code>app.js</code>, <code>icon.svg</code>).</td></tr>
+</table>
+<h3>3.2 Tests, tools and data</h3>
+<table>
+<tr><th style="width:30%">File or folder</th><th>What it is for</th></tr>
+<tr><td><code>tests/</code></td><td>The test suite: <code>test_pdf.py</code> (52 tests: reading and filling PDFs), <code>test_explain.py</code> (49: stage 4 with a fake model), <code>test_ui.py</code> (26: the web UI with a fake pipeline), <code>test_voice.py</code> (22: spoken answers), <code>test_asr.py</code> (19: speech to text), <code>test_pipeline.py</code> (9: the older photo path).</td></tr>
+<tr><td><code>make_test_pdfs.py</code></td><td>Makes test PDFs with known answers: fillable, flat and image-only copies of one layout, checkbox groups, instruction pages, watermarks.</td></tr>
+<tr><td><code>make_synthetic_form.py</code></td><td>Makes synthetic form images (for the photo path tests); its <code>FIELD_POOL</code> also feeds <code>make_test_pdfs.py</code>.</td></tr>
+<tr><td><code>ocr_test.py</code>, <code>test_layout.py</code>, <code>test_layoutlm.py</code></td><td>Small manual check scripts (not part of the test suite despite their names): OCR shape, the rule fallback alone, LayoutLM alone.</td></tr>
+<tr><td><code>scripts/run_corpus.py</code></td><td>Runs the chain on every PDF in a folder and writes a summary CSV.</td></tr>
+<tr><td><code>scripts/list_widgets.py</code></td><td>Independent list of a PDF's form fields (pypdf only).</td></tr>
+<tr><td><code>scripts/import_review.py</code>, <code>scripts/compare_explanations.py</code></td><td>Turn a reviewer's spreadsheet into JSON; compare two explanation runs and score them against a review.</td></tr>
+<tr><td><code>samples/</code></td><td>Sample forms and saved outputs. <code>samples/actual_nigerian_forms/</code>: 6 real Nigerian forms (AFAN membership, NPC birth registration, a university transcript request, a JAMB template, two bank account forms) and their outputs. <code>samples/real/</code>: outputs for two fillable demo forms (their PDFs are not in git). Top-level <code>samples/*</code>: outputs of the generated test forms and the photo era.</td></tr>
+<tr><td><code>docs/real_form_test.md</code></td><td>Field-by-field accuracy checks on the real forms, in rounds.</td></tr>
+<tr><td><code>docs/guide/</code></td><td>This guide's source: the HTML, its stylesheet, its images and the build script.</td></tr>
+<tr><td><code>README.md</code>, <code>REPORT.md</code></td><td>The project description and the working log for the supervisor (newest first).</td></tr>
+<tr><td><code>requirements.txt</code></td><td>Exact package versions.</td></tr>
+<tr><td><code>Business-Name-Form.pdf</code></td><td>A real flat form (CAC business-name registration) used in early tests.</td></tr>
+<tr><td><code>Hausa_ASR.ipynb</code></td><td>A teammate's notebook that first tried the Hausa speech model in Colab. Not used by the code.</td></tr>
+<tr><td><code>form.png</code>, <code>form_boxes.png</code>, <code>form_fields.json</code>, <code>ocr_output.json</code></td><td>Outputs left from the photo-era pipeline. Not used by the code (but <code>layout.py</code> and <code>ocr.py</code> write files with these default names if you give no other).</td></tr>
+<tr><td><code>models/</code> (not in git)</td><td>N-ATLaS (<code>N-ATLaS-GGUF-Q4_K_M.gguf</code>) and the folders <code>Hausa-ASR</code>, <code>Yoruba-ASR</code>, <code>Igbo-ASR</code>.</td></tr>
+<tr><td><code>.sessions/</code> (not in git)</td><td>The web UI's per-user files and cache, deleted automatically.</td></tr>
+<tr><td><code>corpus_out/</code>, <code>corpus_summary.csv</code> (not in git)</td><td>Output of the last corpus run.</td></tr>
+<tr><td><code>*.xlsx</code> (not in git)</td><td>Review sheets and a QA log. Kept out of git on purpose because they hold reviewers' names.</td></tr>
+</table>
+
+<!-- ============================================================ 4 -->
+<h2 class="chapter" id="s4">4. Stage 1: reading the form</h2>
+<div class="io">
+<b>In</b><span>a PDF file (or, as an old fallback, a photo of a paper form)</span>
+<b>Out</b><span>one JSON object, <code>form_fields.json</code>: the form, its sections, and every field with its label, answer area, type and options (section 9). Also <code>form_boxes.png</code>, a picture of what was found.</span>
+<b>Entry point</b><span><code>layout.analyse_form(path)</code> in <code>layout.py</code></span>
+</div>
+<p>All boxes in the project are measured in the same way: <b>pixels of the page drawn at 200 DPI</b> (dots per inch), counted from the <b>top-left corner</b>. A <span class="term">bounding box</span> (or just "box") is the rectangle around something, written as four numbers <code>[left, top, right, bottom]</code>. Using one system for everything means a word from the PDF's text, a word read by OCR, a line found in the picture and a fillable box can all be compared directly. An A4 page at 200 DPI is 1654 × 2339 pixels. <code>fill_form.py</code> converts back to PDF <b>points</b> (1/72 inch, the PDF's own unit) when it writes.</p>
+
+<h3 id="s4-1">4.1 Words and their boxes: text layer or OCR</h3>
+<p>A PDF can carry its words in two ways. A PDF made on a computer usually has a <span class="term">text layer</span>: the letters are stored as text, with their exact positions. A scanned PDF is only a picture of a page; to get its words, the picture must be read by <span class="term">OCR</span> (optical character recognition: software that finds and reads letters in an image). OCR is slower and makes mistakes, so the code uses the text layer whenever it can trust it.</p>
+<p class="src">pdf_input.py, line 35</p>
+<pre><code>def has_real_text(words):
+    """True if a page's text-layer words are enough, and clean enough, to skip OCR."""
+    real = [w for w in words if re.search(r'[A-Za-z0-9]', w['text']) and not BAD_WORD.search(w['text'])]
+    return len(real) &gt;= MIN_TEXT_WORDS and _bad_share(words) &lt;= MAX_BAD_WORD_SHARE</code></pre>
+<p class="explain">A page's text layer is trusted when it has at least 3 real words (<code>MIN_TEXT_WORDS</code>) and at most 20% garbage words (<code>MAX_BAD_WORD_SHARE</code>; garbage is text like <code>(cid:12)</code>, which appears when a PDF's font cannot be decoded). Otherwise the whole page is read by OCR.</p>
+<p>What <code>pdf_input.read_pdf_words()</code> does for each page:</p>
+<ol>
+<li><b>Draws the page</b> as an image at 200 DPI with pypdfium2 (<code>ocr.render_pdf</code>). Rotated pages and cropped pages are handled.</li>
+<li><b>Text layer page:</b> takes the words with pdfplumber, joins words that sit close together on one row into phrases (<code>group_phrases</code>), and keeps each word's exact box. Then it <b>also OCRs the pictures embedded in the page</b>, because text inside a logo or a pasted image is not in the text layer. OCR words that are pale grey are dropped as <b>watermark</b> (<code>is_pale_text</code>: median ink lighter than 180 on a 0–255 scale), and OCR words that repeat text-layer words are dropped as duplicates.</li>
+<li><b>Scanned page</b> (or a PDF pdfplumber cannot open): runs <b>PaddleOCR</b> (an open-source OCR library) on the whole page image.</li>
+</ol>
+<p>Each word records its <code>source</code> (<code>pdf_text</code> or <code>ocr</code>), and each page its <code>word_source</code>: <code>pdf_text</code>, <code>pdf_text+ocr_images</code> or <code>ocr</code>. From this, each page gets a <b>kind</b> (<code>layout.page_kind</code>): <code>fillable</code> (it has form widgets), <code>flat_text</code> or <code>flat_scanned</code>. The PDF's <code>pdf_kind</code> is the pages' common kind, or <code>mixed</code>.</p>
+<p><b>Why this way:</b> text-layer boxes are exact and cost nothing; on the CAC business form they agreed with OCR boxes to within about 5 pixels, and OCR of embedded pictures recovered 4 labels that existed only as pictures (README section 13).</p>
+
+<h3 id="s4-2">4.2 LayoutLM: which text is a question</h3>
+<p>Knowing the words is not enough: the program must know which text is a <b>label</b> (the question, e.g. "Full Name:"), which is a heading, and which is just printed information. For this it uses <span class="term">LayoutLM</span>, a machine-learning model that looks at each word <b>and where it sits on the page</b>. The checkpoint used, <code>philschmid/layoutlm-funsd</code>, was trained on FUNSD, a public set of scanned forms. It tags each word as <b>question</b>, <b>answer</b>, <b>header</b> or <b>other</b>.</p>
+<p class="src">layout_lm.py, line 110</p>
+<pre><code>def normalize_box(box, width, height):
+    """Pixels -&gt; LayoutLM's 0..1000 grid, using the real size of the OCR'd image."""
+    def clamp(value):
+        return max(0, min(1000, int(value)))
+    return [clamp(1000 * box[0] / width), clamp(1000 * box[1] / height),
+            clamp(1000 * box[2] / width), clamp(1000 * box[3] / height)]</code></pre>
+<p class="explain">LayoutLM does not understand pixels; it expects every page squeezed onto a 0–1000 grid. This function converts each word's box. Then <code>classify_words</code> runs the model in windows of at most 512 <b>tokens</b> (word pieces; long pages are cut into overlapping windows), and <code>group_entities</code> joins neighbouring words with the same tag into one piece of text.</p>
+<p>Two safety rules: the model is loaded <b>offline only</b> (<code>HF_HUB_OFFLINE=1</code>; an earlier version still contacted the internet and was fixed), and if LayoutLM fails or finds no questions, <code>layout_rules.extract_fields</code> takes over: a line ending in ":" or "?", or a short phrase, counts as a label. A failure is written into <code>form.notes</code>.</p>
+
+<h3 id="s4-3">4.3 Fillable PDFs: the form's own fields</h3>
+<p>A fillable PDF already knows where its boxes are. <code>pdf_fields.py</code> reads every AcroForm field with <b>pypdf</b> (a Python library for reading and writing PDFs): its internal name, type (text, checkbox, radio button, dropdown, signature), flags (required, read-only, multiline…), options, the names of its checkbox "on" states, and the rectangle of each <b>widget</b> (the visible box on the page), converted to pixels. Push buttons are skipped.</p>
+<p>The hard part is the <b>label</b>, because the field's internal name ("Text1") is not something to show a person. The rule from the brief is <b>never use the internal name</b>. The order tried is:</p>
+<ol>
+<li>a LayoutLM question to the <b>left</b> of the widget (same row first) or <b>above</b> it;</li>
+<li>a prompt above-left of it, when nothing is left or above;</li>
+<li>the field's <b>tooltip</b> (a hint text stored in the PDF);</li>
+<li>the nearest printed text.</li>
+</ol>
+<p class="src">pdf_fields.py, line 13</p>
+<pre><code>LEFT_MAX = 15        # a label left of a widget may be at most this many text heights away
+ABOVE_MAX = 2.5      # ...or this far above it
+...
+FALLBACK_CONFIDENCE = {'tooltip': 0.5, 'nearby_text': 0.4, 'none': 0.0}</code></pre>
+<p class="explain">Distances are counted in <b>text heights</b> (the median height of the words on the page), so the same rule works on a small or a large page. A label found by a fallback gets a low confidence, and anything below 0.6 is flagged <code>needs_review</code> (a person should look at it). If no label is found at all, <code>label</code> is <code>null</code>.</p>
+<p>Checkboxes are grouped: a radio group becomes one <code>choice</code> field; a lone checkbox is <code>yes_no</code>; separate checkboxes that sit together in a row or column become one flagged <code>choice</code> field that accepts a <b>list</b> of answers (<code>multiple: true</code>). Read-only, calculated and hidden fields are kept but marked <code>ask_user: false</code> with a <code>skip_reason</code>.</p>
+
+<h3 id="s4-4">4.4 Flat and scanned PDFs: where each answer goes</h3>
+<p>A flat page has no fields at all, only printing. <code>layout.find_fields_and_sections()</code> builds them:</p>
+<ol>
+<li><b>Label candidates:</b> LayoutLM questions; headers; and lines in capitals the model left untagged. Item numbers ("17.", "(a)") are removed, and a question wrapped over two lines is joined back (<code>layout_rules._merge_wrapped_labels</code>). A line starting with "Please…" or longer than 12 words without "?" is an <b>instruction</b>, not a label.</li>
+<li><b>Drawn shapes</b> on the page image, found with <b>OpenCV</b> (an image-processing library) in <code>answer_areas.detect_regions</code>: horizontal lines, table cells, write-in boxes, checkboxes, and <b>comb</b> boxes (a row of small squares, one per digit).</li>
+<li><b>The answer area</b> for each label: <code>answer_areas.find_answer_box</code> tries a fixed list of places and takes the first that fits.</li>
+</ol>
+<table>
+<tr><th style="width:26%"><code>answer_method</code></th><th>Where the answer goes</th></tr>
+<tr><td><code>checkboxes</code></td><td>two or more checkboxes on the label's row</td></tr>
+<tr><td><code>layoutlm_answer</code></td><td>text the model tagged as an answer (on a blank form it only counts if something is drawn there; otherwise it is printed information such as a letterhead, and the label is left out with a note)</td></tr>
+<tr><td><code>table_cell</code>, <code>own_cell</code></td><td>the empty cell next to the label, or the empty part of its own cell</td></tr>
+<tr><td><code>box</code>, <code>comb</code></td><td>a write-in box or a row of digit boxes on the label's row</td></tr>
+<tr><td><code>underline</code></td><td>a line starting right after the label (the usual "Name: ______")</td></tr>
+<tr><td><code>underline_below</code>, <code>box_below</code></td><td>a line or box just below the label</td></tr>
+<tr><td><code>line_above</code></td><td>a line just above the label ("Signature" printed under its line)</td></tr>
+<tr><td><code>printed_options</code></td><td>options printed as text ("Sex: Male/Female"); the answer is circled</td></tr>
+<tr><td><code>empty_right</code>, <code>empty_below</code></td><td><b>a guess:</b> empty space to the right or below; always flagged</td></tr>
+</table>
+<p class="src">answer_areas.py, step 3b inside find_answer_box (line 263)</p>
+<pre><code>    for line in sorted(regions['lines'], key=lambda l: l[0]):
+        y = (line[1] + line[3]) / 2
+        if (label_box[1] &lt;= y &lt;= label_box[3] + text_height
+                and label_box[2] - 2 * text_height &lt;= line[0] &lt;= label_box[2] + 3 * text_height
+                and line[0] &lt; right_edge
+                and line[2] - line[0] &gt;= 2 * text_height):
+            box = [max(line[0], label_box[2]), int(y - 1.2 * text_height), line[2], int(y)]
+            if not _contains_text(box, page_items, label_items):
+                return box, 'underline'</code></pre>
+<p class="explain">For each drawn line, from left to right: if it sits at the label's bottom, starts close to the label's right end (within 2 text heights before to 3 after), and is at least 2 text heights long, then the answer area is a strip just above that line, one text height tall. If there is already text in that strip, it is not an empty answer line, and the search goes on.</p>
+<p>Blank ruled lines directly under an answer line are added to it (<code>answer_lines</code>), so a long answer can be written over several lines. Short texts printed under another field's line ("Day Month Year") become that field's <code>captions</code> instead of fields of their own.</p>
+<p><b>Why this way:</b> the brief asked for LayoutLM plus answer-area detection; the fixed order puts the most reliable evidence (things actually drawn on the page) before guesses, and every guess is flagged. Each rule was added after a real form showed a problem, and each was checked on all the real forms, not tuned to one (README sections 3.8 and 9).</p>
+
+<h3 id="s4-5">4.5 Types, options, sections and the final marks</h3>
+<p><b>Types.</b> Every field gets one of 8 answer types (<code>field_types.ALLOWED_TYPES</code>): <code>text, number, date, yes_no, choice, email, phone, unknown</code>. Options next to the label win (Yes/No → <code>yes_no</code>; two or more checkboxes or options → <code>choice</code>); otherwise the label's words decide:</p>
+<p class="src">field_types.py, line 9</p>
+<pre><code>KEYWORD_RULES = [
+    ('email', r'\be-?mail\b'),
+    ('phone', r'\b(phone|telephone|tel|mobile|gsm|cell(phone)?|whatsapp)\b'),
+    ('date', r'\b(date|dob|d\.o\.b|birthday|dd\s*/\s*mm|mm\s*/\s*dd|yyyy)\b'),
+    ...</code></pre>
+<p class="explain">These are <b>regular expressions</b> (patterns that match text; <code>\b</code> means "word boundary"). The rules are tried in order and the first match wins: "E-mail" is <code>email</code>, "Telephone" is <code>phone</code>, "Date of Birth" is <code>date</code>. A flat label that matches nothing is <code>unknown</code>, which accepts any text. On fillable PDFs, the PDF's own format scripts (e.g. a date format) are used first.</p>
+<p><b>Sections.</b> Headings become <code>sections</code>, and every field is linked to the nearest heading above it (<code>layout._assign_sections</code>; headings side by side split the page into columns). A heading the model tagged itself is trusted; one found only by its shape (capitals, larger text, alone in a wide row) is flagged <code>needs_review</code>.</p>
+<p><b>Final marks</b> in <code>analyse_form</code>, on every field:</p>
+<ul>
+<li>fields that share a label with another field are flagged (a user who only hears "State" twice cannot tell them apart);</li>
+<li>fields for <b>official use</b> (label or section says "for official use", "approval by…", "recommendation by…", "to be completed by the officer…") get <code>ask_user: false</code> and are flagged;</li>
+<li><b>signature, thumbprint and initials</b> fields get <code>ask_user: false</code>: they are signed by hand on paper;</li>
+<li>every field gets a readable <code>key</code> made from its label (e.g. <code>date_of_birth</code>).</li>
+</ul>
+<div class="note"><p><b><code>needs_review: true</code></b> means "a person should check this field". It is set when the label came from a fallback, other lines competed for the label, the answer area is a guess, confidence is below 0.6, the field is hidden, office-use or a checkbox group, or it shares its label. Flagged fields are still filled if an answer is given; the fill report lists them.</p></div>
+
+<!-- ============================================================ 5 -->
+<h2 class="chapter" id="s5">5. Stage 4: explaining the questions in Hausa (or Yoruba, Igbo)</h2>
+<div class="io">
+<b>In</b><span><code>form_fields.json</code> and a language: <code>hausa</code>, <code>yoruba</code> or <code>igbo</code></span>
+<b>Out</b><span><code>form_explanations.json</code>: for each asked field, the label and options in that language, a one-sentence explanation, and the automatic checks' findings (section 9)</span>
+<b>Files</b><span><code>explain.py</code> (<code>explain_fields</code>), <code>model.py</code> (<code>load_model</code>, <code>ask</code>)</span>
+</div>
+
+<h3>5.1 The model</h3>
+<p><b>N-ATLaS</b> is NCAIR's language model, built on Meta's <b>Llama 3 8B</b> ("8B" = 8 billion learned numbers, called parameters). The project uses a <b>GGUF</b> file: a single-file format for running such models with the <b>llama.cpp</b> engine, here through the Python package <code>llama-cpp-python</code>. The file is <b>quantised</b> to <code>Q4_K_M</code>: its numbers are stored with about 4 bits each instead of 16, which makes it 4.9 GB instead of about 16 GB and fast enough on a laptop CPU, at a small cost in quality.</p>
+<p class="src">model.py, line 38 (shortened)</p>
+<pre><code>def load_model():
+    global _MODEL
+    if _MODEL is None:
+        os.environ['HF_HUB_OFFLINE'] = '1'  # nothing here may reach the network at run time
+        ...
+        _MODEL = Llama(model_path=str(path), n_ctx=N_CTX, n_threads=n_threads(), seed=SEED, verbose=False)
+    return _MODEL
+
+def ask(messages, max_new_tokens=300):
+    reply = load_model().create_chat_completion(messages=messages, max_tokens=max_new_tokens, temperature=0)
+    return reply['choices'][0]['message']['content'].strip()</code></pre>
+<p class="explain">The model is loaded <b>once</b> and kept in memory (<code>_MODEL</code>). <code>n_ctx=4096</code> is how much text (in tokens) one conversation may hold. <code>temperature=0</code> means <b>greedy decoding</b>: the model always picks its most likely next word, so the <b>same question always gets the same reply</b>. That makes results repeatable and testable. Loaded, the model uses about 8.65 GB of memory (measured, README 3.15).</p>
+<p>The GGUF file comes from <code>tosinamuda/N-ATLaS-GGUF</code>, a <b>third-party</b> conversion of NCAIR's official model (the official one is published only in another format). Its SHA256 fingerprint matches what that repository published, which proves the file was not damaged. It does <b>not</b> prove the conversion is faithful to NCAIR's weights.</p>
+
+<h3>5.2 The prompts</h3>
+<p>A <b>prompt</b> is the instruction text sent to the model. Each asked field gets one call with a fixed <b>system prompt</b> (the standing rules) and a <b>user prompt</b> (this field's facts):</p>
+<p class="src">explain.py, line 88</p>
+<pre><code>SYSTEM_PROMPT = (
+    'You help people in Nigeria fill in official forms. You translate form field labels into '
+    '{language} and explain in {language} what to write in each field. Use only the field '
+    'information you are given. Do not invent requirements, rules, documents or formats that are '
+    'not in it. Do not add formats, examples, sample answers or lists of details that the label '
+    'does not name. Translate every word of the label into {language}; do not copy the English '
+    'label. If the label is unclear, say so in one short sentence. {address} '
+    'Keep every answer short.')</code></pre>
+<p class="explain">The model is told to use only the field's own information. <code>{address}</code> is filled in per language; for Hausa it says to address the reader politely with <i>ku</i> and never <i>ka</i>, <i>ki</i> or <i>kai</i>. There is <b>no glossary and no retrieval</b> (no outside documents are looked up, by the supervisor's rule): the model only sees the label, type, options, section title, the form's file name, and what <code>fill_form</code> accepts for that type (<code>ANSWER_RULES</code>, e.g. "a phone number with 7 to 15 digits").</p>
+<p>The user prompt ends by asking for a fixed reply format, which <code>parse_reply()</code> reads:</p>
+<pre><code>LABEL: &lt;the field label in Hausa&gt;
+EXPLANATION: &lt;one short sentence in Hausa: what to write in this field&gt;
+OPTION 1: &lt;"Yes" in Hausa&gt;
+OPTION 2: &lt;"No" in Hausa&gt;</code></pre>
+<p class="explain">Each option keeps its <b>English value</b> next to the translation, because the English value is what will be written into the form. If the model also translated the keywords (some Yoruba replies say "Àkọlé:" instead of "LABEL:"), <code>_parse_by_order</code> reads the lines in order instead.</p>
+<p>A section that stage 1 flagged <code>needs_review</code> is <b>not shown</b> to the model (the prompt says <code>Section: (none)</code> and the entry records <code>section_withheld</code>). Reason: on the birth registration form, false headings such as "Year" made the model translate several labels as "year".</p>
+
+<h3>5.3 The automatic checks</h3>
+<p>Nobody on the team can check every reply by eye, so <code>review_reasons()</code> runs simple checks that need no knowledge of the language. A reply that fails any check gets <code>needs_review: true</code> and a list of <code>review_reasons</code>:</p>
+<ul>
+<li>no reply, or a part missing;</li>
+<li>the label or an option left in English;</li>
+<li>an explanation of more than 2 sentences;</li>
+<li>a format (YYYY-MM-DD), an example word (<i>misali</i>, <i>kamar</i>, <i>àpẹẹrẹ</i>, <i>ọmụmaatụ</i>, "e.g."), quoted text or a number that is <b>not in the field data</b>;</li>
+<li>Hausa only: informal address (<i>ka, ki, kai, kake…</i>), in the label and the explanation separately; fixed phrases such as <i>haɗin kai</i> ("unity") are ignored;</li>
+<li>the reply template's <code>&lt;…&gt;</code> brackets copied into the reply;</li>
+<li>across the form: one translation given for several different English labels.</li>
+</ul>
+<p class="src">explain.py, line 251 (inside review_reasons)</p>
+<pre><code>    label, translated = field.get('label'), entry['label_translated']
+    if label and translated and set(_words(translated)) &lt;= set(_words(label)):
+        reasons.append('label left in English')</code></pre>
+<p class="explain">If every word of the "translated" label is also a word of the English label, the model did not translate it.</p>
+<p><b>Asking again.</b> A reply flagged for a content problem is asked for <b>once more</b>, with the first reply and the problems named (<code>_ask_again</code>, <code>RETRY_PROMPT</code>). The second reply is kept only if it has <b>fewer</b> problems. Because decoding is greedy, the model sometimes repeats its first reply word for word.</p>
+<p><b>Back-translation.</b> After that, the translated label and options are sent back to N-ATLaS in a <b>separate call that never sees the English</b>, asking for English (<code>back_translate</code>). If no more than half of the English "meaning words" come back (<code>same_meaning</code>; small words are ignored, synonyms such as gender/sex are merged in <code>BACK_SAME</code>, words are cut to rough 4-letter stems), the part is flagged: <code>back-translation differs: option 'Widowed' came back as 'Child'</code>. A reply that comes back untranslated is not judged. This costs one more call per field (about 8 s); <code>--no-back-check</code> turns it off.</p>
+<div class="note"><p><b>What the checks cannot do.</b> They catch English left in, length, invented formats and examples, and informal address. They <b>cannot tell whether a translation is right</b>. Back-translation catches some wrong meanings, but the same model checks itself: on the saved Hausa outputs it caught 7 of 8 known wrong translations and missed Single → <i>Daya</i> ("one"), which came back as "Single". Every entry is marked <code>"review_status": "unreviewed_model_output"</code>.</p></div>
+<p><b>Why this way:</b> greedy decoding makes outputs repeatable; the checks are generic so they work for any form and any of the three languages; and the English values are kept so filling never depends on the translation being right.</p>
+
+<!-- ============================================================ 6 -->
+<h2 class="chapter" id="s6">6. Spoken answers: speech model, then N-ATLaS to English</h2>
+<div class="io">
+<b>In</b><span>for each asked field: a recording (microphone or audio file) in Hausa, Yoruba or Igbo; <code>form_fields.json</code>; optionally <code>form_explanations.json</code></span>
+<b>Out</b><span><code>answers.json</code> (only answers that passed every check) and <code>answers_report.json</code> (every field, with reasons)</span>
+<b>Files</b><span><code>asr.py</code> (speech to text), <code>voice_answers.py</code> (text to English)</span>
+</div>
+<div class="note"><p><b>Tested how?</b> The speech models have only been run on silence, tones and test audio; <b>no real recorded speech has gone through the system yet</b>. The text-to-English step has been run with the real N-ATLaS on <b>typed</b> Hausa answers (12 of 12 right on the birth registration fields, README 3.11; and the run in this guide, section 10.4). Everything about speech in the web UI is tested only with fakes.</p></div>
+
+<h3>6.1 Speech to text (asr.py)</h3>
+<p><span class="term">ASR</span> (automatic speech recognition) turns speech into written text. The project uses NCAIR's three official models, <code>NCAIR1/Hausa-ASR</code>, <code>NCAIR1/Yoruba-ASR</code> and <code>NCAIR1/Igbo-ASR</code>. Each is <b>Whisper Small</b> (OpenAI's speech model, 244 million parameters) fine-tuned on that language. They are <b>gated</b> on Hugging Face (you must accept NCAIR's terms to download them), and after download they load only from <code>models/</code>, offline. Only <b>one</b> speech model is in memory at a time; asking for another language replaces it.</p>
+<ul>
+<li>Audio is made mono and resampled to 16,000 samples per second (what Whisper takes).</li>
+<li>Audio shorter than 0.5 s or quieter than <code>SILENCE_RMS</code> is not sent to the model; it gives empty text.</li>
+<li>Whisper hears at most 30 s at once. Longer audio is cut (<code>split</code>) in the middle of the longest pause between 10 and 30 s; if there is no pause, the cut is flagged "cut inside speech".</li>
+<li>Whisper has a language flag for Hausa and Yoruba but not for Igbo, so the Igbo model runs without one.</li>
+</ul>
+<p class="src">asr.py, line 302 (inside take_answer, the recorder)</p>
+<pre><code>        threshold = max(SILENCE_RMS, SPEECH_OVER_NOISE * float(np.median(noise)))
+        if loud &gt;= threshold:
+            started, quiet = True, 0.0
+        elif started:
+            quiet += FRAME_SECONDS
+            if quiet &gt;= END_SILENCE_SECONDS:
+                break</code></pre>
+<p class="explain">The recorder measures loudness every 0.1 s. The first 0.3 s set the room's noise level; speech is anything 3 times louder. Once speech has started, 1.5 s of quiet ends the answer. It gives up after 10 s with no speech, and never records more than 90 s. None of these numbers has been tried with real speakers yet; a long pause (remembering a phone number) would end an answer early.</p>
+
+<h3>6.2 From what was said to the English answer (voice_answers.py)</h3>
+<p><code>english_answer(field, transcript, language)</code> tries the cheapest reliable way first:</p>
+<ol>
+<li><b>An option said</b> (choice or yes/no fields): if exactly one option's English value or its translation (from the explanations file) appears in what was said, it is taken without the model (<code>said_option</code>). "mace ce" → Female.</li>
+<li><b>Digits</b> (phone, number, digit-box fields): digits the ASR wrote, or digit words said one by one ("sifiri takwas sifiri…") are read from a word list per language, without the model (<code>said_digits</code>). The model got spoken digits wrong in tests.</li>
+<li><b>Number words → digits</b> before the model sees them (<code>number_words_to_digits</code>; "dubu biyu da ashirin da huɗu" → 2024). For Yoruba and Igbo only in date, number and phone fields, because their number words are also everyday words.</li>
+<li><b>Anything else:</b> N-ATLaS is asked for the English value in the field's format (<code>FORMAT_RULES</code>; a date as DD/MM/YYYY), keeping names of people and places as said. The prompt has <b>no examples</b>: an earlier version had one, and the model copied the example date.</li>
+<li>A sentence becomes a value ("I live at No. 5 Zoo Road" → "No. 5 Zoo Road", <code>short_value</code>).</li>
+<li><b>Plain letters:</b> ƙ ɗ ɓ ƴ and tone marks become plain letters (<code>plain_latin</code>; Ɗanjuma → Danjuma), because the flat fill's font cannot draw them (section 7).</li>
+<li><b>Checked</b> with <code>fill_form</code>'s own rules. Only answers with no problem go into <code>answers.json</code>; the rest are listed with reasons for a person.</li>
+</ol>
+<p class="src">voice_answers.py, line 352 (inside english_answer)</p>
+<pre><code>    english = said_option(transcript, options, translations) if options else said_digits(transcript, field, language)
+    if english is not None:
+        entry['method'] = 'option_said' if options else 'digits_said'
+    else:
+        ...
+        heard = number_words_to_digits(transcript, language, field)
+        messages = answer_messages(field, heard, language, section, options, translations)
+        entry['model_reply'] = ask(messages, MAX_NEW_TOKENS)</code></pre>
+<p class="explain">If the answer can be found by simple matching, the model is not used at all (<code>method</code> says which way was used). Only otherwise is N-ATLaS asked.</p>
+<p><b>Why this way:</b> matching words and digits directly is faster and cannot invent anything; the model is kept for the free-text cases where it is needed. Every answer still goes through the same validation as a typed one, and in the web UI nothing is saved until the person presses "Use this answer".</p>
+
+<!-- ============================================================ 7 -->
+<h2 class="chapter" id="s7">7. Stage 2: filling the form</h2>
+<div class="io">
+<b>In</b><span>the original PDF, <code>form_fields.json</code>, and <code>answers.json</code> (field <code>id</code> or <code>key</code> → English answer)</span>
+<b>Out</b><span><code>&lt;name&gt;_filled.pdf</code> (a new file) and a report with one entry per field: <code>filled</code>, <code>refused</code> or <code>skipped</code></span>
+<b>Entry point</b><span><code>fill_form.fill_form(pdf_path, fields, answers, out_path=None)</code></span>
+</div>
+<h3>7.1 Validation</h3>
+<p>Before anything is written, each answer is checked. A field is <b>skipped</b> if it has <code>ask_user: false</code>, has no answer, or its id and key were given different answers. An answer is <b>refused</b>, with a reason, if it does not fit the field:</p>
+<p class="src">field_types.py, line 53 (shortened)</p>
+<pre><code>def check_value(field_type, value):
+    """None if value fits field_type, else the reason it does not. text/unknown accept anything; ..."""
+    if field_type == 'number' and not NUMBER.match(value):
+        return f'{value!r} is not a number'
+    if field_type == 'phone':
+        digits = len(re.sub(r'\D', '', value))
+        if not PHONE.match(value) or not PHONE_DIGITS[0] &lt;= digits &lt;= PHONE_DIGITS[1]:
+            return f'{value!r} is not a phone number'
+    ...</code></pre>
+<p class="explain">The function returns <code>None</code> when the answer is fine, or a sentence saying why not. A phone number needs 7 to 15 digits; a date may be written in 16 common ways (14/03/1990, 1990-03-14, 14 March 1990…); <code>text</code> and <code>unknown</code> accept anything. Choice and yes/no answers must match one of the options. A list of answers is only allowed for checkbox groups.</p>
+<h3>7.2 Writing</h3>
+<ul>
+<li><b>Fillable fields</b> (<code>_fill_acroform</code>): the value is set in the PDF field with pypdf. Checkboxes and radio buttons use the <b>real "on" state names read from the PDF</b> (a checkbox's ticked state can be called anything, not always "Yes").</li>
+<li><b>Flat fields</b> (<code>_fill_flat</code>): the answer is drawn as text in <b>Helvetica</b> inside the answer box, the font shrunk from 11 pt down to 6 pt until it fits; long answers run over the <code>answer_lines</code>; a chosen checkbox gets an X; a printed option gets a circle. The drawing is made as a one-page "overlay" and merged on top of the original page.</li>
+</ul>
+<p class="src">fill_form.py, line 406</p>
+<pre><code>        try:
+            answer.encode('cp1252')
+        except UnicodeEncodeError:
+            report.append({'id': fid, 'status': 'skipped',
+                           'reason': 'answer has characters the built-in Helvetica font cannot show'})
+            continue</code></pre>
+<p class="explain">The flat fill uses the PDF's <b>built-in</b> Helvetica, which only knows the Western European letters of the Windows-1252 (cp1252) character set. An answer with ƙ, ɗ, ẹ, ọ or ṣ is therefore <b>skipped</b>, not written. This is accepted for now because answers are meant to reach the form in English with plain letters (section 6.2). (See section 15 for a bug next to this line.)</p>
+<h3>7.3 Read-back check</h3>
+<p>After writing, <code>_verify</code> checks the new file, never the plan:</p>
+<p class="src">fill_form.py, line 513 (inside _verify)</p>
+<pre><code>            if check['ink'] and check['box']:
+                ...
+                old = before[page][y0:y1, x0:x1].mean(axis=2)
+                new = after[page][y0:y1, x0:x1].mean(axis=2)
+                ok = int(((new &lt; 128) &amp; (old &gt;= 128)).sum()) &gt;= MIN_NEW_INK_PX</code></pre>
+<p class="explain">Both the original and the filled PDF are drawn as images. Inside each answer box, the code counts pixels that were light before and are dark now. At least 5 new dark pixels (<code>MIN_NEW_INK_PX</code>) means the answer really appeared there (<code>ink_in_box</code>). For fillable fields, the value is also read back from the file (<code>value_read_back</code>). The result is stored in each entry's <code>verified</code>. This proves that ink landed in the box, <b>not</b> that it is the right text.</p>
+<p><b>Why this way:</b> the brief required that the original is never overwritten, that invalid values are refused and listed, and that the result is verified on the written file. Writing on top of the original page (instead of re-creating it) keeps everything the form already had.</p>
+
+<!-- ============================================================ 8 -->
+<h2 class="chapter" id="s8">8. The web UI</h2>
+<div class="io">
+<b>In</b><span>a PDF uploaded in the browser; the person's choices and answers</span>
+<b>Out</b><span>the filled PDF to download, and a list of what was written and what was refused</span>
+<b>Files</b><span><code>ui/__main__.py</code>, <code>ui/app.py</code>, <code>ui/pipeline.py</code>, <code>ui/store.py</code>, <code>ui/static/</code></span>
+</div>
+<p>The UI is a small local website. The <b>backend</b> (the part that runs in Python) uses <b>FastAPI</b>, a library for writing web <b>API endpoints</b>: addresses such as <code>POST /api/sessions</code> that the page calls to send or fetch data (as JSON). <b>uvicorn</b> is the web server that runs it. The <b>frontend</b> (what you see) is plain HTML, CSS and JavaScript in <code>ui/static/</code>, with system fonts only, so nothing loads from the internet.</p>
+<h3>8.1 The four steps</h3>
+<ol>
+<li><b>Upload</b> a PDF (only <code>.pdf</code> files whose first 1024 bytes contain <code>%PDF-</code>; 30 MB at most). It is read in a background job with progress messages, then the page shows the form with the boxes found.</li>
+<li><b>Language:</b> English, Hausa, Yoruba or Igbo. Choosing a language runs <code>explain_fields</code> as a background job (about 10 minutes for AFAN the first time); the result is cached per file. Choosing a language with a speech model also starts loading that speech model.</li>
+<li><b>Questions:</b> one card per asked field, with the translated label and explanation marked <i>"Machine translation, not yet checked by a person"</i>, the English label, and an input that fits the type. The field's place on the form is marked with a highlighter. The microphone button records, transcribes and turns the answer into English; <b>nothing is saved until the person presses "Use this answer"</b>.</li>
+<li><b>Fill:</b> first a warning for letters Helvetica cannot draw, then <code>fill_form</code>, the list of written and refused answers, and the download.</li>
+</ol>
+<p class="src">ui/pipeline.py, line 1 (the module's own description)</p>
+<pre><code>"""The UI's only door to the pipeline: each method calls an existing function unchanged.
+
+    read_words      ocr.read_form                       words with boxes (text layer or OCR)
+    analyse         layout.analyse_form                 fields, sections, PDF kind
+    explain         explain.explain_fields              N-ATLaS labels and explanations
+    record          asr.record_answer                   one answer from the microphone
+    transcribe      asr.transcribe_detail               speech -&gt; Hausa, Yoruba or Igbo text
+    english         voice_answers.english_answer        that text -&gt; checked English answer
+    fill            fill_form.fill_form                 writes &lt;name&gt;_filled.pdf and the report</code></pre>
+<p class="explain">The UI adds no form logic of its own: every step calls the same function the command-line tools use. That is why the tests can swap the whole <code>Pipeline</code> object for a fake, and why a fix in <code>layout.py</code> or <code>fill_form.py</code> reaches the UI automatically.</p>
+<h3>8.2 Privacy and memory</h3>
+<ul>
+<li>Each upload gets a <b>session</b>: a folder <code>.sessions/&lt;random id&gt;/</code> with the PDF, the analysis, explanations, <code>answers.json</code> and the filled PDF. Analyses and explanations are also cached by the PDF's SHA256 in <code>.sessions/cache/</code>, so the same file is not read twice.</li>
+<li>"Delete my data" removes the session. Sessions unused for <code>NATLAS_UI_KEEP_MINUTES</code> (default 120) are deleted automatically, checked every 5 minutes.</li>
+<li><b>Audio is never written to disk</b> and is dropped right after transcription. The access log is off; errors show plain messages, never answers or stack traces.</li>
+<li><b>The microphone is the server's</b> (the computer running <code>python -m ui</code>), not the browser's. That works because the app only runs on 127.0.0.1.</li>
+<li>Models unused for <code>NATLAS_UI_IDLE_MINUTES</code> (default 30) are freed (<code>Pipeline.unload_idle</code>) and reload when needed (N-ATLaS: 15–23 s).</li>
+<li>One N-ATLaS call at a time (llama.cpp cannot be shared between threads), so two users would wait for each other. Jobs live in memory: restarting the app loses a running job.</li>
+</ul>
+<figure>
+<img src="img/ui_step1.jpg" alt="UI after upload: The form is ready, 21 questions, 1 page, flat PDF with printed text" style="width:88%">
+<figcaption>Figure 4. Step 1 after uploading <code>afan.pdf</code> (screenshot of the real app on 6 Nov; the page follows the computer's dark mode).</figcaption>
+</figure>
+<figure>
+<img src="img/ui_step3b.jpg" alt="UI step 3: the insurance question in Hausa with Yes/No buttons and the answer place highlighted on the form" style="width:88%">
+<figcaption>Figure 5. Step 3 with the Hausa explanations of section 10.2: question 20, its Hausa label and explanation, the "not yet checked" notice, the "not sure" warning for a flagged field, the options with their Hausa words, the microphone button, and the yellow highlighter on the form.</figcaption>
+</figure>
+
+<!-- ============================================================ 9 -->
+<h2 class="chapter newpage" id="s9">9. The data files</h2>
+<p>The stages talk to each other only through three JSON files. All are UTF-8 text (letters such as ƙ, ɗ, ẹ, ọ, ṣ are stored as themselves). The examples below are <b>real output</b> from the run in section 10, cut down to one entry.</p>
+
+<h3>9.1 form_fields.json (written by stage 1)</h3>
+<pre><code>{
+  "form": {
+    "source_file": "…\\afan.pdf",
+    "pdf_kind": "flat_text",
+    "pages": [{"page": 1, "dpi": 200, "width_px": 1654, "height_px": 2339, "width_pt": 595.28,
+               "height_pt": 841.89, "rotation": 0, "widgets": 0,
+               "word_source": "pdf_text+ocr_images", "kind": "flat_text"}],
+    "method": "layoutlm",
+    "notes": []
+  },
+  "sections": [
+    {"id": "section_details_of_membership", "title": "Details of Membership", "box": [163, 1127, 581, 1161],
+     "page": 1, "source": "layoutlm", "reason": "layoutlm_header", "confidence": 0.592, "needs_review": true}
+  ],
+  "fields": [
+    {"id": "date_of_birth", "label": "Date of Birth", "label_box": [228, 890, 423, 923],
+     "answer_box": [425, 873, 960, 913], "type": "date", "source": "layoutlm", "confidence": 0.999,
+     "needs_review": false, "page": 1, "answer_method": "underline", "options": [], "option_boxes": [],
+     "answer_lines": [], "section": "section_membership_registration_form", "pdf_field_name": null,
+     "required": null, "ask_user": true, "skip_reason": null, "hidden": false, "editable": false,
+     "key": "date_of_birth"}
+  ]
+}</code></pre>
+<table>
+<tr><th style="width:24%">Key</th><th>Meaning</th></tr>
+<tr><td colspan="2"><b>form</b>: about the whole file</td></tr>
+<tr><td><code>source_file</code></td><td>the PDF that was read (shortened here)</td></tr>
+<tr><td><code>pdf_kind</code></td><td><code>fillable</code>, <code>flat_text</code>, <code>flat_scanned</code> or <code>mixed</code></td></tr>
+<tr><td><code>pages</code></td><td>one entry per page: number, <code>dpi</code> (200), size in pixels (<code>width_px</code>, <code>height_px</code>) and in points (<code>width_pt</code>, <code>height_pt</code>), <code>rotation</code>, number of fillable <code>widgets</code>, <code>word_source</code>, and the page's <code>kind</code> (also <code>instructions</code>: a page of a fillable PDF with no fields)</td></tr>
+<tr><td><code>method</code></td><td>how labels were found: <code>layoutlm</code>, <code>rules</code>, <code>acroform+layoutlm</code>…</td></tr>
+<tr><td><code>notes</code></td><td>things left out and why (e.g. printed text that is not a field, a LayoutLM failure)</td></tr>
+<tr><td colspan="2"><b>sections</b>: headings</td></tr>
+<tr><td><code>id</code>, <code>title</code>, <code>box</code>, <code>page</code></td><td>the heading's id (fields point to it), its text, position and page</td></tr>
+<tr><td><code>source</code>, <code>reason</code>, <code>confidence</code></td><td>who found it, why it counts as a heading (<code>layoutlm_header</code>, <code>caps_line</code>, <code>alone_in_full_width_row</code>…), and LayoutLM's confidence</td></tr>
+<tr><td><code>needs_review</code></td><td>true for headings found by shape only, or with confidence below 0.6. Such a heading is not shown to N-ATLaS.</td></tr>
+<tr><td colspan="2"><b>fields</b>: one entry per field</td></tr>
+<tr><td><code>id</code>, <code>key</code></td><td><code>id</code> identifies the field (on fillable PDFs: the full PDF field name); <code>key</code> is a readable name made from the label. <code>answers.json</code> may use either.</td></tr>
+<tr><td><code>label</code>, <code>label_box</code></td><td>the question as printed, and where it is (<code>null</code> if none was found)</td></tr>
+<tr><td><code>answer_box</code>, <code>answer_method</code></td><td>where the answer goes, and how that place was found (table in 4.4)</td></tr>
+<tr><td><code>answer_lines</code></td><td>for an answer over several ruled lines: each line's box</td></tr>
+<tr><td><code>type</code>, <code>options</code>, <code>option_boxes</code></td><td>the answer type; the options (for choice/yes-no); where each option's box or text is</td></tr>
+<tr><td><code>source</code>, <code>confidence</code></td><td>who found the label (<code>layoutlm</code>, <code>rules</code>, <code>acroform</code>) and how sure</td></tr>
+<tr><td><code>needs_review</code></td><td>a person should check this field (4.5)</td></tr>
+<tr><td><code>page</code>, <code>section</code></td><td>its page, and the id of its section</td></tr>
+<tr><td><code>pdf_field_name</code>, <code>required</code></td><td>fillable only: the PDF field's name and its own Required flag (<code>null</code> on flat pages)</td></tr>
+<tr><td><code>ask_user</code>, <code>skip_reason</code></td><td>whether the person is asked at all, and if not, why (official use, signature, read-only…)</td></tr>
+<tr><td><code>hidden</code>, <code>editable</code></td><td>a hidden PDF field; a dropdown that also takes typed text</td></tr>
+<tr><td>other keys</td><td>flat: <code>captions</code>; fillable: <code>label_source</code>, <code>label_alternatives</code>, <code>type_source</code>, <code>pdf</code> (raw PDF facts), <code>multiple</code> (checkbox group)</td></tr>
+</table>
+
+<h3>9.2 form_explanations.json (written by stage 4)</h3>
+<p>One real entry from section 10.2 (the long reply fields shortened):</p>
+<pre><code>{
+  "form": {"source_file": "…\\afan.pdf", "language": "hausa", "language_name": "Hausa",
+           "model": "N-ATLaS-GGUF-Q4_K_M.gguf", "review_status": "unreviewed_model_output",
+           "note": "Machine output from N-ATLaS, not checked by a fluent Hausa speaker. Fill the form with the English option values."},
+  "explanations": {
+    "have_you_ever_taken_insurance_on_your_fa": {
+      "id": "have_you_ever_taken_insurance_on_your_fa", "key": "have_you_ever_taken_insurance_on_your_fa",
+      "label": "Have you ever taken Insurance on your farm or Agric. Business", "type": "yes_no",
+      "section": null, "section_withheld": "Details of Membership",
+      "label_translated": "Kuna da ku taɓa ɗaukar Inshora a gonar ku ko Kasuwancin Agric.",
+      "explanation": "Ku amsa da \"Ee\" idan kun ɗauki inshora a baya; in ba haka ba, ku amsa da \"A'a.\"",
+      "options": [{"value": "Yes", "translated": "Ee"}, {"value": "No", "translated": "A'a"}],
+      "status": "ok", "error": null, "needs_review": false, "review_reasons": [],
+      "model_reply": "LABEL: Kuna da ku taɓa ɗaukar Inshora …",
+      "retried": false, "retry_kept": null, "retry_error": null, "first_reply": null,
+      "first_review_reasons": [], "second_reply": null, "second_review_reasons": [],
+      "back_translation": {"label": "Have you ever taken out Insurance on your Farm or Agricultural Business before?",
+                           "options": ["Yes", "No"]},
+      "back_error": null, "review_status": "unreviewed_model_output"}
+  },
+  "skipped": [{"id": "applicant_s_signature_right_thumb_print", "key": "…", "label": "Applicant’s Signature / Right Thumb Print",
+               "reason": "signature or thumbprint: done by hand on the printed form"}, …]
+}</code></pre>
+<table>
+<tr><th style="width:26%">Key</th><th>Meaning</th></tr>
+<tr><td><code>form</code></td><td>the form, the language (code and name), the model file, and a note that nothing is checked by a speaker</td></tr>
+<tr><td><code>explanations</code></td><td>one entry per <b>asked</b> field, keyed by the same <code>id</code> as <code>form_fields.json</code></td></tr>
+<tr><td><code>id</code>, <code>key</code>, <code>label</code>, <code>type</code></td><td>copied from the field</td></tr>
+<tr><td><code>section</code>, <code>section_withheld</code></td><td>the section title shown to the model, or the title that was withheld because stage 1 flagged it</td></tr>
+<tr><td><code>label_translated</code>, <code>explanation</code></td><td>the model's label and one-sentence explanation</td></tr>
+<tr><td><code>options</code></td><td>each option's English <code>value</code> (what gets filled) and its <code>translated</code> word (what is shown)</td></tr>
+<tr><td><code>status</code>, <code>error</code></td><td><code>ok</code> (every part was in the reply; says nothing about correctness), <code>incomplete</code>, or <code>error</code> with the error text</td></tr>
+<tr><td><code>needs_review</code>, <code>review_reasons</code></td><td>whether any automatic check fired, and which</td></tr>
+<tr><td><code>model_reply</code></td><td>the model's raw reply that was kept</td></tr>
+<tr><td><code>retried</code>, <code>retry_kept</code>, <code>retry_error</code>, <code>first_reply</code>, <code>first_review_reasons</code>, <code>second_reply</code>, <code>second_review_reasons</code></td><td>whether the field was asked again, which reply was kept (<code>first</code>/<code>second</code>), and both replies with their problems</td></tr>
+<tr><td><code>back_translation</code>, <code>back_error</code></td><td>the label and options as they came back in English, or why the back call failed</td></tr>
+<tr><td><code>review_status</code></td><td>always <code>unreviewed_model_output</code></td></tr>
+<tr><td><code>skipped</code></td><td>fields not explained (not asked), with the reason</td></tr>
+</table>
+
+<h3>9.3 answers.json (read by stage 2)</h3>
+<p>A plain map from a field's <code>id</code> or <code>key</code> to its English answer. This is part of the made-up answers used in section 10:</p>
+<pre><code>{
+  "full_name": "Amina Bello Musa",
+  "date_of_birth": "14/03/1990",
+  "telephone": "08000000000",
+  "registration_no": "KN-0042",
+  "have_you_ever_taken_insurance_on_your_fa": "No",
+  "next_of_kin": "Ɗanjuma Musa"
+}</code></pre>
+<p class="explain">Keys are field ids or keys from <code>form_fields.json</code>; values are English text. A checkbox group takes a list (<code>["English", "Yoruba"]</code>); a yes/no field takes yes/no words; a choice field one of its options. The file must be UTF-8 <b>without a BOM</b> (a hidden marker some editors add at the start); with one, <code>fill_form</code> fails. The last two answers above are wrong on purpose, to show a refusal and a skip in section 10.</p>
+<p>The fill <b>report</b> (saved with <code>--report</code>) has one entry per field. Real entries from section 10:</p>
+<pre><code>{"id": "date_of_birth", "status": "filled", "value": "14/03/1990", "key": "date_of_birth",
+ "verified": {"ink_in_box": true}}
+{"id": "registration_no", "status": "refused", "reason": "'KN-0042' is not a number (number field)",
+ "key": "registration_no"}
+{"id": "next_of_kin", "status": "skipped",
+ "reason": "answer has characters the built-in Helvetica font cannot show", "key": "next_of_kin"}</code></pre>
+
+<!-- ============================================================ 10 -->
+<h2 class="chapter newpage" id="s10">10. Worked example: afan.pdf from start to end</h2>
+<p><code>samples/actual_nigerian_forms/afan.pdf</code> is the All Farmers Association of Nigeria membership registration form: one page, made in CorelDRAW, with a text layer, a logo and a pale watermark. It is the project's best-studied form. Everything below was run on 6 November 2026 on the project laptop (Intel i7-10510U, 8 threads, 17 GB memory) with the code at commit <code>3de6584</code>, writing into a scratch folder so no project file changed. <b>All answers are made up.</b></p>
+
+<h3>10.1 Step 1: reading the form</h3>
+<pre><code>.venv\Scripts\python.exe layout.py afan.pdf --fields afan_fields.json --boxes afan_boxes.png --ocr-out afan_words.json</code></pre>
+<p>Took <b>61 s</b> (most of it loading PaddleOCR to read the page's embedded pictures). Real output, shortened:</p>
+<pre><code>pdf_kind=flat_text method=layoutlm pages: p1=flat_text/pdf_text+ocr_images
+p1 SECTION 'ALL FARMERS ASSOCIATION OF NIGERIA (AFAN) Head Office' [layoutlm_header]
+p1 SECTION 'MEMBERSHIP REGISTRATION FORM' [layoutlm_header]
+p1 SECTION 'Details of Membership' [layoutlm_header] (review)
+p1 SECTION 'RECOMMENDATION BY LOCAL GOVERNMENT AFAN COORDINATOR' [caps_line] (review)
+p1 full_name                    'Full Name'                         text     layoutlm/underline
+p1 ward_village_town            'Ward/Village/Town'                 text     layoutlm/underline
+p1 local_government_area        'Local Government Area'             unknown  layoutlm/underline
+p1 e_mail                       'E-mail'                            email    layoutlm/underline
+p1 date_of_birth                'Date of Birth'                     date     layoutlm/underline
+p1 telephone                    'Telephone'                         phone    layoutlm/underline
+p1 registration_no              'Registration No.'                  number   layoutlm/underline
+...
+p1 have_you_ever_taken_insurance_on_your_fa 'Have you ever taken Insurance on your farm or
+                                 Agric. Business'                   yes_no   layoutlm/empty_right (review)
+p1 next_of_kin                  'Next of Kin'                       unknown  layoutlm/underline
+p1 applicant_s_signature_right_thumb_print 'Applicant's Signature / Right Thumb Print' unknown layoutlm/underline
+p1 signature                    'Signature'                         unknown  layoutlm/line_above (review)
+p1 date                         'Date'                              date     layoutlm/line_above (review)
+p1 approval_by_state_afan_chairman 'Approval by State AFAN Chairman' text    layoutlm/empty_right (review)
+25 fields, 4 sections.</code></pre>
+<p>How to read it: each field line shows the key, the label, the type, and <code>source/answer_method</code>. "(review)" means <code>needs_review</code>. Points to notice:</p>
+<ul>
+<li>The page has a text layer, and its pictures were also OCR'd (<code>pdf_text+ocr_images</code>); the pale watermark was dropped.</li>
+<li>Almost every answer area is an <code>underline</code>. Item 17 (insurance) has no line on the page, so its area is a guess (<code>empty_right</code>) and it is flagged.</li>
+<li>"Details of Membership" was tagged a header with confidence 0.592, just under 0.6, so it is flagged and will be <b>withheld from N-ATLaS</b>.</li>
+<li>The letterhead became a section of its own. Nine fields are <code>unknown</code> (no type word in the label); they accept any text.</li>
+<li>4 fields are not asked: the applicant's signature, and the coordinator's signature, date and the chairman's approval (official use). <b>21 of 25 fields are asked.</b></li>
+</ul>
+<figure>
+<img src="img/afan_boxes.jpg" alt="AFAN form with label boxes, answer boxes and section boxes drawn on it" style="width:66%">
+<figcaption>Figure 2. The box preview <code>afan_boxes.png</code> from this run: red = labels, blue = answer areas, green = section headings.</figcaption>
+</figure>
+
+<h3>10.2 Step 2: explaining in Hausa</h3>
+<pre><code>.venv\Scripts\python.exe explain.py afan.pdf --lang hausa --fields afan_fields.json --out afan_explanations_hausa.json</code></pre>
+<p>Real summary lines from the run:</p>
+<pre><code>21 of 25 fields are asked; explaining them in Hausa...
+  [1/21]   63.7s  ok         'Full Name'
+  [3/21]   63.1s  ok         'Ward/Village/Town'  (asked again, kept first)
+  ...
+21 fields (21 ok); per field: mean 47.9s, min 30.3s, max 71.2s; total 1005.1s.
+5 of 21 flagged needs_review by the automatic checks (see review_reasons).
+4 fields not asked (office use, signature, read-only, hidden...).</code></pre>
+<p>About 17 minutes in all (the first field includes loading N-ATLaS; other work ran on the laptop at the same time, so this is slower than the README's 33 s per field). <b>The output was word for word identical to the committed file <code>samples/actual_nigerian_forms/afan_explanations_hausa_v4.json</code> in all 21 entries</b>: with greedy decoding the same code and input give the same Hausa. A selection (machine output, not checked by a speaker; my notes in the last column):</p>
+<table>
+<tr><th>English label</th><th>Hausa label (N-ATLaS)</th><th>Hausa explanation (N-ATLaS)</th><th style="width:24%">Checks / notes</th></tr>
+<tr><td>Full Name</td><td>Cikakken Suna</td><td>Ku rubuta cikakken sunan ku a nan.</td><td>none</td></tr>
+<tr><td>Ward/Village/Town</td><td>Ward/Village/Town</td><td>Rubuta sunan Ward, Village, ko Town inda kake.</td><td><b>flagged:</b> label left in English; informal <i>kake</i>. Asked again; the second reply was no better, so the first was kept.</td></tr>
+<tr><td>State</td><td>Jihar</td><td>Don Allah ku bayyana jihar da kuke ciki.</td><td>asked again (first reply used <i>kake</i>); second kept</td></tr>
+<tr><td>Telephone</td><td>Lambar Waya</td><td>Shigar da lambar wayarka ta sirri.</td><td>not flagged, but <i>wayarka</i> uses the informal "-ka" ending (the check only finds separate words); "ta sirri" (private) is not in the label</td></tr>
+<tr><td>Major Commodity Association</td><td>Babban Sashen Kasuwanci</td><td>Don Allah a ba da sunan kungiyar da kuke so ku yi rajista a ciki.</td><td><b>flagged</b> by back-translation: came back as "Main Business Section"</td></tr>
+<tr><td>How Long</td><td>Yawan Lokaci</td><td>Don Allah a fadawa yawan lokacin da kuke bukata.</td><td><b>flagged:</b> came back as "Frequency of Time"</td></tr>
+<tr><td>Size of Farm(s) /Agric. Business</td><td>Girman Gona(s) / Kasuwancin Agric.</td><td>Don Allah ku bayyana girman gonakin ko kasuwancin noma.</td><td><b>flagged</b>, but the back call replied <i>in Hausa</i> ("Za a iya bayyana…"); a false flag</td></tr>
+<tr><td>Bank Details</td><td>Bayanan Banki</td><td>Don Allah a ba da bayanan bankin ku don biyan kuɗi.</td><td>the label matches the human reviewer's correction of the first version</td></tr>
+<tr><td>Have you ever taken Insurance…</td><td>Kuna da ku taɓa ɗaukar Inshora a gonar ku ko Kasuwancin Agric.</td><td>Ku amsa da "Ee" idan kun ɗauki inshora a baya; …</td><td>options: Yes → <i>Ee</i>, No → <i>A'a</i></td></tr>
+</table>
+<p>The 10 fields under "Details of Membership" got <code>section_withheld</code>, because stage 1 flagged that heading (10.1). The letters ƙ, ɗ, ɓ are stored and shown as themselves in the JSON and the UI.</p>
+
+<h3>10.3 Step 3: answers and filling</h3>
+<p>The made-up answers of section 9.3 (19 answers, two of them wrong on purpose, one for a signature) were filled in:</p>
+<pre><code>.venv\Scripts\python.exe fill_form.py afan.pdf --form afan_fields.json --answers afan_answers.json --report afan_fill_report.json</code></pre>
+<p>Took <b>3.5 s</b>. Real output, shortened:</p>
+<pre><code>filled   'full_name'                              Amina Bello Musa
+filled   'date_of_birth'                          14/03/1990
+filled   'telephone'                              08000000000
+skipped  'other_commodity_association'            no answer
+refused  'registration_no'                        'KN-0042' is not a number (number field)
+filled   'input_uses_types_quantities_and_sources' Fertiliser, 10 bags, from the local farm input dealer; maize seed, ...
+filled   'have_you_ever_taken_insurance_on_your_fa' No
+skipped  'next_of_kin'                            answer has characters the built-in Helvetica font cannot show
+skipped  'applicant_s_signature_right_thumb_print' not asked: signature or thumbprint: done by hand on the printed form
+skipped  'signature'                              not asked: for official use ('RECOMMENDATION BY LOCAL GOVERNMENT
+                                                  AFAN COORDINATOR'); signature or thumbprint: done by hand ...
+16 filled, 1 refused, 8 skipped.
+Refused (invalid values, nothing written):
+  'registration_no': 'KN-0042' is not a number (number field)
+Filled fields marked needs_review (check these on the PDF): 1
+  'have_you_ever_taken_insurance_on_your_fa' ('Have you ever taken Insurance on your farm or Agric. Business'): No
+Verified on the written file: 16/16 ok</code></pre>
+<ul>
+<li>"KN-0042" was refused because stage 1 typed "Registration No." as a <code>number</code> (the word "No."). A real registration number with letters would be refused too: a <b>type guess can block a correct answer</b>, and the reason says which type was assumed.</li>
+<li>"Ɗanjuma Musa" was skipped because of the letter Ɗ (Helvetica). In the planned flow, spoken answers are turned into plain letters first (section 6.2); typed answers are not.</li>
+<li>The answer given for <code>signature</code> was ignored, because that field is not asked.</li>
+<li>All 16 written answers passed the ink check. The long "Input Uses" answer ran onto the second ruled line.</li>
+</ul>
+<figure>
+<img src="img/afan_filled.jpg" alt="The filled AFAN form" style="width:62%">
+<figcaption>Figure 3. Page 1 of <code>afan_filled.pdf</code> from this run, drawn at 200 DPI.</figcaption>
+</figure>
+<h3>10.4 Spoken answers: what was and was not run</h3>
+<p><b>No real speech was recorded for this guide</b>, and the project has no recordings of real form answers yet. Two separate things were run instead.</p>
+<p><b>The Hausa speech model on its own</b> (<code>asr.py --lang hausa --verify</code>, real model, offline):</p>
+<pre><code>loaded offline in 75.3s
+2 s tone -&gt; 'um' in 13.0s (any text is fine; it only shows a call works)</code></pre>
+<p class="explain">The model loads from <code>models/Hausa-ASR</code> without the network, gives no text for silence (checked inside <code>verify</code>), and returns something for a tone. This proves it runs, not that it hears Hausa well.</p>
+<p><b>Typed Hausa answers through the text-to-English step</b> (<code>voice_answers.english_answer</code> with the real N-ATLaS and the explanations of 10.2). The Hausa sentences were typed by the author of this guide and <b>have not been checked by a Hausa speaker</b>; they stand in for what the speech model would write.</p>
+<table>
+<tr><th style="width:20%">Field</th><th>What was "said" (typed)</th><th style="width:13%">Method</th><th style="width:20%">English answer</th><th style="width:7%">Time</th></tr>
+<tr><td>Full Name</td><td>Sunana Amina Bello Musa</td><td>model</td><td>Amina Bello Musa</td><td>34.2 s*</td></tr>
+<tr><td>Date of Birth</td><td>An haife ni ranar goma sha huɗu ga watan Maris, shekara ta dubu ɗaya da ɗari tara da casa'in<br><i>after number words:</i> An haife ni ranar 14 ga watan Maris, shekara ta 1990</td><td>model</td><td>14/03/1990</td><td>9.7 s</td></tr>
+<tr><td>Telephone</td><td>sifiri takwas sifiri sifiri … (11 digit words)</td><td>digits_said</td><td>08000000000</td><td>0.0 s</td></tr>
+<tr><td>Insurance (yes/no)</td><td>A'a, ban taɓa ba</td><td>option_said</td><td>No</td><td>0.0 s</td></tr>
+<tr><td>State</td><td>Ina zaune a jihar Kano</td><td>model</td><td>Kano State</td><td>8.1 s</td></tr>
+<tr><td>Residential Address</td><td>Gidan Bakwai, titin Zoo, Gwale</td><td>model</td><td><b>House Number Seven</b>, Zoo Road, Gwale</td><td>10.1 s</td></tr>
+<tr><td>Type / Livestock</td><td>Awaki</td><td>model</td><td>Goats</td><td>7.9 s</td></tr>
+</table>
+<p>* includes loading N-ATLaS. All 7 passed the checks (<code>status: ok</code>). Points to notice:</p>
+<ul>
+<li>The phone number and the yes/no answer never reached the model: <code>said_digits</code> and <code>said_option</code> found them directly (the option through the Hausa word <i>A'a</i> from the explanations file).</li>
+<li>The date's number words became digits <b>before</b> the model saw them (<code>transcript_numbers</code>); the model then only reordered them into DD/MM/YYYY.</li>
+<li><b>"Gidan Bakwai" shows a real risk.</b> The code kept the lone number word <i>Bakwai</i> as a word (the 5 Nov rule for names), but N-ATLaS then translated the name into "House Number Seven". If Gidan Bakwai is a place name, this answer is wrong, and it passed every check. In the UI the person sees it before saving and can edit it.</li>
+</ul>
+
+<!-- ============================================================ 11 -->
+<h2 class="chapter" id="s11">11. How to change things safely</h2>
+<p><b>The project's rules for every change</b> (README "Rules that hold for all work"):</p>
+<ul>
+<li>fix only <b>generic</b> causes; never add field names, wording or positions from one form;</li>
+<li>give every fix a test on a <b>generated</b> PDF (<code>make_test_pdfs.py</code>) that <b>fails on the old code</b> and passes on the new;</li>
+<li>judge a stage 1 change on <b>all</b> the real forms (<code>scripts/run_corpus.py</code>), not one;</li>
+<li>update README.md and REPORT.md after every piece of work; never commit review sheets (<code>*.xlsx</code>).</li>
+</ul>
+<table>
+<tr><th style="width:22%">To…</th><th>Change</th><th style="width:27%">Then run</th></tr>
+<tr><td><b>add a field type</b> (e.g. <code>nin</code> for an ID number)</td><td><code>field_types.py</code>: add it to <code>ALLOWED_TYPES</code>, a rule in <code>KEYWORD_RULES</code> (order matters: first match wins), and a check in <code>check_value</code>. <code>explain.py</code>: a line in <code>TYPE_TEXT</code> and <code>ANSWER_RULES</code>. <code>voice_answers.py</code>: a line in <code>FORMAT_RULES</code> (and <code>NUMBER_FIELD_TYPES</code> if it is digits). The UI's input for the type is chosen in <code>ui/static/app.js</code> (<code>inputHtml</code>).</td><td>fast suite; <code>tests/test_pdf.py</code>, <code>test_explain.py</code>, <code>test_voice.py</code>, <code>test_ui.py</code></td></tr>
+<tr><td><b>add a language</b> (e.g. Pidgin)</td><td><code>explain.py</code>: an entry in <code>LANGUAGES</code> (name, polite address, informal words, example words, fixed phrases); add its special letters to <code>NOT_ENGLISH</code> if any. Speech: an entry in <code>asr.ASR_MODELS</code> (repo, folder, environment variable, Whisper flag or <code>None</code>), and digit words / number words in <code>voice_answers.DIGIT_WORDS</code> and <code>NUMBER_WORDS</code>. UI: <code>LANGUAGES</code> in <code>ui/app.py</code>, the tile and the <code>LOCAL</code> table in <code>ui/static/app.js</code> and <code>index.html</code>. <b>Have a speaker check the output</b> before anyone relies on it.</td><td>fast suite; then one real run (<code>explain.py --lang …</code>) and a speaker's review</td></tr>
+<tr><td><b>add a new check</b> on N-ATLaS replies</td><td><code>explain.review_reasons</code> (one reply) or a function like <code>same_translation_reasons</code> (across the form). Decide if it is worth asking again (<code>NOT_RETRIED</code>). Re-score saved outputs with <code>scripts/compare_explanations.py</code> to see false flags.</td><td><code>tests/test_explain.py</code> (fake model)</td></tr>
+<tr><td><b>handle a new kind of form</b> layout</td><td>Stage 1: a new answer place goes into <code>answer_areas.find_answer_box</code> at the right point in the order, with a new <code>answer_method</code>; if it must be filled differently, a branch in <code>fill_form._fill_flat</code>, and add it to <code>RULED_METHODS</code> / <code>DRAWN_METHODS</code> in <code>layout.py</code> if it is drawn. Add the layout to <code>make_test_pdfs.py</code>.</td><td><code>tests/test_pdf.py</code>; slow suite (<code>RUN_SLOW=1</code>); <code>scripts/run_corpus.py samples\actual_nigerian_forms --fill</code></td></tr>
+<tr><td><b>change a threshold</b></td><td>Each module has a config block at the top (e.g. <code>PDF_DPI</code>, <code>LEFT_MAX</code>, <code>END_SILENCE_SECONDS</code>). Thresholds are in text heights, not pixels; keep it that way.</td><td>all suites and the corpus run</td></tr>
+<tr><td><b>change a prompt</b></td><td><code>explain.SYSTEM_PROMPT</code>, <code>USER_PROMPT</code>, <code>RETRY_PROMPT</code>, <code>BACK_*</code>; <code>voice_answers.SYSTEM_PROMPT</code>. Any prompt change changes labels a reviewer already accepted: compare runs with <code>scripts/compare_explanations.py</code> and get the changed fields reviewed again.</td><td><code>tests/test_explain.py</code>; a real run on AFAN</td></tr>
+<tr><td><b>change the UI</b></td><td>Form logic belongs in the pipeline modules, not the UI. New calls go through <code>ui/pipeline.py</code> so tests can fake them.</td><td><code>tests/test_ui.py</code></td></tr>
+</table>
+
+<!-- ============================================================ 12 -->
+<h2 class="chapter newpage" id="s12">12. Known limits and open problems</h2>
+<div class="note"><p><b>About the Hausa (and Yoruba, Igbo) text.</b> Every label and explanation is <b>machine translation by N-ATLaS</b>. It is checked only by the automatic checks of section 5.3 and by <b>one human reviewer on one form</b>: the first Hausa output for AFAN (21 fields; 19 marked correct, 1 wrong, 1 awkward, both problems in labels). That reviewer saw a spreadsheet, not the form. The current prompt's output has not been reviewed by anyone. The Yoruba and Igbo output has never been reviewed by a person. None of it should be shown to users as checked.</p></div>
+<h3>12.1 Fonts and letters</h3>
+<ul>
+<li>The <b>flat fill's font (built-in Helvetica) cannot draw Hausa and Yoruba letters</b> (ƙ, ɗ, ɓ, ẹ, ọ, ṣ…). Such answers are skipped with a reason; the UI warns before filling. Answers are meant to be English with plain letters, so a name keeps its plain spelling (Ɗanjuma → Danjuma). Fillable fields do get these letters written, but whether a PDF viewer shows them depends on the field's font.</li>
+<li>An embedded font that could draw them was planned and then dropped by the owner's decision of 3 November 2026.</li>
+</ul>
+<h3>12.2 Reading the form</h3>
+<ul>
+<li><b>Scanned forms are the weak point.</b> On the two scanned bank account forms (2 pages, 176 and 178 fields found), about two thirds of the fields are flagged and reading takes over 4 minutes each. Nobody has checked those forms field by field.</li>
+<li>On scans, word boxes inside a line are estimated from character counts; OCR misses short words next to checkboxes; skewed scans are not straightened; headings can become fields.</li>
+<li>Printed format hints in date fields (<code>DDMMYY</code>, <code>Y</code>, <code>N</code>) can be taken as options. Some digit-box rows are found only as a line.</li>
+<li>Many flat fields get type <code>unknown</code>; a wrong guess (like "Registration No." = number) can refuse a correct answer.</li>
+<li>Only 6 real Nigerian PDFs and 2 demo forms have been run. Real accuracy counts exist for AFAN, the birth registration and the CAC form; the others are the program's own counts.</li>
+</ul>
+<h3>12.3 Explanations</h3>
+<ul>
+<li>The model does not always follow the prompt (a label left in English: Ward/Village/Town on AFAN in every version; informal address).</li>
+<li>Asking again often gives the same reply (greedy decoding). Back-translation is the same model checking itself.</li>
+<li>Speed: about 20–45 s per field on this laptop (with back-translation), so 10–15 minutes for a 21-field form.</li>
+</ul>
+<h3>12.4 Speech</h3>
+<ul>
+<li><b>No real recorded speech has been tested</b> in any language: ASR accuracy on names, dates and phone numbers is unknown.</li>
+<li>Typed Hausa answers through the text-to-English step: 12 of 12 right in the README's test, plus the run in section 10.4. Yoruba and Igbo number tables were written from published descriptions and are <b>not checked by a speaker</b>.</li>
+<li>N-ATLaS may translate place names that are ordinary words (<i>Sabon Gari</i>, "new town"), despite the prompt.</li>
+<li>Reading the questions aloud (text to speech) is <b>not started</b>.</li>
+</ul>
+<h3>12.5 Filling and the app</h3>
+<ul>
+<li>The ink check proves ink landed in the box, not that the text is right. Calculated totals in fillable PDFs are not updated; list boxes keep their scroll position.</li>
+<li>The UI handles one N-ATLaS call at a time, keeps jobs in memory, and has no installer. It has not been used by real users.</li>
+<li>N-ATLaS needs about 8.65 GB of memory once loaded, on a 17 GB laptop.</li>
+</ul>
+
+<!-- ============================================================ 13 -->
+<h2 class="chapter" id="s13">13. Licences and project rules</h2>
+<h3>13.1 Local only</h3>
+<ul>
+<li><b>No hosted APIs.</b> No step calls an online service (no OpenAI, no Google, no hosted N-ATLaS). Every model runs from a file on the laptop.</li>
+<li>Code sets <code>HF_HUB_OFFLINE=1</code> before loading N-ATLaS, LayoutLM and the speech models, and LayoutLM also <code>TRANSFORMERS_OFFLINE=1</code>; the UI sets <code>HF_HUB_DISABLE_TELEMETRY=1</code>. The only network use is the one-time download commands of section 2.1.</li>
+<li>The UI listens only on 127.0.0.1, loads no web fonts or scripts, and does not keep audio.</li>
+<li>Stage 4 has <b>no RAG</b> (retrieval-augmented generation: looking things up in documents to add to the prompt) and no glossary. Reviewers' corrections are never fed back into the prompt.</li>
+</ul>
+<h3>13.2 Licences</h3>
+<p>The supervisor said licences are not a concern for the prototype. They are recorded here for any later product use (from README section 16; not re-checked online for this guide).</p>
+<table>
+<tr><th style="width:36%">Component</th><th>Licence and what it means</th></tr>
+<tr><td><b>N-ATLaS</b> (<code>NCAIR1/N-ATLaS</code>, Llama 3 8B) and its GGUF (<code>tosinamuda/N-ATLaS-GGUF</code>)</td><td><b>Not stated</b> in the Hugging Face metadata. The official repository is gated (you accept NCAIR's terms to download), and Llama 3 models carry Meta's Llama 3 licence. <b>NCAIR's terms must be checked before any product use.</b> The GGUF is a third-party conversion.</td></tr>
+<tr><td><b>NCAIR speech models</b> (Hausa-, Yoruba-, Igbo-ASR, by Awarri)</td><td>NCAIR's own terms (gated): research and innovation use; <b>at most 1000 active end-users</b>; commercial or enterprise use needs a separate agreement; not for high-stakes (legal, medical) use without human oversight.</td></tr>
+<tr><td><b>LayoutLM checkpoint</b> <code>philschmid/layoutlm-funsd</code></td><td><b>Not stated.</b> It is fine-tuned on FUNSD, a research data set. <b>Treat it as research-only until checked.</b> (The base model <code>microsoft/layoutlm-base-uncased</code> is used for its tokenizer.)</td></tr>
+<tr><td>PaddleOCR, transformers, OpenCV</td><td>Apache-2.0 (permissive)</td></tr>
+<tr><td>pypdf, pypdfium2</td><td>BSD-3-Clause (pypdfium2 also Apache-2.0)</td></tr>
+<tr><td>pdfplumber, llama-cpp-python</td><td>MIT</td></tr>
+<tr><td>PyMuPDF</td><td>AGPL-3.0. Installed in <code>.venv</code> but <b>not used</b> by the code; it was replaced by pypdfium2 for this reason.</td></tr>
+</table>
+<h3>13.3 Data rules</h3>
+<ul>
+<li>Review sheets (<code>*.xlsx</code>) stay out of git; they hold reviewers' names.</li>
+<li>Examples and tests use generated forms or made-up answers, never real people's data.</li>
+<li>Every explanation entry is marked <code>unreviewed_model_output</code>, and the UI labels machine translation as not checked by a person.</li>
+</ul>
+
+<!-- ============================================================ 14 -->
+<h2 class="chapter newpage" id="s14">14. Glossary</h2>
+<table>
+<tr><th style="width:24%">Term</th><th>Meaning</th></tr>
+<tr><td>AcroForm</td><td>The PDF standard's form fields: boxes, checkboxes, dropdowns you can fill in a PDF viewer. A PDF with them is "fillable".</td></tr>
+<tr><td>answer area / answer_box</td><td>Where on the page an answer should be written.</td></tr>
+<tr><td>API endpoint</td><td>An address on a web server (e.g. <code>POST /api/sessions</code>) that a program calls to send or get data.</td></tr>
+<tr><td>ASR</td><td>Automatic speech recognition: speech to written text.</td></tr>
+<tr><td>back-translation</td><td>Translating the translation back to the first language, to see if the meaning survived.</td></tr>
+<tr><td>BOM</td><td>Byte order mark: an invisible marker some editors put at the start of a text file. <code>fill_form</code> fails on a JSON file that has one.</td></tr>
+<tr><td>bounding box (box)</td><td>The rectangle around something on a page: <code>[left, top, right, bottom]</code> in pixels.</td></tr>
+<tr><td>checkpoint</td><td>A saved, trained model, ready to load.</td></tr>
+<tr><td>comb</td><td>A row of small boxes, one letter or digit per box.</td></tr>
+<tr><td>cp1252</td><td>Windows-1252, the set of Western European letters Helvetica can draw here. It has no ƙ, ɗ, ẹ, ọ, ṣ.</td></tr>
+<tr><td>CPU</td><td>The computer's main processor. Everything here runs on it; no graphics card is needed.</td></tr>
+<tr><td>DPI</td><td>Dots per inch. Pages are drawn at 200 DPI, so an A4 page is 1654 × 2339 pixels.</td></tr>
+<tr><td>FastAPI, uvicorn</td><td>The Python web library the UI's backend is written with, and the server that runs it.</td></tr>
+<tr><td>fine-tuned</td><td>A model trained further on a smaller, specific set of data (e.g. Whisper on Hausa speech).</td></tr>
+<tr><td>flat PDF</td><td>A PDF with no form fields: only printing. <code>flat_text</code> has a text layer, <code>flat_scanned</code> is a picture.</td></tr>
+<tr><td>FUNSD</td><td>A public data set of scanned forms with labelled questions and answers, used to train the LayoutLM checkpoint.</td></tr>
+<tr><td>gated model</td><td>A model on Hugging Face you can only download after accepting its owner's terms.</td></tr>
+<tr><td>GGUF</td><td>A single-file format for language models used by llama.cpp.</td></tr>
+<tr><td>greedy decoding</td><td>The model always picks its most likely next word (<code>temperature=0</code>): the same input gives the same output.</td></tr>
+<tr><td>Hugging Face</td><td>A website that hosts models; also its Python libraries (<code>transformers</code>, <code>huggingface_hub</code>).</td></tr>
+<tr><td>JSON</td><td>A plain-text format for data: lists <code>[ ]</code> and named values <code>{"name": value}</code>.</td></tr>
+<tr><td>LayoutLM</td><td>A model that reads words together with their positions on a page; here it tags text as question, answer, header or other.</td></tr>
+<tr><td>Llama 3, llama.cpp</td><td>Meta's family of language models (N-ATLaS is built on it); a program that runs such models on a CPU.</td></tr>
+<tr><td>language model (LLM)</td><td>A program trained on a lot of text that writes text in reply to an instruction.</td></tr>
+<tr><td>N-ATLaS</td><td>NCAIR's language model for Nigerian languages (Llama 3 8B based).</td></tr>
+<tr><td>NCAIR</td><td>Nigeria's National Centre for Artificial Intelligence and Robotics.</td></tr>
+<tr><td>needs_review</td><td>A flag meaning "a person should check this".</td></tr>
+<tr><td>OCR</td><td>Optical character recognition: reading letters in an image. Here: PaddleOCR.</td></tr>
+<tr><td>on-state</td><td>The name a PDF checkbox uses for "ticked" (not always "Yes").</td></tr>
+<tr><td>OpenCV</td><td>An image-processing library; here it finds lines and boxes on page images.</td></tr>
+<tr><td>parameters</td><td>The learned numbers inside a model; "8B" = 8 billion.</td></tr>
+<tr><td>pixel, point</td><td>A dot of a page image; the PDF's own unit, 1/72 inch.</td></tr>
+<tr><td>prompt</td><td>The instruction text sent to a language model. The system prompt holds standing rules; the user prompt the current question.</td></tr>
+<tr><td>prototype</td><td>An early working version for testing ideas, not a finished product.</td></tr>
+<tr><td>quantised model</td><td>A model whose numbers are stored with fewer bits (here about 4) to make it smaller and faster, at a small cost in quality. <code>Q4_K_M</code> is one such scheme.</td></tr>
+<tr><td>RAG</td><td>Retrieval-augmented generation: looking up documents to add to a prompt. Not used here, by rule.</td></tr>
+<tr><td>regular expression</td><td>A pattern that matches text, e.g. <code>\be-?mail\b</code>.</td></tr>
+<tr><td>render</td><td>Draw a PDF page as an image.</td></tr>
+<tr><td>session</td><td>One person's upload in the UI, with its files in <code>.sessions/&lt;id&gt;/</code>.</td></tr>
+<tr><td>SHA256</td><td>A fingerprint of a file: if one byte changes, the fingerprint changes. Used to check downloads and as the UI's cache key.</td></tr>
+<tr><td>text layer</td><td>The real text stored inside a PDF, with exact positions.</td></tr>
+<tr><td>token</td><td>A piece of a word, the unit language models read and write.</td></tr>
+<tr><td>unit test</td><td>A small program that runs part of the code and checks the result.</td></tr>
+<tr><td>UTF-8</td><td>The standard way to store text with any letters; all JSON here uses it.</td></tr>
+<tr><td>virtual environment (.venv)</td><td>A private Python installation for one project.</td></tr>
+<tr><td>Whisper</td><td>OpenAI's speech-recognition model; NCAIR's ASR models are fine-tuned Whisper Small.</td></tr>
+<tr><td>widget</td><td>The visible box of a PDF form field on the page.</td></tr>
+</table>
+
+<!-- ============================================================ 15 -->
+<h2 class="chapter" id="s15">15. Who to ask, where to look</h2>
+<h3>15.1 Who to ask</h3>
+<table>
+<tr><th style="width:30%">Question about…</th><th>Ask</th></tr>
+<tr><td>the code, decisions, what to work on next</td><td>the project owner (the person who keeps README.md and REPORT.md up to date)</td></tr>
+<tr><td>scope, licences, what the brief requires</td><td>the supervisor (decisions are listed in README section 2)</td></tr>
+<tr><td>whether Hausa, Yoruba or Igbo text is right</td><td>a fluent speaker; the code cannot tell. Use <code>scripts/import_review.py</code> to bring their verdicts in.</td></tr>
+<tr><td>model downloads and access</td><td>whoever holds the Hugging Face account that accepted NCAIR's terms (each person needs their own)</td></tr>
+</table>
+<h3>15.2 Common problems</h3>
+<table>
+<tr><th style="width:34%">Problem</th><th>Where to look</th></tr>
+<tr><td><code>ModelNotFoundError</code>, or the UI says a model is "not installed"</td><td>The file is missing from <code>models/</code> (section 2.1), or set <code>N_ATLAS_MODEL_PATH</code> / <code>HAUSA_ASR_PATH</code>… to where it is.</td></tr>
+<tr><td>UI upload fails at "Reading the words" with <code>ImportError</code></td><td>Windows Smart App Control blocked a compiled file in <code>.venv</code> (README 14.1). Test: <code>.venv\Scripts\python.exe -c "import pandas"</code>. (On 6 Nov this import worked.)</td></tr>
+<tr><td>A field is missing or has the wrong label</td><td>Look at the boxes picture first. Then <code>layout.py --method rules</code> to compare with the rule fallback, and <code>test_layoutlm.py FORM</code> to see what LayoutLM tagged. Code: <code>layout.py</code>, <code>answer_areas.find_answer_box</code>.</td></tr>
+<tr><td>An answer was refused</td><td>The report's <code>reason</code> names the type; check the field's <code>type</code> in <code>form_fields.json</code> (<code>field_types.py</code>).</td></tr>
+<tr><td>An answer was skipped: "Helvetica cannot show"</td><td>It has ƙ, ɗ, ẹ… Write it with plain letters (section 12.1).</td></tr>
+<tr><td>A translation looks wrong</td><td>Check its <code>review_reasons</code> and <code>back_translation</code> in <code>form_explanations.json</code>; ask a speaker. Do not add per-form fixes to the prompt.</td></tr>
+<tr><td>Everything is slow</td><td>First use loads PaddleOCR (about a minute) and N-ATLaS (15–23 s). Re-run stage 1 with saved words: <code>layout.py … --ocr-json words.json</code>.</td></tr>
+<tr><td><code>fill_form</code> fails reading answers.json</td><td>Save it as UTF-8 without BOM.</td></tr>
+<tr><td>History of a decision</td><td>README sections 2–3, REPORT.md (newest first), <code>git log</code>; field-by-field checks in <code>docs/real_form_test.md</code>.</td></tr>
+</table>
+<h3 id="s15-3">15.3 Where README.md and the code disagree (6 Nov 2026)</h3>
+<p>This guide follows the code. These statements in README.md were out of date or different on 6 November 2026:</p>
+<table>
+<tr><th style="width:38%">README says</th><th>The code (or a run) shows</th></tr>
+<tr><td>3.12: Yoruba and Igbo are greyed out in the UI; models load at start, "speech model, then N-ATLaS".</td><td>All four languages are offered. Only N-ATLaS is preloaded; a speech model loads when its language is chosen (README 3.14 already says this).</td></tr>
+<tr><td>4: <code>model.py --verify</code> checks the SHA256 "(expected 1498…)".</td><td>It prints the SHA256 but does not compare it with anything; you must compare by eye.</td></tr>
+<tr><td>5 and 7: AFAN output shows the letterhead as a NOTE and "25 fields, 3 sections".</td><td>Since the fixes of 2 Nov the letterhead is a section: "25 fields, 4 sections", <code>notes: []</code> (README 3.8 says so).</td></tr>
+<tr><td>10: fast tests take "about 20 s"; 176 tests (3.16).</td><td>177 tests, 88 s on 6 Nov.</td></tr>
+<tr><td>13: "98 tests pass".</td><td>Out of date (177).</td></tr>
+<tr><td>14.4: "Only Hausa has been run. Yoruba and Igbo are accepted but untested."</td><td>README 3.16 records AFAN runs in Yoruba and Igbo (outputs in <code>samples/actual_nigerian_forms/</code>).</td></tr>
+<tr><td>3.7: the 5 new real PDFs "are not in git".</td><td>They are tracked (the owner's answer of 3 Nov). Only <code>samples/real/*.pdf</code> are ignored.</td></tr>
+<tr><td>3.12: an upload "must start with <code>%PDF-</code>".</td><td><code>%PDF-</code> may appear anywhere in the first 1024 bytes.</td></tr>
+<tr><td>3.12: the Ɗ answer was "refused".</td><td><code>fill_form</code> gives it status <code>skipped</code>; only the UI's summary lists it under "refused".</td></tr>
+<tr><td>14.1: Smart App Control blocks pandas, so uploads fail.</td><td>On 6 Nov <code>import pandas</code> worked and stage 1 ran with PaddleOCR.</td></tr>
+</table>
+<h3 id="s15-4">15.4 Bugs and confusing things noticed while writing this guide (not fixed)</h3>
+<ul>
+<li><b>A curly apostrophe crashes a flat fill.</b> <code>_fill_flat</code> accepts any answer that fits cp1252 (line 407), but <code>_overlay_reader</code> encodes the drawing as Latin-1 (line 329). Characters in cp1252 but not Latin-1, such as ’ “ ” – €, pass the check and then raise <code>UnicodeEncodeError</code>, and the whole fill stops. Reproduced: <code>fill_form(afan.pdf, …, {"full_name": "Ngozi O’Neil"})</code>. Phone keyboards type ’ by default. The UI's letter warning uses cp1252 too, so it does not warn.</li>
+<li><code>layout.py</code> without <code>--fields</code>, <code>--boxes</code> and <code>--ocr-out</code> writes <code>form_fields.json</code>, <code>form_boxes.png</code> and <code>ocr_output.json</code> in the current folder, which overwrites the tracked photo-era files of the same names in the project folder.</li>
+<li>"Registration No." is typed <code>number</code> because of the word "No.", so registration numbers with letters are refused.</li>
+<li>The back-translation check flags a reply that came back <b>in Hausa without hooked letters</b> (AFAN "Size of Farm": "Za a iya bayyana…"), because <code>NOT_ENGLISH</code> only spots ƙ, ɗ, ẹ and tone marks. That is a false flag.</li>
+<li>The informal-address check matches whole words only, so the informal ending in <i>wayarka</i> ("your phone", AFAN Telephone) is not flagged.</li>
+<li><code>voice_answers.collect_answers</code> (command line) passes a section title to N-ATLaS even when stage 1 flagged that section; <code>explain.py</code> and the UI withhold such titles.</li>
+</ul>
+
+</body>
+</html>

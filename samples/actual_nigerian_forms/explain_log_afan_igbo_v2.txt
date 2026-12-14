@@ -1,0 +1,97 @@
+21 of 25 fields are asked; explaining them in Igbo...
+  [1/21]   30.5s  ok         'Full Name'
+  [2/21]   26.0s  ok         'Residential Address'
+  [3/21]   24.6s  ok         'Ward/Village/Town'
+  [4/21]   23.4s  ok         'Local Government Area'
+  [5/21]   20.3s  ok         'State'
+  [6/21]   22.9s  ok         'E-mail'
+  [7/21]   30.0s  ok         'Date of Birth'
+  [8/21]   23.7s  ok         'Telephone'
+  [9/21]   25.6s  ok         'Agric. Business/Farm Address'
+  [10/21]   31.1s  ok         'Major Commodity Association'
+  [11/21]   27.3s  ok         'Other Commodity Association'
+  [12/21]   25.3s  ok         'How Long'
+  [13/21]   26.4s  ok         'Registration No.'
+  [14/21]   33.9s  ok         'Rank in the Association'
+  [15/21]   57.7s  ok         'Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)'
+  [16/21]   32.0s  ok         'Size of Farm(s) /Agric. Business'
+  [17/21]   25.6s  ok         'Type / Livestock'
+  [18/21]   24.8s  ok         'Bank Details'
+  [19/21]   36.5s  ok         'Input Uses - Types, Quantities and Sources'
+  [20/21]   45.0s  ok         'Have you ever taken Insurance on your farm or Agric. Business'
+  [21/21]   31.1s  ok         'Next of Kin'
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Full Name                      | Aha zuru oke                   | Tinye aha gị zuru oke ebe a.                                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Residential Address            | Adreesị Ọnọdụ                  | Dee adreesị ebe ị na-ebi ugbu a.                            
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Ward/Village/Town              | Ọdịmma/Obodo/Obodo             | Dee aha mpaghara ebe ị bi.                                  
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Welfare/Country/Nation'                                    
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Local Government Area          | Ọchịchị ime obodo              | Dee aha mpaghara ọchịchị ime obodo gị.                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+State                          | Ọchịchị                        | Dee aha steeti ebe ị bi.                                    
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Governance'                                                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+E-mail                         | Adreesị ozi-e                  | Tinye adreesị ozi-e gị ebe a.                               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Date of Birth                  | Ụbọchị Ọmụmụ                   | Tinye ụbọchị, ọnwa, na afọ gị na usoro ọ bụla na-eji nọmba  
+                               |                                | ma ọ bụ aha ọnwa.                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Telephone                      | Ọnụọgụ ekwentị                 | Tinye nọmba ekwentị gị.                                     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Agric. Business/Farm Address   | Adreesị azụmahịa/ugbo          | Tinye adreesị azụmahịa gị ma ọ bụ ugbo ebe a.               
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Business/Residential Address'                              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Major Commodity Association    | Ọkachamara Nchịkọta Ngwaahịa   | Dee aha ọkachamara ma ọ bụ ụlọ ọrụ ị na-arụ ọrụ.            
+                               | Dị Mkpa                        |                                                             
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Expert    
+                               |                                | Collection of Essential Commodities'                        
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Other Commodity Association    | Ụlọ Ọrụ Ọzọ                    | Kọ aha ọzọ ma ọ bụ nzukọ ị na-ekwu maka ya.                 
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Other     
+                               |                                | Rooms'                                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+How Long                       | Ogologo oge                    | Biko tinye oge ole mmadụ bụ onye otu.                       
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Registration No.               | Ọnụọgụ ndebanye aha            | Tinye nọmba ndebanye aha gị ebe a.                          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Rank in the Association        | Ọkwa n'òtù ahụ                 | Dee ọkwa gị n'òtù ahụ.                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Are you a service provider     | Ị bụ onye na-enye ọrụ (ntinye  | Kọwaa ụdị ọrụ gị na mpaghara ọrụ ugbo.                      
+(Agric input, Dealer,          | ugbo, onye na-ere ahịa, onye   |                                                             
+Processor, Marketer, Other     | na-emepụta ihe, onye na-ere    |                                                             
+(Specify)                      | ahịa, ndị ọzọ (kọwaa)          |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Size of Farm(s) /Agric.        | Ọnụọgụ ugbo(s) / Azụmahịa ugbo | Dee ọnụọgụ ugbo ma ọ bụ nkọwa gbasara azụmahịa ugbo.        
+Business                       |                                |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Type / Livestock               | Ụdị/Ụmụ anụmanụ                | Kọwaa ụdị ma ọ bụ ụdị anụmanụ ị na-ekwu maka ya.            
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Animal/Animal species'                                     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Bank Details                   | Ọnọdụ ụlọ akụ                  | Tinye nkọwa gbasara akaụntụ ụlọ akụ gị ebe a.               
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Bank      
+                               |                                | account status'                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Input Uses - Types, Quantities | Ụdị, Ọnụọgụ na Isi iyi         | Dee ụdị, ọnụọgụ na ebe ị na-enweta ihe ndị a chọrọ.         
+and Sources                    |                                |                                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Have you ever taken Insurance  | Ị nwere mgbe ị were mkpuchi    | Biko zaa "Ee" ma ọ bụ "Mba" dabere ma ị ewerela mkpuchi     
+on your farm or Agric.         | n'ugbo ma ọ bụ azụmahịa ugbo   | n'ugbo ma ọ bụ azụmahịa ugbo gị.                            
+Business                       | gị?                            |                                                             
+  option: Yes                  | Ee                             | -                                                           
+  option: No                   | Mba                            | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Next of Kin                    | Onye ikwu nke kacha nso        | Nye aha, okpukpe, afọ, ọnọdụ, adreesị, nọmba ekwentị, na    
+                               |                                | mmekọrịta nke onye kacha nso.                               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+21 fields (21 ok); per field: mean 29.7s, min 20.3s, max 57.7s; total 623.8s.
+7 of 21 flagged needs_review by the automatic checks (see review_reasons).
+4 fields not asked (office use, signature, read-only, hidden...).
+Saved samples/actual_nigerian_forms/afan_explanations_igbo_v2.json. review_status: unreviewed_model_output - a fluent speaker must check it.

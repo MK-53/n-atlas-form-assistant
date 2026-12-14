@@ -1,0 +1,3408 @@
+[
+  {
+    "text": "ENLISTMENT INTO THE NIGERIA POLICE FORCE",
+    "box": [
+      326,
+      126,
+      1411,
+      176
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ENLISTMENT",
+        "box": [
+          326,
+          126,
+          628,
+          176
+        ]
+      },
+      {
+        "text": "INTO",
+        "box": [
+          639,
+          126,
+          756,
+          176
+        ]
+      },
+      {
+        "text": "THE",
+        "box": [
+          767,
+          126,
+          864,
+          176
+        ]
+      },
+      {
+        "text": "NIGERIA",
+        "box": [
+          875,
+          126,
+          1071,
+          176
+        ]
+      },
+      {
+        "text": "POLICE",
+        "box": [
+          1082,
+          126,
+          1249,
+          176
+        ]
+      },
+      {
+        "text": "FORCE",
+        "box": [
+          1260,
+          126,
+          1411,
+          176
+        ]
+      }
+    ]
+  },
+  {
+    "text": "GUARANTOR’S FORM: 2025 RECRUITMENT EXERCISE",
+    "box": [
+      327,
+      212,
+      1407,
+      257
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "GUARANTOR’S",
+        "box": [
+          327,
+          212,
+          625,
+          257
+        ]
+      },
+      {
+        "text": "FORM:",
+        "box": [
+          635,
+          212,
+          770,
+          257
+        ]
+      },
+      {
+        "text": "2025",
+        "box": [
+          779,
+          212,
+          885,
+          257
+        ]
+      },
+      {
+        "text": "RECRUITMENT",
+        "box": [
+          894,
+          212,
+          1200,
+          257
+        ]
+      },
+      {
+        "text": "EXERCISE",
+        "box": [
+          1210,
+          212,
+          1407,
+          257
+        ]
+      }
+    ]
+  },
+  {
+    "text": "IMPORTANT INFORMATION! - PLEASE READ",
+    "box": [
+      144,
+      292,
+      952,
+      331
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "IMPORTANT",
+        "box": [
+          144,
+          292,
+          376,
+          331
+        ]
+      },
+      {
+        "text": "INFORMATION!",
+        "box": [
+          384,
+          292,
+          671,
+          331
+        ]
+      },
+      {
+        "text": "-",
+        "box": [
+          679,
+          292,
+          693,
+          331
+        ]
+      },
+      {
+        "text": "PLEASE",
+        "box": [
+          701,
+          292,
+          840,
+          331
+        ]
+      },
+      {
+        "text": "READ",
+        "box": [
+          849,
+          292,
+          952,
+          331
+        ]
+      }
+    ]
+  },
+  {
+    "text": "STUDY CAREFULLY BEFORE FILLING THIS FORM:",
+    "box": [
+      251,
+      364,
+      1242,
+      408
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "STUDY",
+        "box": [
+          251,
+          364,
+          390,
+          408
+        ]
+      },
+      {
+        "text": "CAREFULLY",
+        "box": [
+          400,
+          364,
+          640,
+          408
+        ]
+      },
+      {
+        "text": "BEFORE",
+        "box": [
+          650,
+          364,
+          815,
+          408
+        ]
+      },
+      {
+        "text": "FILLING",
+        "box": [
+          825,
+          364,
+          988,
+          408
+        ]
+      },
+      {
+        "text": "THIS",
+        "box": [
+          998,
+          364,
+          1097,
+          408
+        ]
+      },
+      {
+        "text": "FORM:",
+        "box": [
+          1107,
+          364,
+          1242,
+          408
+        ]
+      }
+    ]
+  },
+  {
+    "text": "APPLICANT’S",
+    "box": [
+      1410,
+      410,
+      1555,
+      435
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "APPLICANT’S",
+        "box": [
+          1410,
+          410,
+          1555,
+          435
+        ]
+      }
+    ]
+  },
+  {
+    "text": "THIS GUARANTEE SHALL BE GOVERNED BY THE LAWS OF THE FEDERAL REPUBLIC OF NIGERIA",
+    "box": [
+      204,
+      431,
+      1289,
+      456
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "THIS",
+        "box": [
+          204,
+          431,
+          260,
+          456
+        ]
+      },
+      {
+        "text": "GUARANTEE",
+        "box": [
+          266,
+          431,
+          410,
+          456
+        ]
+      },
+      {
+        "text": "SHALL",
+        "box": [
+          415,
+          431,
+          490,
+          456
+        ]
+      },
+      {
+        "text": "BE",
+        "box": [
+          495,
+          431,
+          526,
+          456
+        ]
+      },
+      {
+        "text": "GOVERNED",
+        "box": [
+          531,
+          431,
+          661,
+          456
+        ]
+      },
+      {
+        "text": "BY",
+        "box": [
+          666,
+          431,
+          698,
+          456
+        ]
+      },
+      {
+        "text": "THE",
+        "box": [
+          703,
+          431,
+          752,
+          456
+        ]
+      },
+      {
+        "text": "LAWS",
+        "box": [
+          757,
+          431,
+          824,
+          456
+        ]
+      },
+      {
+        "text": "OF",
+        "box": [
+          830,
+          431,
+          861,
+          456
+        ]
+      },
+      {
+        "text": "THE",
+        "box": [
+          866,
+          431,
+          914,
+          456
+        ]
+      },
+      {
+        "text": "FEDERAL",
+        "box": [
+          920,
+          431,
+          1027,
+          456
+        ]
+      },
+      {
+        "text": "REPUBLIC",
+        "box": [
+          1032,
+          431,
+          1149,
+          456
+        ]
+      },
+      {
+        "text": "OF",
+        "box": [
+          1154,
+          431,
+          1185,
+          456
+        ]
+      },
+      {
+        "text": "NIGERIA",
+        "box": [
+          1191,
+          431,
+          1289,
+          456
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PASSPORT",
+    "box": [
+      1425,
+      449,
+      1541,
+      474
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PASSPORT",
+        "box": [
+          1425,
+          449,
+          1541,
+          474
+        ]
+      }
+    ]
+  },
+  {
+    "text": "To be enlisted into the Nigeria Police Force, a candidate must produce two (2) credible and",
+    "box": [
+      167,
+      471,
+      1325,
+      498
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "To",
+        "box": [
+          167,
+          471,
+          198,
+          498
+        ]
+      },
+      {
+        "text": "be",
+        "box": [
+          210,
+          471,
+          238,
+          498
+        ]
+      },
+      {
+        "text": "enlisted",
+        "box": [
+          250,
+          471,
+          345,
+          498
+        ]
+      },
+      {
+        "text": "into",
+        "box": [
+          356,
+          471,
+          404,
+          498
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          415,
+          471,
+          454,
+          498
+        ]
+      },
+      {
+        "text": "Nigeria",
+        "box": [
+          466,
+          471,
+          552,
+          498
+        ]
+      },
+      {
+        "text": "Police",
+        "box": [
+          564,
+          471,
+          636,
+          498
+        ]
+      },
+      {
+        "text": "Force,",
+        "box": [
+          647,
+          471,
+          720,
+          498
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          732,
+          471,
+          745,
+          498
+        ]
+      },
+      {
+        "text": "candidate",
+        "box": [
+          757,
+          471,
+          874,
+          498
+        ]
+      },
+      {
+        "text": "must",
+        "box": [
+          886,
+          471,
+          945,
+          498
+        ]
+      },
+      {
+        "text": "produce",
+        "box": [
+          957,
+          471,
+          1055,
+          498
+        ]
+      },
+      {
+        "text": "two",
+        "box": [
+          1067,
+          471,
+          1112,
+          498
+        ]
+      },
+      {
+        "text": "(2)",
+        "box": [
+          1124,
+          471,
+          1161,
+          498
+        ]
+      },
+      {
+        "text": "credible",
+        "box": [
+          1173,
+          471,
+          1269,
+          498
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1281,
+          471,
+          1325,
+          498
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PHOTOGRAPH",
+    "box": [
+      1405,
+      489,
+      1561,
+      514
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PHOTOGRAPH",
+        "box": [
+          1405,
+          489,
+          1561,
+          514
+        ]
+      }
+    ]
+  },
+  {
+    "text": "acceptable persons as Guarantors. If you are willing to stand as one of the guarantors for this",
+    "box": [
+      167,
+      503,
+      1327,
+      531
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "acceptable",
+        "box": [
+          167,
+          503,
+          293,
+          531
+        ]
+      },
+      {
+        "text": "persons",
+        "box": [
+          303,
+          503,
+          397,
+          531
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          407,
+          503,
+          433,
+          531
+        ]
+      },
+      {
+        "text": "Guarantors.",
+        "box": [
+          443,
+          503,
+          582,
+          531
+        ]
+      },
+      {
+        "text": "If",
+        "box": [
+          592,
+          503,
+          610,
+          531
+        ]
+      },
+      {
+        "text": "you",
+        "box": [
+          620,
+          503,
+          664,
+          531
+        ]
+      },
+      {
+        "text": "are",
+        "box": [
+          674,
+          503,
+          713,
+          531
+        ]
+      },
+      {
+        "text": "willing",
+        "box": [
+          723,
+          503,
+          804,
+          531
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          814,
+          503,
+          838,
+          531
+        ]
+      },
+      {
+        "text": "stand",
+        "box": [
+          849,
+          503,
+          914,
+          531
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          924,
+          503,
+          950,
+          531
+        ]
+      },
+      {
+        "text": "one",
+        "box": [
+          962,
+          503,
+          1005,
+          531
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          1015,
+          503,
+          1038,
+          531
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1048,
+          503,
+          1087,
+          531
+        ]
+      },
+      {
+        "text": "guarantors",
+        "box": [
+          1097,
+          503,
+          1228,
+          531
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          1238,
+          503,
+          1273,
+          531
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          1283,
+          503,
+          1327,
+          531
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Applicant, you are requested to complete this form in your handwriting.",
+    "box": [
+      167,
+      536,
+      1016,
+      564
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Applicant,",
+        "box": [
+          167,
+          536,
+          286,
+          564
+        ]
+      },
+      {
+        "text": "you",
+        "box": [
+          292,
+          536,
+          336,
+          564
+        ]
+      },
+      {
+        "text": "are",
+        "box": [
+          343,
+          536,
+          381,
+          564
+        ]
+      },
+      {
+        "text": "requested",
+        "box": [
+          387,
+          536,
+          506,
+          564
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          513,
+          536,
+          537,
+          564
+        ]
+      },
+      {
+        "text": "complete",
+        "box": [
+          543,
+          536,
+          652,
+          564
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          658,
+          536,
+          703,
+          564
+        ]
+      },
+      {
+        "text": "form",
+        "box": [
+          709,
+          536,
+          766,
+          564
+        ]
+      },
+      {
+        "text": "in",
+        "box": [
+          773,
+          536,
+          796,
+          564
+        ]
+      },
+      {
+        "text": "your",
+        "box": [
+          802,
+          536,
+          858,
+          564
+        ]
+      },
+      {
+        "text": "handwriting.",
+        "box": [
+          864,
+          536,
+          1016,
+          564
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Please note that by completing this form, you agree that you know this Applicant well and that you",
+    "box": [
+      167,
+      578,
+      1326,
+      606
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Please",
+        "box": [
+          167,
+          578,
+          243,
+          606
+        ]
+      },
+      {
+        "text": "note",
+        "box": [
+          249,
+          578,
+          301,
+          606
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          307,
+          578,
+          355,
+          606
+        ]
+      },
+      {
+        "text": "by",
+        "box": [
+          361,
+          578,
+          390,
+          606
+        ]
+      },
+      {
+        "text": "completing",
+        "box": [
+          396,
+          578,
+          529,
+          606
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          535,
+          578,
+          579,
+          606
+        ]
+      },
+      {
+        "text": "form,",
+        "box": [
+          585,
+          578,
+          648,
+          606
+        ]
+      },
+      {
+        "text": "you",
+        "box": [
+          654,
+          578,
+          698,
+          606
+        ]
+      },
+      {
+        "text": "agree",
+        "box": [
+          704,
+          578,
+          770,
+          606
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          776,
+          578,
+          823,
+          606
+        ]
+      },
+      {
+        "text": "you",
+        "box": [
+          830,
+          578,
+          874,
+          606
+        ]
+      },
+      {
+        "text": "know",
+        "box": [
+          879,
+          578,
+          946,
+          606
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          952,
+          578,
+          996,
+          606
+        ]
+      },
+      {
+        "text": "Applicant",
+        "box": [
+          1002,
+          578,
+          1116,
+          606
+        ]
+      },
+      {
+        "text": "well",
+        "box": [
+          1122,
+          578,
+          1172,
+          606
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1178,
+          578,
+          1222,
+          606
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          1228,
+          578,
+          1276,
+          606
+        ]
+      },
+      {
+        "text": "you",
+        "box": [
+          1282,
+          578,
+          1326,
+          606
+        ]
+      }
+    ]
+  },
+  {
+    "text": "are ready to irrevocably and unconditionally indemnify the Nigeria Police Force in the event of any",
+    "box": [
+      167,
+      611,
+      1326,
+      638
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "are",
+        "box": [
+          167,
+          611,
+          205,
+          638
+        ]
+      },
+      {
+        "text": "ready",
+        "box": [
+          211,
+          611,
+          279,
+          638
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          285,
+          611,
+          309,
+          638
+        ]
+      },
+      {
+        "text": "irrevocably",
+        "box": [
+          314,
+          611,
+          449,
+          638
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          455,
+          611,
+          499,
+          638
+        ]
+      },
+      {
+        "text": "unconditionally",
+        "box": [
+          505,
+          611,
+          692,
+          638
+        ]
+      },
+      {
+        "text": "indemnify",
+        "box": [
+          698,
+          611,
+          818,
+          638
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          824,
+          611,
+          862,
+          638
+        ]
+      },
+      {
+        "text": "Nigeria",
+        "box": [
+          868,
+          611,
+          954,
+          638
+        ]
+      },
+      {
+        "text": "Police",
+        "box": [
+          960,
+          611,
+          1032,
+          638
+        ]
+      },
+      {
+        "text": "Force",
+        "box": [
+          1037,
+          611,
+          1104,
+          638
+        ]
+      },
+      {
+        "text": "in",
+        "box": [
+          1110,
+          611,
+          1133,
+          638
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1139,
+          611,
+          1177,
+          638
+        ]
+      },
+      {
+        "text": "event",
+        "box": [
+          1183,
+          611,
+          1249,
+          638
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          1254,
+          611,
+          1277,
+          638
+        ]
+      },
+      {
+        "text": "any",
+        "box": [
+          1283,
+          611,
+          1326,
+          638
+        ]
+      }
+    ]
+  },
+  {
+    "text": "damage/loss arising from the candidate’s actions and/or inactions before, during and after the",
+    "box": [
+      167,
+      643,
+      1326,
+      671
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "damage/loss",
+        "box": [
+          167,
+          643,
+          319,
+          671
+        ]
+      },
+      {
+        "text": "arising",
+        "box": [
+          329,
+          643,
+          411,
+          671
+        ]
+      },
+      {
+        "text": "from",
+        "box": [
+          420,
+          643,
+          478,
+          671
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          488,
+          643,
+          526,
+          671
+        ]
+      },
+      {
+        "text": "candidate’s",
+        "box": [
+          536,
+          643,
+          670,
+          671
+        ]
+      },
+      {
+        "text": "actions",
+        "box": [
+          680,
+          643,
+          765,
+          671
+        ]
+      },
+      {
+        "text": "and/or",
+        "box": [
+          775,
+          643,
+          859,
+          671
+        ]
+      },
+      {
+        "text": "inactions",
+        "box": [
+          869,
+          643,
+          977,
+          671
+        ]
+      },
+      {
+        "text": "before,",
+        "box": [
+          987,
+          643,
+          1069,
+          671
+        ]
+      },
+      {
+        "text": "during",
+        "box": [
+          1079,
+          643,
+          1158,
+          671
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1168,
+          643,
+          1213,
+          671
+        ]
+      },
+      {
+        "text": "after",
+        "box": [
+          1222,
+          643,
+          1279,
+          671
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1288,
+          643,
+          1326,
+          671
+        ]
+      }
+    ]
+  },
+  {
+    "text": "recruitment exercise. You also promise to produce him/her any time he/she is needed for any",
+    "box": [
+      167,
+      676,
+      1326,
+      704
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "recruitment",
+        "box": [
+          167,
+          676,
+          309,
+          704
+        ]
+      },
+      {
+        "text": "exercise.",
+        "box": [
+          319,
+          676,
+          422,
+          704
+        ]
+      },
+      {
+        "text": "You",
+        "box": [
+          432,
+          676,
+          477,
+          704
+        ]
+      },
+      {
+        "text": "also",
+        "box": [
+          487,
+          676,
+          535,
+          704
+        ]
+      },
+      {
+        "text": "promise",
+        "box": [
+          545,
+          676,
+          642,
+          704
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          652,
+          676,
+          676,
+          704
+        ]
+      },
+      {
+        "text": "produce",
+        "box": [
+          686,
+          676,
+          784,
+          704
+        ]
+      },
+      {
+        "text": "him/her",
+        "box": [
+          794,
+          676,
+          894,
+          704
+        ]
+      },
+      {
+        "text": "any",
+        "box": [
+          904,
+          676,
+          947,
+          704
+        ]
+      },
+      {
+        "text": "time",
+        "box": [
+          957,
+          676,
+          1010,
+          704
+        ]
+      },
+      {
+        "text": "he/she",
+        "box": [
+          1020,
+          676,
+          1103,
+          704
+        ]
+      },
+      {
+        "text": "is",
+        "box": [
+          1113,
+          676,
+          1133,
+          704
+        ]
+      },
+      {
+        "text": "needed",
+        "box": [
+          1142,
+          676,
+          1229,
+          704
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          1239,
+          676,
+          1273,
+          704
+        ]
+      },
+      {
+        "text": "any",
+        "box": [
+          1283,
+          676,
+          1326,
+          704
+        ]
+      }
+    ]
+  },
+  {
+    "text": "APPLICANT’S",
+    "box": [
+      1403,
+      663,
+      1563,
+      689
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "APPLICANT’S",
+        "box": [
+          1403,
+          663,
+          1563,
+          689
+        ]
+      }
+    ]
+  },
+  {
+    "text": "reason of Security/National Interest.",
+    "box": [
+      167,
+      709,
+      600,
+      736
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "reason",
+        "box": [
+          167,
+          709,
+          247,
+          736
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          253,
+          709,
+          276,
+          736
+        ]
+      },
+      {
+        "text": "Security/National",
+        "box": [
+          283,
+          709,
+          494,
+          736
+        ]
+      },
+      {
+        "text": "Interest.",
+        "box": [
+          501,
+          709,
+          600,
+          736
+        ]
+      }
+    ]
+  },
+  {
+    "text": "REF NUMBER:",
+    "box": [
+      1399,
+      705,
+      1567,
+      731
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "REF",
+        "box": [
+          1399,
+          705,
+          1446,
+          731
+        ]
+      },
+      {
+        "text": "NUMBER:",
+        "box": [
+          1452,
+          705,
+          1567,
+          731
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Acceptable Guarantors Includes: Traditional Rulers, Magistrates, Local Government Chairmen,",
+    "box": [
+      167,
+      751,
+      1326,
+      779
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Acceptable",
+        "box": [
+          167,
+          751,
+          307,
+          779
+        ]
+      },
+      {
+        "text": "Guarantors",
+        "box": [
+          315,
+          751,
+          460,
+          779
+        ]
+      },
+      {
+        "text": "Includes:",
+        "box": [
+          468,
+          751,
+          585,
+          779
+        ]
+      },
+      {
+        "text": "Traditional",
+        "box": [
+          593,
+          751,
+          726,
+          779
+        ]
+      },
+      {
+        "text": "Rulers,",
+        "box": [
+          734,
+          751,
+          817,
+          779
+        ]
+      },
+      {
+        "text": "Magistrates,",
+        "box": [
+          825,
+          751,
+          970,
+          779
+        ]
+      },
+      {
+        "text": "Local",
+        "box": [
+          978,
+          751,
+          1041,
+          779
+        ]
+      },
+      {
+        "text": "Government",
+        "box": [
+          1049,
+          751,
+          1196,
+          779
+        ]
+      },
+      {
+        "text": "Chairmen,",
+        "box": [
+          1204,
+          751,
+          1326,
+          779
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Heads of Educational Institutions attended, Career Civil Servants not below the rank of Grade Level",
+    "box": [
+      167,
+      783,
+      1326,
+      811
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Heads",
+        "box": [
+          167,
+          783,
+          240,
+          811
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          246,
+          783,
+          269,
+          811
+        ]
+      },
+      {
+        "text": "Educational",
+        "box": [
+          274,
+          783,
+          415,
+          811
+        ]
+      },
+      {
+        "text": "Institutions",
+        "box": [
+          420,
+          783,
+          557,
+          811
+        ]
+      },
+      {
+        "text": "attended,",
+        "box": [
+          563,
+          783,
+          674,
+          811
+        ]
+      },
+      {
+        "text": "Career",
+        "box": [
+          680,
+          783,
+          759,
+          811
+        ]
+      },
+      {
+        "text": "Civil",
+        "box": [
+          764,
+          783,
+          817,
+          811
+        ]
+      },
+      {
+        "text": "Servants",
+        "box": [
+          822,
+          783,
+          925,
+          811
+        ]
+      },
+      {
+        "text": "not",
+        "box": [
+          931,
+          783,
+          970,
+          811
+        ]
+      },
+      {
+        "text": "below",
+        "box": [
+          976,
+          783,
+          1048,
+          811
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1053,
+          783,
+          1091,
+          811
+        ]
+      },
+      {
+        "text": "rank",
+        "box": [
+          1097,
+          783,
+          1152,
+          811
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          1158,
+          783,
+          1181,
+          811
+        ]
+      },
+      {
+        "text": "Grade",
+        "box": [
+          1186,
+          783,
+          1257,
+          811
+        ]
+      },
+      {
+        "text": "Level",
+        "box": [
+          1262,
+          783,
+          1326,
+          811
+        ]
+      }
+    ]
+  },
+  {
+    "text": "____________________",
+    "box": [
+      1383,
+      788,
+      1578,
+      814
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "____________________",
+        "box": [
+          1383,
+          788,
+          1578,
+          814
+        ]
+      }
+    ]
+  },
+  {
+    "text": "12 , Police Officers not below the rank of CSP, or Military Officers not below the rank of Lieutenant",
+    "box": [
+      167,
+      816,
+      1326,
+      844
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "12",
+        "box": [
+          167,
+          816,
+          197,
+          844
+        ]
+      },
+      {
+        "text": ",",
+        "box": [
+          197,
+          816,
+          203,
+          844
+        ]
+      },
+      {
+        "text": "Police",
+        "box": [
+          209,
+          816,
+          281,
+          844
+        ]
+      },
+      {
+        "text": "Officers",
+        "box": [
+          287,
+          816,
+          379,
+          844
+        ]
+      },
+      {
+        "text": "not",
+        "box": [
+          386,
+          816,
+          425,
+          844
+        ]
+      },
+      {
+        "text": "below",
+        "box": [
+          432,
+          816,
+          504,
+          844
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          511,
+          816,
+          549,
+          844
+        ]
+      },
+      {
+        "text": "rank",
+        "box": [
+          556,
+          816,
+          611,
+          844
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          617,
+          816,
+          640,
+          844
+        ]
+      },
+      {
+        "text": "CSP,",
+        "box": [
+          647,
+          816,
+          698,
+          844
+        ]
+      },
+      {
+        "text": "or",
+        "box": [
+          705,
+          816,
+          731,
+          844
+        ]
+      },
+      {
+        "text": "Military",
+        "box": [
+          738,
+          816,
+          832,
+          844
+        ]
+      },
+      {
+        "text": "Officers",
+        "box": [
+          839,
+          816,
+          930,
+          844
+        ]
+      },
+      {
+        "text": "not",
+        "box": [
+          937,
+          816,
+          976,
+          844
+        ]
+      },
+      {
+        "text": "below",
+        "box": [
+          983,
+          816,
+          1055,
+          844
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1062,
+          816,
+          1100,
+          844
+        ]
+      },
+      {
+        "text": "rank",
+        "box": [
+          1107,
+          816,
+          1161,
+          844
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          1169,
+          816,
+          1192,
+          844
+        ]
+      },
+      {
+        "text": "Lieutenant",
+        "box": [
+          1198,
+          816,
+          1326,
+          844
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Colonel. AS A GUARANTOR, A PHOTOCOPY OF YOUR OFFICIAL IDENTITY CARD IS REQUIRED.",
+    "box": [
+      167,
+      849,
+      1327,
+      876
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Colonel.",
+        "box": [
+          167,
+          849,
+          262,
+          876
+        ]
+      },
+      {
+        "text": "AS",
+        "box": [
+          268,
+          849,
+          300,
+          876
+        ]
+      },
+      {
+        "text": "A",
+        "box": [
+          306,
+          849,
+          324,
+          876
+        ]
+      },
+      {
+        "text": "GUARANTOR,",
+        "box": [
+          330,
+          849,
+          502,
+          876
+        ]
+      },
+      {
+        "text": "A",
+        "box": [
+          508,
+          849,
+          526,
+          876
+        ]
+      },
+      {
+        "text": "PHOTOCOPY",
+        "box": [
+          532,
+          849,
+          694,
+          876
+        ]
+      },
+      {
+        "text": "OF",
+        "box": [
+          700,
+          849,
+          735,
+          876
+        ]
+      },
+      {
+        "text": "YOUR",
+        "box": [
+          741,
+          849,
+          814,
+          876
+        ]
+      },
+      {
+        "text": "OFFICIAL",
+        "box": [
+          820,
+          849,
+          939,
+          876
+        ]
+      },
+      {
+        "text": "IDENTITY",
+        "box": [
+          945,
+          849,
+          1071,
+          876
+        ]
+      },
+      {
+        "text": "CARD",
+        "box": [
+          1077,
+          849,
+          1148,
+          876
+        ]
+      },
+      {
+        "text": "IS",
+        "box": [
+          1155,
+          849,
+          1178,
+          876
+        ]
+      },
+      {
+        "text": "REQUIRED.",
+        "box": [
+          1184,
+          849,
+          1327,
+          876
+        ]
+      }
+    ]
+  },
+  {
+    "text": "IF YOU UNDERSTAND THE IMPORTANT INFORMATION ABOVE, PLEASE FILL ACCORDINGLY",
+    "box": [
+      235,
+      926,
+      1502,
+      957
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "IF",
+        "box": [
+          235,
+          926,
+          263,
+          957
+        ]
+      },
+      {
+        "text": "YOU",
+        "box": [
+          269,
+          926,
+          330,
+          957
+        ]
+      },
+      {
+        "text": "UNDERSTAND",
+        "box": [
+          337,
+          926,
+          535,
+          957
+        ]
+      },
+      {
+        "text": "THE",
+        "box": [
+          542,
+          926,
+          601,
+          957
+        ]
+      },
+      {
+        "text": "IMPORTANT",
+        "box": [
+          607,
+          926,
+          784,
+          957
+        ]
+      },
+      {
+        "text": "INFORMATION",
+        "box": [
+          791,
+          926,
+          999,
+          957
+        ]
+      },
+      {
+        "text": "ABOVE,",
+        "box": [
+          1005,
+          926,
+          1110,
+          957
+        ]
+      },
+      {
+        "text": "PLEASE",
+        "box": [
+          1117,
+          926,
+          1223,
+          957
+        ]
+      },
+      {
+        "text": "FILL",
+        "box": [
+          1230,
+          926,
+          1291,
+          957
+        ]
+      },
+      {
+        "text": "ACCORDINGLY",
+        "box": [
+          1298,
+          926,
+          1502,
+          957
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I ……………………………………………………………………………………………………OF",
+    "box": [
+      159,
+      1008,
+      1338,
+      1047
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          159,
+          1008,
+          171,
+          1047
+        ]
+      },
+      {
+        "text": "……………………………………………………………………………………………………OF",
+        "box": [
+          180,
+          1008,
+          1338,
+          1047
+        ]
+      }
+    ]
+  },
+  {
+    "text": "GUARANTOR’S",
+    "box": [
+      1395,
+      1046,
+      1555,
+      1071
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "GUARANTOR’S",
+        "box": [
+          1395,
+          1046,
+          1555,
+          1071
+        ]
+      }
+    ]
+  },
+  {
+    "text": "HOME ADDRESS………………………………………………………………………….AND",
+    "box": [
+      159,
+      1070,
+      1338,
+      1109
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "HOME",
+        "box": [
+          159,
+          1070,
+          265,
+          1109
+        ]
+      },
+      {
+        "text": "ADDRESS………………………………………………………………………….AND",
+        "box": [
+          273,
+          1070,
+          1338,
+          1109
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PASSPORT",
+    "box": [
+      1417,
+      1086,
+      1533,
+      1111
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PASSPORT",
+        "box": [
+          1417,
+          1086,
+          1533,
+          1111
+        ]
+      }
+    ]
+  },
+  {
+    "text": "OFFICE ADDRESS…………………………………………….…………………………………",
+    "box": [
+      159,
+      1131,
+      1338,
+      1170
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "OFFICE",
+        "box": [
+          159,
+          1131,
+          283,
+          1170
+        ]
+      },
+      {
+        "text": "ADDRESS…………………………………………….…………………………………",
+        "box": [
+          291,
+          1131,
+          1338,
+          1170
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PHOTOGRAPH",
+    "box": [
+      1397,
+      1125,
+      1554,
+      1150
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PHOTOGRAPH",
+        "box": [
+          1397,
+          1125,
+          1554,
+          1150
+        ]
+      }
+    ]
+  },
+  {
+    "text": "STAND AS GUARANTOR FOR……………….………….………………………………….",
+    "box": [
+      159,
+      1193,
+      1335,
+      1232
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "STAND",
+        "box": [
+          159,
+          1193,
+          278,
+          1232
+        ]
+      },
+      {
+        "text": "AS",
+        "box": [
+          286,
+          1193,
+          330,
+          1232
+        ]
+      },
+      {
+        "text": "GUARANTOR",
+        "box": [
+          338,
+          1193,
+          558,
+          1232
+        ]
+      },
+      {
+        "text": "FOR……………….………….………………………………….",
+        "box": [
+          567,
+          1193,
+          1335,
+          1232
+        ]
+      }
+    ]
+  },
+  {
+    "text": "WHO IS BEING CONSIDERED FOR RECRUITMENT INTO THE NIGERIA POLICE FORCE",
+    "box": [
+      159,
+      1255,
+      1572,
+      1294
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "WHO",
+        "box": [
+          159,
+          1255,
+          247,
+          1294
+        ]
+      },
+      {
+        "text": "IS",
+        "box": [
+          255,
+          1255,
+          287,
+          1294
+        ]
+      },
+      {
+        "text": "BEING",
+        "box": [
+          296,
+          1255,
+          405,
+          1294
+        ]
+      },
+      {
+        "text": "CONSIDERED",
+        "box": [
+          413,
+          1255,
+          639,
+          1294
+        ]
+      },
+      {
+        "text": "FOR",
+        "box": [
+          648,
+          1255,
+          718,
+          1294
+        ]
+      },
+      {
+        "text": "RECRUITMENT",
+        "box": [
+          727,
+          1255,
+          984,
+          1294
+        ]
+      },
+      {
+        "text": "INTO",
+        "box": [
+          992,
+          1255,
+          1080,
+          1294
+        ]
+      },
+      {
+        "text": "THE",
+        "box": [
+          1088,
+          1255,
+          1161,
+          1294
+        ]
+      },
+      {
+        "text": "NIGERIA",
+        "box": [
+          1169,
+          1255,
+          1315,
+          1294
+        ]
+      },
+      {
+        "text": "POLICE",
+        "box": [
+          1324,
+          1255,
+          1449,
+          1294
+        ]
+      },
+      {
+        "text": "FORCE",
+        "box": [
+          1458,
+          1255,
+          1572,
+          1294
+        ]
+      }
+    ]
+  },
+  {
+    "text": "NAME OF FIRST GUARANTOR …………………………………………………………………….………….",
+    "box": [
+      159,
+      1316,
+      1580,
+      1355
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "NAME",
+        "box": [
+          159,
+          1316,
+          266,
+          1355
+        ]
+      },
+      {
+        "text": "OF",
+        "box": [
+          274,
+          1316,
+          323,
+          1355
+        ]
+      },
+      {
+        "text": "FIRST",
+        "box": [
+          331,
+          1316,
+          437,
+          1355
+        ]
+      },
+      {
+        "text": "GUARANTOR",
+        "box": [
+          446,
+          1316,
+          678,
+          1355
+        ]
+      },
+      {
+        "text": "…………………………………………………………………….………….",
+        "box": [
+          686,
+          1316,
+          1580,
+          1355
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SIGNATURE……………………………………PHONE……………………………… DATE…………………...",
+    "box": [
+      159,
+      1378,
+      1576,
+      1417
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "SIGNATURE……………………………………PHONE………………………………",
+        "box": [
+          159,
+          1378,
+          1244,
+          1417
+        ]
+      },
+      {
+        "text": "DATE…………………...",
+        "box": [
+          1252,
+          1378,
+          1576,
+          1417
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I ……………………………………………………………………………………………………OF",
+    "box": [
+      159,
+      1532,
+      1338,
+      1571
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          159,
+          1532,
+          171,
+          1571
+        ]
+      },
+      {
+        "text": "……………………………………………………………………………………………………OF",
+        "box": [
+          180,
+          1532,
+          1338,
+          1571
+        ]
+      }
+    ]
+  },
+  {
+    "text": "GUARANTOR’S",
+    "box": [
+      1395,
+      1570,
+      1555,
+      1595
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "GUARANTOR’S",
+        "box": [
+          1395,
+          1570,
+          1555,
+          1595
+        ]
+      }
+    ]
+  },
+  {
+    "text": "HOME ADDRESS………………………………………………………………………….AND",
+    "box": [
+      159,
+      1593,
+      1338,
+      1632
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "HOME",
+        "box": [
+          159,
+          1593,
+          265,
+          1632
+        ]
+      },
+      {
+        "text": "ADDRESS………………………………………………………………………….AND",
+        "box": [
+          273,
+          1593,
+          1338,
+          1632
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PASSPORT",
+    "box": [
+      1417,
+      1610,
+      1533,
+      1635
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PASSPORT",
+        "box": [
+          1417,
+          1610,
+          1533,
+          1635
+        ]
+      }
+    ]
+  },
+  {
+    "text": "OFFICE ADDRESS…………………………………………….…………………………………",
+    "box": [
+      159,
+      1655,
+      1338,
+      1694
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "OFFICE",
+        "box": [
+          159,
+          1655,
+          283,
+          1694
+        ]
+      },
+      {
+        "text": "ADDRESS…………………………………………….…………………………………",
+        "box": [
+          291,
+          1655,
+          1338,
+          1694
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PHOTOGRAPH",
+    "box": [
+      1397,
+      1649,
+      1553,
+      1674
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PHOTOGRAPH",
+        "box": [
+          1397,
+          1649,
+          1553,
+          1674
+        ]
+      }
+    ]
+  },
+  {
+    "text": "STAND AS GUARANTOR FOR……………….………….………………………………….",
+    "box": [
+      159,
+      1716,
+      1334,
+      1755
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "STAND",
+        "box": [
+          159,
+          1716,
+          278,
+          1755
+        ]
+      },
+      {
+        "text": "AS",
+        "box": [
+          286,
+          1716,
+          330,
+          1755
+        ]
+      },
+      {
+        "text": "GUARANTOR",
+        "box": [
+          338,
+          1716,
+          558,
+          1755
+        ]
+      },
+      {
+        "text": "FOR……………….………….………………………………….",
+        "box": [
+          567,
+          1716,
+          1334,
+          1755
+        ]
+      }
+    ]
+  },
+  {
+    "text": "WHO IS BEING CONSIDERED FOR RECRUITMENT INTO THE NIGERIA POLICE FORCE",
+    "box": [
+      159,
+      1778,
+      1572,
+      1817
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "WHO",
+        "box": [
+          159,
+          1778,
+          247,
+          1817
+        ]
+      },
+      {
+        "text": "IS",
+        "box": [
+          255,
+          1778,
+          287,
+          1817
+        ]
+      },
+      {
+        "text": "BEING",
+        "box": [
+          296,
+          1778,
+          405,
+          1817
+        ]
+      },
+      {
+        "text": "CONSIDERED",
+        "box": [
+          413,
+          1778,
+          639,
+          1817
+        ]
+      },
+      {
+        "text": "FOR",
+        "box": [
+          648,
+          1778,
+          718,
+          1817
+        ]
+      },
+      {
+        "text": "RECRUITMENT",
+        "box": [
+          727,
+          1778,
+          984,
+          1817
+        ]
+      },
+      {
+        "text": "INTO",
+        "box": [
+          992,
+          1778,
+          1080,
+          1817
+        ]
+      },
+      {
+        "text": "THE",
+        "box": [
+          1088,
+          1778,
+          1161,
+          1817
+        ]
+      },
+      {
+        "text": "NIGERIA",
+        "box": [
+          1169,
+          1778,
+          1315,
+          1817
+        ]
+      },
+      {
+        "text": "POLICE",
+        "box": [
+          1324,
+          1778,
+          1449,
+          1817
+        ]
+      },
+      {
+        "text": "FORCE",
+        "box": [
+          1458,
+          1778,
+          1572,
+          1817
+        ]
+      }
+    ]
+  },
+  {
+    "text": "NAME OF SECOND GUARANTOR ………………………………………………………………...………….",
+    "box": [
+      159,
+      1839,
+      1577,
+      1878
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "NAME",
+        "box": [
+          159,
+          1839,
+          266,
+          1878
+        ]
+      },
+      {
+        "text": "OF",
+        "box": [
+          274,
+          1839,
+          323,
+          1878
+        ]
+      },
+      {
+        "text": "SECOND",
+        "box": [
+          332,
+          1839,
+          477,
+          1878
+        ]
+      },
+      {
+        "text": "GUARANTOR",
+        "box": [
+          485,
+          1839,
+          718,
+          1878
+        ]
+      },
+      {
+        "text": "………………………………………………………………...………….",
+        "box": [
+          726,
+          1839,
+          1577,
+          1878
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SIGNATURE……………………………………PHONE……………………………… DATE…………………...",
+    "box": [
+      159,
+      1901,
+      1576,
+      1940
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "SIGNATURE……………………………………PHONE………………………………",
+        "box": [
+          159,
+          1901,
+          1244,
+          1940
+        ]
+      },
+      {
+        "text": "DATE…………………...",
+        "box": [
+          1252,
+          1901,
+          1576,
+          1940
+        ]
+      }
+    ]
+  },
+  {
+    "text": "APPLICANT’S NAME ………………………..……………..……...SIGNATURE/DATE…………………………",
+    "box": [
+      168,
+      2010,
+      1557,
+      2049
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "APPLICANT’S",
+        "box": [
+          168,
+          2017,
+          354,
+          2047
+        ]
+      },
+      {
+        "text": "NAME",
+        "box": [
+          361,
+          2017,
+          445,
+          2047
+        ]
+      },
+      {
+        "text": "………………………..……………..……...SIGNATURE/DATE…………………………",
+        "box": [
+          454,
+          2010,
+          1557,
+          2049
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Please Come with both the original and 2 photocopies of this Form to the Screening Venues:",
+    "box": [
+      190,
+      2078,
+      1120,
+      2100
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Please",
+        "box": [
+          190,
+          2078,
+          257,
+          2100
+        ]
+      },
+      {
+        "text": "Come",
+        "box": [
+          261,
+          2078,
+          318,
+          2100
+        ]
+      },
+      {
+        "text": "with",
+        "box": [
+          323,
+          2078,
+          369,
+          2100
+        ]
+      },
+      {
+        "text": "both",
+        "box": [
+          374,
+          2078,
+          421,
+          2100
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          426,
+          2078,
+          460,
+          2100
+        ]
+      },
+      {
+        "text": "original",
+        "box": [
+          464,
+          2078,
+          545,
+          2100
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          550,
+          2078,
+          589,
+          2100
+        ]
+      },
+      {
+        "text": "2",
+        "box": [
+          593,
+          2078,
+          607,
+          2100
+        ]
+      },
+      {
+        "text": "photocopies",
+        "box": [
+          611,
+          2078,
+          737,
+          2100
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          742,
+          2078,
+          762,
+          2100
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          766,
+          2078,
+          805,
+          2100
+        ]
+      },
+      {
+        "text": "Form",
+        "box": [
+          810,
+          2078,
+          865,
+          2100
+        ]
+      },
+      {
+        "text": "to",
+        "box": [
+          870,
+          2078,
+          891,
+          2100
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          895,
+          2078,
+          929,
+          2100
+        ]
+      },
+      {
+        "text": "Screening",
+        "box": [
+          934,
+          2078,
+          1034,
+          2100
+        ]
+      },
+      {
+        "text": "Venues:",
+        "box": [
+          1039,
+          2078,
+          1120,
+          2100
+        ]
+      }
+    ]
+  },
+  {
+    "text": "COPYRIGHT: POLICE SERVICE COMMISSION",
+    "box": [
+      1169,
+      2078,
+      1588,
+      2100
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "COPYRIGHT:",
+        "box": [
+          1169,
+          2078,
+          1290,
+          2100
+        ]
+      },
+      {
+        "text": "POLICE",
+        "box": [
+          1295,
+          2078,
+          1366,
+          2100
+        ]
+      },
+      {
+        "text": "SERVICE",
+        "box": [
+          1371,
+          2078,
+          1454,
+          2100
+        ]
+      },
+      {
+        "text": "COMMISSION",
+        "box": [
+          1458,
+          2078,
+          1588,
+          2100
+        ]
+      }
+    ]
+  },
+  {
+    "text": "A",
+    "box": [
+      1456,
+      92,
+      1560,
+      192
+    ],
+    "score": 0.35582709312438965,
+    "page": 1,
+    "source": "ocr"
+  }
+]

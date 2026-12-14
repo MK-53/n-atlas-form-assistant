@@ -1,0 +1,1777 @@
+{
+  "form": {
+    "source_file": "samples/actual_nigerian_forms/birthRegFormNigeria.pdf",
+    "pdf_kind": "flat_scanned",
+    "pages": [
+      {
+        "page": 1,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 0,
+        "word_source": "ocr",
+        "kind": "flat_scanned"
+      }
+    ],
+    "method": "layoutlm",
+    "notes": []
+  },
+  "sections": [
+    {
+      "id": "section_federal_republic_of_nigeria",
+      "title": "FEDERAL REPUBLIC OF NIGERIA NATIONAL POPULATION COMMISSION",
+      "box": [
+        572,
+        257,
+        1084,
+        324
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.909,
+      "needs_review": false
+    },
+    {
+      "id": "section_live_birth_registration_form_b_1",
+      "title": "LIVE BIRTH REGISTRATION (FORM B.1)",
+      "box": [
+        564,
+        331,
+        1088,
+        366
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.909,
+      "needs_review": false
+    },
+    {
+      "id": "section_all_entries_in_block_letters",
+      "title": "(All Entries in Block Letters)",
+      "box": [
+        622,
+        370,
+        1030,
+        409
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.795,
+      "needs_review": false
+    },
+    {
+      "id": "section_particulars_of_child",
+      "title": "PARTICULARS OF CHILD",
+      "box": [
+        628,
+        766,
+        1036,
+        796
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.992,
+      "needs_review": false
+    },
+    {
+      "id": "section_for_official",
+      "title": "FOR OFFICIAL USE ONLY",
+      "box": [
+        1281,
+        767,
+        1454,
+        859
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "no_answer_area",
+      "confidence": 0.973,
+      "needs_review": true
+    },
+    {
+      "id": "section_particulars_of_mother",
+      "title": "PARTICULARS OF MOTHER",
+      "box": [
+        453,
+        1164,
+        899,
+        1196
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.992,
+      "needs_review": false
+    },
+    {
+      "id": "section_particulars_of_father",
+      "title": "PARTICULARS OF FATHER",
+      "box": [
+        457,
+        1603,
+        891,
+        1637
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.976,
+      "needs_review": false
+    },
+    {
+      "id": "section_particulars_of_informant",
+      "title": "PARTICULARS OF INFORMANT",
+      "box": [
+        431,
+        1904,
+        932,
+        1935
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.99,
+      "needs_review": false
+    }
+  ],
+  "fields": [
+    {
+      "id": "birth_certificate_no",
+      "label": "BIRTH CERTIFICATE No.",
+      "label_box": [
+        763,
+        475,
+        1019,
+        500
+      ],
+      "answer_box": [
+        1020,
+        459,
+        1322,
+        495
+      ],
+      "type": "number",
+      "source": "layoutlm",
+      "confidence": 0.976,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "birth_certificate_no"
+    },
+    {
+      "id": "registration_centre",
+      "label": "Registration Centre",
+      "label_box": [
+        89,
+        513,
+        324,
+        543
+      ],
+      "answer_box": [
+        328,
+        502,
+        520,
+        538
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.885,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "registration_centre"
+    },
+    {
+      "id": "birth_register_volume",
+      "label": "Birth Register Volume",
+      "label_box": [
+        784,
+        518,
+        1046,
+        548
+      ],
+      "answer_box": [
+        1052,
+        507,
+        1433,
+        543
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.971,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "birth_register_volume"
+    },
+    {
+      "id": "village_town",
+      "label": "Village/Town",
+      "label_box": [
+        84,
+        565,
+        245,
+        599
+      ],
+      "answer_box": [
+        246,
+        554,
+        494,
+        590
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "village_town"
+    },
+    {
+      "id": "entry_number",
+      "label": "Entry Number",
+      "label_box": [
+        781,
+        573,
+        952,
+        604
+      ],
+      "answer_box": [
+        952,
+        562,
+        1428,
+        598
+      ],
+      "type": "number",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "entry_number"
+    },
+    {
+      "id": "local_government_area",
+      "label": "Local Government Area",
+      "label_box": [
+        88,
+        618,
+        370,
+        648
+      ],
+      "answer_box": [
+        387,
+        606,
+        508,
+        642
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.964,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "local_government_area"
+    },
+    {
+      "id": "date_of_registration",
+      "label": "Date of Registration",
+      "label_box": [
+        780,
+        625,
+        1017,
+        658
+      ],
+      "answer_box": [
+        1064,
+        619,
+        1444,
+        655
+      ],
+      "type": "date",
+      "source": "layoutlm",
+      "confidence": 0.979,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "captions": [
+        "Day",
+        "Month",
+        "Year"
+      ],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "date_of_registration"
+    },
+    {
+      "id": "state",
+      "label": "State",
+      "label_box": [
+        77,
+        687,
+        155,
+        723
+      ],
+      "answer_box": [
+        155,
+        678,
+        529,
+        714
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.518,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_all_entries_in_block_letters",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "state"
+    },
+    {
+      "id": "name_of_child_surname_first",
+      "label": "Name of Child (Surname First)",
+      "label_box": [
+        177,
+        822,
+        499,
+        851
+      ],
+      "answer_box": [
+        504,
+        813,
+        1050,
+        849
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.953,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "name_of_child_surname_first"
+    },
+    {
+      "id": "date_of_birth",
+      "label": "Date of Birth",
+      "label_box": [
+        171,
+        891,
+        306,
+        918
+      ],
+      "answer_box": [
+        344,
+        882,
+        636,
+        918
+      ],
+      "type": "date",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "captions": [
+        "Day",
+        "Month",
+        "Year"
+      ],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "date_of_birth"
+    },
+    {
+      "id": "sex",
+      "label": "Sex",
+      "label_box": [
+        755,
+        891,
+        845,
+        923
+      ],
+      "answer_box": [
+        858,
+        891,
+        1000,
+        923
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.994,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Male",
+        "Female"
+      ],
+      "option_boxes": [
+        [
+          858,
+          891,
+          909,
+          923
+        ],
+        [
+          922,
+          891,
+          1000,
+          923
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "sex"
+    },
+    {
+      "id": "place_of_occurrence",
+      "label": "Place of occurrence",
+      "label_box": [
+        250,
+        956,
+        467,
+        983
+      ],
+      "answer_box": [
+        512,
+        959,
+        1133,
+        982
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.999,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Maternity Home",
+        "Hospital",
+        "At Home",
+        "Traditional Doctor's Place"
+      ],
+      "option_boxes": [
+        [
+          512,
+          959,
+          661,
+          982
+        ],
+        [
+          672,
+          959,
+          758,
+          982
+        ],
+        [
+          768,
+          959,
+          843,
+          982
+        ],
+        [
+          854,
+          959,
+          1133,
+          982
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "place_of_occurrence"
+    },
+    {
+      "id": "others",
+      "label": "Others",
+      "label_box": [
+        743,
+        991,
+        823,
+        1019
+      ],
+      "answer_box": [
+        826,
+        975,
+        1172,
+        1011
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.93,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "captions": [
+        "(Specify)"
+      ],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "others"
+    },
+    {
+      "id": "village_town_in_registration_area",
+      "label": "Village/Town (in Registration Area)",
+      "label_box": [
+        261,
+        1052,
+        626,
+        1081
+      ],
+      "answer_box": [
+        635,
+        1052,
+        1445,
+        1081
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "empty_right",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "village_town_in_registration_area"
+    },
+    {
+      "id": "type_of_birth",
+      "label": "Type of Birth",
+      "label_box": [
+        180,
+        1111,
+        478,
+        1141
+      ],
+      "answer_box": [
+        329,
+        1111,
+        478,
+        1141
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.846,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Single",
+        "Multiple"
+      ],
+      "option_boxes": [
+        [
+          329,
+          1111,
+          388,
+          1141
+        ],
+        [
+          398,
+          1111,
+          478,
+          1141
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "type_of_birth"
+    },
+    {
+      "id": "birth_order",
+      "label": "Birth Order",
+      "label_box": [
+        617,
+        1116,
+        769,
+        1146
+      ],
+      "answer_box": [
+        769,
+        1103,
+        1039,
+        1139
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.988,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_child",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "birth_order"
+    },
+    {
+      "id": "name_in_full_surname_first",
+      "label": "Name in Full (Surname First)",
+      "label_box": [
+        175,
+        1215,
+        480,
+        1244
+      ],
+      "answer_box": [
+        487,
+        1203,
+        976,
+        1239
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "name_in_full_surname_first"
+    },
+    {
+      "id": "phone_no",
+      "label": "Phone No.",
+      "label_box": [
+        1116,
+        1215,
+        1237,
+        1246
+      ],
+      "answer_box": [
+        1250,
+        1228,
+        1562,
+        1264
+      ],
+      "type": "phone",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "phone_no"
+    },
+    {
+      "id": "address_of_usual_place_of_residence",
+      "label": "Address of Usual Place of Residence",
+      "label_box": [
+        180,
+        1266,
+        567,
+        1292
+      ],
+      "answer_box": [
+        580,
+        1249,
+        1002,
+        1285
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.999,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "address_of_usual_place_of_residence"
+    },
+    {
+      "id": "national_id",
+      "label": "National ID",
+      "label_box": [
+        1109,
+        1283,
+        1237,
+        1310
+      ],
+      "answer_box": [
+        1282,
+        1287,
+        1505,
+        1317
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.996,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "comb",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "national_id"
+    },
+    {
+      "id": "age_at_birth_of_child",
+      "label": "Age at Birth of Child",
+      "label_box": [
+        177,
+        1342,
+        393,
+        1369
+      ],
+      "answer_box": [
+        408,
+        1327,
+        1155,
+        1363
+      ],
+      "type": "number",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "age_at_birth_of_child"
+    },
+    {
+      "id": "marital_status",
+      "label": "Marital Status",
+      "label_box": [
+        171,
+        1378,
+        339,
+        1408
+      ],
+      "answer_box": [
+        350,
+        1378,
+        811,
+        1408
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Single",
+        "Married",
+        "Separated",
+        "Divorced",
+        "Widowed"
+      ],
+      "option_boxes": [
+        [
+          350,
+          1378,
+          418,
+          1408
+        ],
+        [
+          429,
+          1378,
+          507,
+          1408
+        ],
+        [
+          519,
+          1378,
+          620,
+          1408
+        ],
+        [
+          631,
+          1378,
+          721,
+          1408
+        ],
+        [
+          732,
+          1378,
+          811,
+          1408
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "marital_status"
+    },
+    {
+      "id": "nationality",
+      "label": "Nationality",
+      "label_box": [
+        179,
+        1428,
+        303,
+        1456
+      ],
+      "answer_box": [
+        313,
+        1428,
+        520,
+        1456
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Nigerian",
+        "Non Nigeria"
+      ],
+      "option_boxes": [
+        [
+          313,
+          1428,
+          396,
+          1456
+        ],
+        [
+          406,
+          1428,
+          520,
+          1456
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "nationality"
+    },
+    {
+      "id": "ethnic_origin",
+      "label": "Ethnic Origin",
+      "label_box": [
+        762,
+        1467,
+        962,
+        1506
+      ],
+      "answer_box": [
+        962,
+        1460,
+        1090,
+        1496
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.994,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "ethnic_origin"
+    },
+    {
+      "id": "if_nigerian_a_state_of_origin",
+      "label": "If Nigerian (a) State of Origin",
+      "label_box": [
+        175,
+        1473,
+        477,
+        1503
+      ],
+      "answer_box": [
+        488,
+        1459,
+        763,
+        1495
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.999,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "if_nigerian_a_state_of_origin"
+    },
+    {
+      "id": "literate_illiterate",
+      "label": "Literate/Illiterate",
+      "label_box": [
+        165,
+        1524,
+        391,
+        1554
+      ],
+      "answer_box": [
+        204,
+        1524,
+        391,
+        1554
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.999,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Literate",
+        "Illiterate"
+      ],
+      "option_boxes": [
+        [
+          204,
+          1524,
+          282,
+          1554
+        ],
+        [
+          292,
+          1524,
+          391,
+          1554
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "literate_illiterate"
+    },
+    {
+      "id": "if_literate_level_of_education",
+      "label": "If Literate, Level of Education",
+      "label_box": [
+        494,
+        1526,
+        845,
+        1553
+      ],
+      "answer_box": [
+        852,
+        1509,
+        1096,
+        1545
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.994,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "if_literate_level_of_education"
+    },
+    {
+      "id": "occupation",
+      "label": "Occupation",
+      "label_box": [
+        168,
+        1574,
+        301,
+        1602
+      ],
+      "answer_box": [
+        301,
+        1561,
+        1155,
+        1597
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_mother",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "occupation"
+    },
+    {
+      "id": "name_in_full_surname_first_2",
+      "label": "Name in Full (Surname First)",
+      "label_box": [
+        173,
+        1646,
+        483,
+        1676
+      ],
+      "answer_box": [
+        485,
+        1635,
+        974,
+        1671
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "name_in_full_surname_first_2"
+    },
+    {
+      "id": "phone_no_2",
+      "label": "Phone No.",
+      "label_box": [
+        1116,
+        1651,
+        1233,
+        1676
+      ],
+      "answer_box": [
+        1249,
+        1661,
+        1562,
+        1697
+      ],
+      "type": "phone",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "phone_no_2"
+    },
+    {
+      "id": "address_of_usual_place_of_residence_2",
+      "label": "Address of Usual Place of Residence",
+      "label_box": [
+        175,
+        1687,
+        568,
+        1712
+      ],
+      "answer_box": [
+        574,
+        1672,
+        997,
+        1708
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "address_of_usual_place_of_residence_2"
+    },
+    {
+      "id": "national_id_2",
+      "label": "National ID",
+      "label_box": [
+        1110,
+        1690,
+        1235,
+        1716
+      ],
+      "answer_box": [
+        1249,
+        1661,
+        1562,
+        1697
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "national_id_2"
+    },
+    {
+      "id": "age",
+      "label": "Age",
+      "label_box": [
+        164,
+        1720,
+        223,
+        1754
+      ],
+      "answer_box": [
+        223,
+        1708,
+        361,
+        1744
+      ],
+      "type": "number",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "captions": [
+        "Year"
+      ],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "age"
+    },
+    {
+      "id": "nationality_2",
+      "label": "Nationality",
+      "label_box": [
+        415,
+        1722,
+        602,
+        1751
+      ],
+      "answer_box": [
+        613,
+        1722,
+        850,
+        1751
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Nigerian",
+        "Non Nigeria"
+      ],
+      "option_boxes": [
+        [
+          613,
+          1722,
+          708,
+          1751
+        ],
+        [
+          719,
+          1722,
+          850,
+          1751
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "nationality_2"
+    },
+    {
+      "id": "ethnic_origin_2",
+      "label": "Ethnic Origin",
+      "label_box": [
+        762,
+        1765,
+        956,
+        1801
+      ],
+      "answer_box": [
+        956,
+        1756,
+        1084,
+        1792
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.983,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "ethnic_origin_2"
+    },
+    {
+      "id": "if_nigerian_a_state_of_origin_2",
+      "label": "If Nigerian (a) State of Origin",
+      "label_box": [
+        174,
+        1770,
+        474,
+        1800
+      ],
+      "answer_box": [
+        488,
+        1756,
+        750,
+        1792
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "if_nigerian_a_state_of_origin_2"
+    },
+    {
+      "id": "literate_iliterate",
+      "label": "Literate/Iliterate",
+      "label_box": [
+        212,
+        1818,
+        436,
+        1848
+      ],
+      "answer_box": [
+        252,
+        1818,
+        436,
+        1848
+      ],
+      "type": "choice",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "printed_options",
+      "options": [
+        "Literate",
+        "Iliterate"
+      ],
+      "option_boxes": [
+        [
+          252,
+          1818,
+          334,
+          1848
+        ],
+        [
+          344,
+          1818,
+          436,
+          1848
+        ]
+      ],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "literate_iliterate"
+    },
+    {
+      "id": "if_literate_level_of_education_2",
+      "label": "If Literate, Level of Education",
+      "label_box": [
+        477,
+        1820,
+        826,
+        1847
+      ],
+      "answer_box": [
+        842,
+        1802,
+        1069,
+        1838
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.995,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "if_literate_level_of_education_2"
+    },
+    {
+      "id": "occupation_2",
+      "label": "Occupation",
+      "label_box": [
+        212,
+        1867,
+        379,
+        1898
+      ],
+      "answer_box": [
+        379,
+        1852,
+        1155,
+        1888
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.99,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_father",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "occupation_2"
+    },
+    {
+      "id": "relationship_to_child",
+      "label": "Relationship to child",
+      "label_box": [
+        177,
+        1966,
+        395,
+        1990
+      ],
+      "answer_box": [
+        399,
+        1949,
+        1105,
+        1985
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.997,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_informant",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "relationship_to_child"
+    },
+    {
+      "id": "full_name_surname_first",
+      "label": "Full name (Surname First)",
+      "label_box": [
+        173,
+        2013,
+        450,
+        2043
+      ],
+      "answer_box": [
+        450,
+        2003,
+        766,
+        2039
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": false,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_informant",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "full_name_surname_first"
+    },
+    {
+      "id": "phone_no_3",
+      "label": "Phone No.",
+      "label_box": [
+        1114,
+        2015,
+        1235,
+        2046
+      ],
+      "answer_box": [
+        1250,
+        2021,
+        1557,
+        2050
+      ],
+      "type": "phone",
+      "source": "layoutlm",
+      "confidence": 0.996,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "comb",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_informant",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "phone_no_3"
+    },
+    {
+      "id": "address_of_usual_place_of_residence_3",
+      "label": "Address of Usual Place of Residence",
+      "label_box": [
+        176,
+        2061,
+        568,
+        2089
+      ],
+      "answer_box": [
+        570,
+        2050,
+        975,
+        2086
+      ],
+      "type": "text",
+      "source": "layoutlm",
+      "confidence": 0.998,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "underline",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_informant",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "address_of_usual_place_of_residence_3"
+    },
+    {
+      "id": "national_id_3",
+      "label": "National ID",
+      "label_box": [
+        1108,
+        2064,
+        1235,
+        2091
+      ],
+      "answer_box": [
+        1281,
+        2073,
+        1504,
+        2103
+      ],
+      "type": "unknown",
+      "source": "layoutlm",
+      "confidence": 0.992,
+      "needs_review": true,
+      "page": 1,
+      "answer_method": "comb",
+      "options": [],
+      "option_boxes": [],
+      "answer_lines": [],
+      "section": "section_particulars_of_informant",
+      "pdf_field_name": null,
+      "required": null,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "editable": false,
+      "key": "national_id_3"
+    }
+  ]
+}

@@ -1,0 +1,3106 @@
+{
+  "form": {
+    "source_file": "samples\\real\\F06.pdf",
+    "pdf_kind": "fillable",
+    "pages": [
+      {
+        "page": 1,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 27,
+        "word_source": "pdf_text",
+        "kind": "fillable"
+      },
+      {
+        "page": 2,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 0,
+        "word_source": "pdf_text",
+        "kind": "instructions"
+      },
+      {
+        "page": 3,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 9,
+        "word_source": "pdf_text",
+        "kind": "fillable"
+      },
+      {
+        "page": 4,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 6,
+        "word_source": "pdf_text",
+        "kind": "fillable"
+      },
+      {
+        "page": 5,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 1,
+        "word_source": "pdf_text",
+        "kind": "fillable"
+      },
+      {
+        "page": 6,
+        "dpi": 200,
+        "width_px": 1700,
+        "height_px": 2200,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "rotation": 0,
+        "widgets": 0,
+        "word_source": "pdf_text",
+        "kind": "instructions"
+      }
+    ],
+    "method": "acroform+layoutlm",
+    "notes": [
+      "6 low-confidence field(s) dropped on pages without widgets: p2 '• Form 1099-INT (interest earned or paid).', p2 '• Form 1099-DIV (dividends, including those from stocks or mutual funds).', p2 '• Form 1099-MISC (various types of income, prizes, awards, or gross proceeds).', p2 '• Form 1099-NEC (nonemployee compensation).', p2 '1098 (home mortgage interest), 1098-E (student loan interest), and 1098-T (tuition).', p2 'that contains the'"
+    ]
+  },
+  "sections": [
+    {
+      "id": "section_request_for_taxpayer",
+      "title": "Request for Taxpayer",
+      "box": [
+        678,
+        179,
+        1021,
+        215
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.972,
+      "needs_review": false
+    },
+    {
+      "id": "section_identification_number_and_certification",
+      "title": "Identification Number and Certification",
+      "box": [
+        536,
+        218,
+        1164,
+        254
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.986,
+      "needs_review": false
+    },
+    {
+      "id": "section_part_i",
+      "title": "Part I",
+      "box": [
+        168,
+        981,
+        234,
+        1006
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.553,
+      "needs_review": true
+    },
+    {
+      "id": "section_part_ii",
+      "title": "Part II",
+      "box": [
+        164,
+        1228,
+        237,
+        1254
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.839,
+      "needs_review": false
+    },
+    {
+      "id": "section_general_instructions",
+      "title": "General Instructions",
+      "box": [
+        154,
+        1649,
+        503,
+        1685
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.739,
+      "needs_review": false
+    },
+    {
+      "id": "section_purpose_of_form",
+      "title": "Purpose of Form",
+      "box": [
+        877,
+        1897,
+        1124,
+        1928
+      ],
+      "page": 1,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.674,
+      "needs_review": false
+    },
+    {
+      "id": "section_what_is_fatca_reporting",
+      "title": "What Is FATCA Reporting?",
+      "box": [
+        154,
+        373,
+        547,
+        404
+      ],
+      "page": 3,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.632,
+      "needs_review": false
+    },
+    {
+      "id": "section_specific_instructions",
+      "title": "Specific Instructions",
+      "box": [
+        154,
+        1127,
+        507,
+        1163
+      ],
+      "page": 3,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.927,
+      "needs_review": false
+    },
+    {
+      "id": "section_line_4_exemptions",
+      "title": "Line 4 Exemptions",
+      "box": [
+        877,
+        1483,
+        1103,
+        1508
+      ],
+      "page": 3,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.885,
+      "needs_review": false
+    },
+    {
+      "id": "section_part_i_taxpayer_identification_number_ti",
+      "title": "Part I. Taxpayer Identification Number (TIN)",
+      "box": [
+        877,
+        983,
+        1514,
+        1014
+      ],
+      "page": 4,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.882,
+      "needs_review": false
+    },
+    {
+      "id": "section_part_ii_certification",
+      "title": "Part II. Certification",
+      "box": [
+        154,
+        229,
+        441,
+        259
+      ],
+      "page": 5,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.981,
+      "needs_review": false
+    },
+    {
+      "id": "section_signature_requirements_complete_the_cert",
+      "title": "Signature requirements. Complete the certification as indicated in",
+      "box": [
+        154,
+        448,
+        774,
+        469
+      ],
+      "page": 5,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.855,
+      "needs_review": false
+    },
+    {
+      "id": "section_what_name_and_number_to_give_the_request",
+      "title": "What Name and Number To Give the Requester",
+      "box": [
+        154,
+        1197,
+        820,
+        1227
+      ],
+      "page": 5,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.823,
+      "needs_review": false
+    },
+    {
+      "id": "section_to_reduce_your_risk",
+      "title": "To reduce your risk",
+      "box": [
+        898,
+        1362,
+        1081,
+        1383
+      ],
+      "page": 5,
+      "source": "layoutlm",
+      "reason": "layoutlm_header",
+      "confidence": 0.574,
+      "needs_review": true
+    }
+  ],
+  "fields": [
+    {
+      "id": "1 Name of entityindividual An entry is required For a sole proprietor or disregarded entity enter the owners name on line 1 and enter the businessdisregarded entitys name on line 2",
+      "label": "Name of entity/individual. An entry is required. entity’s name on line 2.)",
+      "label_box": [
+        250,
+        335,
+        622,
+        375
+      ],
+      "answer_box": [
+        212,
+        371,
+        1544,
+        420
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.777,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "1 Name of entityindividual An entry is required For a sole proprietor or disregarded entity enter the owners name on line 1 and enter the businessdisregarded entitys name on line 2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [
+        "1",
+        "Name of entity/individual. An entry is required. (For a sole proprietor or disregarded entity, enter the owner’s name on line 1, and enter the business/disregarded"
+      ],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "1 Name of entityindividual An entry is required For a sole proprietor or disregarded entity enter the owners name on line 1 and enter the businessdisregarded entitys name on line 2",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "1 Name of entity/individual. An entry is required. (For a sole proprietor or disregarded entity, enter the owner’s name on line 1, and enter the business/disregarded entity’s name on line 2.)",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              212,
+              371,
+              1544,
+              420
+            ],
+            "rect_pt": [
+              76.44,
+              640.68,
+              555.96,
+              658.56
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "name_of_entity_individual_an_entry_is_re"
+    },
+    {
+      "id": "2 Business namedisregarded entity name if different from above",
+      "label": "Business name/disregarded entity name, if different from above.",
+      "label_box": [
+        250,
+        428,
+        767,
+        446
+      ],
+      "answer_box": [
+        212,
+        441,
+        1545,
+        482
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.981,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "2 Business namedisregarded entity name if different from above",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [
+        "2"
+      ],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "2 Business namedisregarded entity name if different from above",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "2 Business name/disregarded entity name, if different from above.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              212,
+              441,
+              1545,
+              482
+            ],
+            "rect_pt": [
+              76.32,
+              618.36,
+              556.08,
+              633.12
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "business_name_disregarded_entity_name_if"
+    },
+    {
+      "id": "Compliance Act FATCA reporting",
+      "label": "4 Exemptions (codes apply only to Act code",
+      "label_box": [
+        1240,
+        492,
+        1523,
+        667
+      ],
+      "answer_box": [
+        1350,
+        666,
+        1546,
+        699
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.561,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Compliance Act FATCA reporting",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Compliance Act FATCA reporting",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Compliance Act (FATCA) reporting",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1350,
+              666,
+              1546,
+              699
+            ],
+            "rect_pt": [
+              486.0,
+              540.48,
+              556.44,
+              552.12
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "4_exemptions_codes_apply_only_to_act_cod"
+    },
+    {
+      "id": "C corporation",
+      "label": "Individual/sole proprietor",
+      "label_box": [
+        285,
+        549,
+        485,
+        567
+      ],
+      "answer_box": [
+        525,
+        545,
+        546,
+        567
+      ],
+      "type": "yes_no",
+      "source": "acroform",
+      "confidence": 0.986,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "C corporation",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "C corporation",
+        "field_type": "Btn",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "C corporation",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              525,
+              545,
+              546,
+              567
+            ],
+            "rect_pt": [
+              188.88,
+              588.0,
+              196.68,
+              595.92
+            ],
+            "export_value": "On",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "individual_sole_proprietor"
+    },
+    {
+      "id": "S corporation",
+      "label": "C corporation",
+      "label_box": [
+        560,
+        549,
+        671,
+        567
+      ],
+      "answer_box": [
+        711,
+        547,
+        730,
+        566
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.943,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "S corporation",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "S corporation",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "S corporation",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              711,
+              547,
+              730,
+              566
+            ],
+            "rect_pt": [
+              256.08,
+              588.36,
+              262.8,
+              595.2
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "c_corporation"
+    },
+    {
+      "id": "Partnership",
+      "label": "S corporation",
+      "label_box": [
+        746,
+        549,
+        855,
+        567
+      ],
+      "answer_box": [
+        895,
+        545,
+        917,
+        567
+      ],
+      "type": "yes_no",
+      "source": "acroform",
+      "confidence": 0.874,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Partnership",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Partnership",
+        "field_type": "Btn",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Partnership",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              895,
+              545,
+              917,
+              567
+            ],
+            "rect_pt": [
+              322.32,
+              588.0,
+              330.24,
+              595.92
+            ],
+            "export_value": "On",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "s_corporation"
+    },
+    {
+      "id": "Trustestate",
+      "label": "Partnership",
+      "label_box": [
+        931,
+        549,
+        1023,
+        567
+      ],
+      "answer_box": [
+        1064,
+        547,
+        1083,
+        566
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.619,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Trustestate",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Trustestate",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Trust/estate",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1064,
+              547,
+              1083,
+              566
+            ],
+            "rect_pt": [
+              383.04,
+              588.36,
+              389.76,
+              594.96
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "partnership"
+    },
+    {
+      "id": "undefined",
+      "label": "Trust/estate",
+      "label_box": [
+        1098,
+        549,
+        1194,
+        567
+      ],
+      "answer_box": [
+        1136,
+        571,
+        1212,
+        603
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.924,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "undefined",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "undefined",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "undefined",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1136,
+              571,
+              1212,
+              603
+            ],
+            "rect_pt": [
+              409.08,
+              574.8,
+              436.32,
+              586.44
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "trust_estate"
+    },
+    {
+      "id": "Individualsole proprietor+LLC Enter the tax classification C  C corporation S  S corporation P  Partnership",
+      "label": "no",
+      "label_box": [
+        180,
+        554,
+        201,
+        578
+      ],
+      "answer_box": [
+        249,
+        545,
+        271,
+        601
+      ],
+      "type": "choice",
+      "source": "acroform",
+      "confidence": 0.4,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": [
+        "Individualsole proprietor",
+        "LLC Enter the tax classification C  C corporation S  S corporation P  Partnership"
+      ],
+      "required": false,
+      "answer_method": "acroform_checkbox_group",
+      "options": [
+        "Individual/sole proprietor",
+        "LLC. Note: classification box Other for Enter (see Check the instructions) the tax the of tax classification the “LLC” classification LLC, box unless above of its it (C is owner. and, = a C disregarded corporation, in the entry entity. space, S = S A corporation, enter disregarded the appropriate P entity = Partnership) should code instead (C, S, . or check P) . for . the the . appropriate tax"
+      ],
+      "multiple": true,
+      "label_source": "nearby_text_left",
+      "label_alternatives": [],
+      "type_source": "independent_checkboxes",
+      "pdf": {
+        "name": null,
+        "field_type": "Btn",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "tooltip": null,
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [
+          "On",
+          "On"
+        ],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              249,
+              545,
+              271,
+              567
+            ],
+            "rect_pt": [
+              89.64,
+              588.0,
+              97.56,
+              595.92
+            ],
+            "export_value": "On",
+            "hidden": false
+          },
+          {
+            "page": 1,
+            "box": [
+              249,
+              579,
+              271,
+              601
+            ],
+            "rect_pt": [
+              89.64,
+              575.76,
+              97.56,
+              583.68
+            ],
+            "export_value": "On",
+            "hidden": false
+          }
+        ],
+        "members": [
+          {
+            "name": "Individualsole proprietor",
+            "option": "Individual/sole proprietor",
+            "export_value": "On",
+            "box": [
+              249,
+              545,
+              271,
+              567
+            ],
+            "read_only": false,
+            "required": false
+          },
+          {
+            "name": "LLC Enter the tax classification C  C corporation S  S corporation P  Partnership",
+            "option": "LLC. Note: classification box Other for Enter (see Check the instructions) the tax the of tax classification the “LLC” classification LLC, box unless above of its it (C is owner. and, = a C disregarded corporation, in the entry entity. space, S = S A corporation, enter disregarded the appropriate P entity = Partnership) should code instead (C, S, . or check P) . for . the the . appropriate tax",
+            "export_value": "On",
+            "box": [
+              249,
+              579,
+              271,
+              601
+            ],
+            "read_only": false,
+            "required": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "no"
+    },
+    {
+      "id": "Exempt payee code if any",
+      "label": "Exempt payee code (if any",
+      "label_box": null,
+      "answer_box": [
+        1461,
+        573,
+        1546,
+        606
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Exempt payee code if any",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Exempt payee code if any",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Exempt payee code (if any",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1461,
+              573,
+              1546,
+              606
+            ],
+            "rect_pt": [
+              525.84,
+              573.96,
+              556.44,
+              585.6
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "exempt_payee_code_if_any"
+    },
+    {
+      "id": "box for the tax classification of its owner",
+      "label": "box for the tax classification of its owner",
+      "label_box": null,
+      "answer_box": [
+        479,
+        666,
+        1212,
+        699
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "box for the tax classification of its owner",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "box for the tax classification of its owner",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "box for the tax classification of its owner",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              479,
+              666,
+              1212,
+              699
+            ],
+            "rect_pt": [
+              172.56,
+              540.48,
+              436.32,
+              552.12
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "box_for_the_tax_classification_of_its_ow"
+    },
+    {
+      "id": "Other see instructions",
+      "label": "Other (see instructions",
+      "label_box": null,
+      "answer_box": [
+        249,
+        673,
+        271,
+        695
+      ],
+      "type": "yes_no",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Other see instructions",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Other see instructions",
+        "field_type": "Btn",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Other (see instructions",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              249,
+              673,
+              271,
+              695
+            ],
+            "rect_pt": [
+              89.64,
+              541.92,
+              97.56,
+              549.84
+            ],
+            "export_value": "On",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "other_see_instructions"
+    },
+    {
+      "id": "Check Box5",
+      "label": ". check .",
+      "label_box": [
+        1112,
+        741,
+        1180,
+        780
+      ],
+      "answer_box": [
+        1184,
+        745,
+        1234,
+        795
+      ],
+      "type": "yes_no",
+      "source": "acroform",
+      "confidence": 0.4,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Check Box5",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "nearby_text_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Check Box5",
+        "field_type": "Btn",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": null,
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1184,
+              745,
+              1234,
+              795
+            ],
+            "rect_pt": [
+              426.11,
+              505.63,
+              444.11,
+              523.63
+            ],
+            "export_value": "Yes",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "check"
+    },
+    {
+      "id": "5 Address number street and apt or suite no See instructions",
+      "label": "Address (number, street, and apt. or suite no.).",
+      "label_box": [
+        250,
+        798,
+        626,
+        816
+      ],
+      "answer_box": [
+        212,
+        812,
+        1061,
+        853
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.955,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "5 Address number street and apt or suite no See instructions",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [
+        "5",
+        "cificepS",
+        "and this box you if are you providing have any this foreign form partners, to a partnership, owners, or trust, beneficiaries. or estate See in which instructions you have . an . ownership .",
+        ".",
+        ". interest, ."
+      ],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "5 Address number street and apt or suite no See instructions",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "5 Address (number, street, and apt. or suite no.). See instructions.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              212,
+              812,
+              1061,
+              853
+            ],
+            "rect_pt": [
+              76.32,
+              484.92,
+              381.96,
+              499.68
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "address_number_street_and_apt_or_suite_n"
+    },
+    {
+      "id": "Requesters name and address optional",
+      "label": "Requester’s name and address (optional)",
+      "label_box": [
+        1073,
+        798,
+        1404,
+        816
+      ],
+      "answer_box": [
+        1067,
+        814,
+        1543,
+        915
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.942,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Requesters name and address optional",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [
+        ". interest, .",
+        ". check .",
+        "."
+      ],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Requesters name and address optional",
+        "field_type": "Tx",
+        "flags": {
+          "multiline": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Requester’s name and address (optional)",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1067,
+              814,
+              1543,
+              915
+            ],
+            "rect_pt": [
+              384.0,
+              462.72,
+              555.36,
+              498.96
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "requester_s_name_and_address_optional"
+    },
+    {
+      "id": "6 City state and ZIP code",
+      "label": "City, state, and ZIP code",
+      "label_box": [
+        250,
+        860,
+        450,
+        878
+      ],
+      "answer_box": [
+        212,
+        874,
+        1061,
+        915
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.949,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "6 City state and ZIP code",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [
+        "6"
+      ],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "6 City state and ZIP code",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "6 City, state, and ZIP code",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              212,
+              874,
+              1061,
+              915
+            ],
+            "rect_pt": [
+              76.32,
+              462.72,
+              381.96,
+              477.36
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "city_state_and_zip_code"
+    },
+    {
+      "id": "7 List account numbers here optional",
+      "label": "List account number(s) here (optional)",
+      "label_box": [
+        250,
+        922,
+        554,
+        940
+      ],
+      "answer_box": [
+        212,
+        936,
+        1545,
+        976
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.87,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "7 List account numbers here optional",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [
+        "7"
+      ],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "7 List account numbers here optional",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "7 List account number(s) here (optional)",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              212,
+              936,
+              1545,
+              976
+            ],
+            "rect_pt": [
+              76.32,
+              440.52,
+              556.08,
+              455.16
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_identification_number_and_certification",
+      "key": "list_account_number_s_here_optional"
+    },
+    {
+      "id": "Social security number",
+      "label": "Social security number",
+      "label_box": null,
+      "answer_box": [
+        1342,
+        1010,
+        1544,
+        1034
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Social security number",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "Social security number",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Social security number",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1342,
+              1010,
+              1544,
+              1034
+            ],
+            "rect_pt": [
+              483.24,
+              419.88,
+              555.72,
+              428.52
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "social_security_number"
+    },
+    {
+      "id": "backup withholding For individuals this is generally your social security number SSN However for a",
+      "label": "backup withholding. For individuals, this is generally your social security number (SSN). However, for a",
+      "label_box": null,
+      "answer_box": [
+        1137,
+        1039,
+        1248,
+        1100
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "backup withholding For individuals this is generally your social security number SSN However for a",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "backup withholding For individuals this is generally your social security number SSN However for a",
+        "field_type": "Tx",
+        "flags": {
+          "comb": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "backup withholding. For individuals, this is generally your social security number (SSN). However, for a",
+        "max_length": 3,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1137,
+              1039,
+              1248,
+              1100
+            ],
+            "rect_pt": [
+              409.32,
+              395.88,
+              449.28,
+              417.84
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "backup_withholding_for_individuals_this"
+    },
+    {
+      "id": "undefined_2",
+      "label": "undefined",
+      "label_box": null,
+      "answer_box": [
+        1285,
+        1039,
+        1359,
+        1100
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "undefined_2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "undefined_2",
+        "field_type": "Tx",
+        "flags": {
+          "comb": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "undefined",
+        "max_length": 2,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1285,
+              1039,
+              1359,
+              1100
+            ],
+            "rect_pt": [
+              462.72,
+              395.88,
+              489.36,
+              417.84
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "undefined_2"
+    },
+    {
+      "id": "undefined_3",
+      "label": "undefined",
+      "label_box": null,
+      "answer_box": [
+        1396,
+        1039,
+        1545,
+        1100
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "undefined_3",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "undefined_3",
+        "field_type": "Tx",
+        "flags": {
+          "comb": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "undefined",
+        "max_length": 4,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1396,
+              1039,
+              1545,
+              1100
+            ],
+            "rect_pt": [
+              502.68,
+              395.88,
+              556.08,
+              417.84
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "undefined_3"
+    },
+    {
+      "id": "Employer identification number",
+      "label": "Employer identification number",
+      "label_box": null,
+      "answer_box": [
+        1137,
+        1163,
+        1211,
+        1223
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Employer identification number",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "Employer identification number",
+        "field_type": "Tx",
+        "flags": {
+          "comb": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Employer identification number",
+        "max_length": 2,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1137,
+              1163,
+              1211,
+              1223
+            ],
+            "rect_pt": [
+              409.32,
+              351.6,
+              435.96,
+              373.32
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "employer_identification_number"
+    },
+    {
+      "id": "undefined_4",
+      "label": "undefined",
+      "label_box": null,
+      "answer_box": [
+        1248,
+        1163,
+        1508,
+        1223
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "undefined_4",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "undefined_4",
+        "field_type": "Tx",
+        "flags": {
+          "comb": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "undefined",
+        "max_length": 7,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1248,
+              1163,
+              1508,
+              1223
+            ],
+            "rect_pt": [
+              449.28,
+              351.6,
+              542.76,
+              373.32
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "undefined_4"
+    },
+    {
+      "id": "Note If the account is in more than one name see the instructions for line 1 See also What Name and Number To Give the Requester for guidelines on whose number to enter",
+      "label": "Note: If the account is in more than one name, see the instructions for line 1. See also What Name and Number To Give the Requester for guidelines on whose number to enter.",
+      "label_box": null,
+      "answer_box": [
+        154,
+        1202,
+        1136,
+        1223
+      ],
+      "type": "number",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Note If the account is in more than one name see the instructions for line 1 See also What Name and Number To Give the Requester for guidelines on whose number to enter",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "Note If the account is in more than one name see the instructions for line 1 See also What Name and Number To Give the Requester for guidelines on whose number to enter",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Note: If the account is in more than one name, see the instructions for line 1. See also What Name and Number To Give the Requester for guidelines on whose number to enter.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              154,
+              1202,
+              1136,
+              1223
+            ],
+            "rect_pt": [
+              55.56,
+              351.6,
+              408.84,
+              359.28
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i",
+      "key": "note_if_the_account_is_in_more_than_one"
+    },
+    {
+      "id": "Sign Here",
+      "label": "Sign",
+      "label_box": [
+        154,
+        1571,
+        209,
+        1597
+      ],
+      "answer_box": [
+        212,
+        1567,
+        245,
+        1625
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.876,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Sign Here",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Sign Here",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Sign Here",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              212,
+              1567,
+              245,
+              1625
+            ],
+            "rect_pt": [
+              76.32,
+              207.0,
+              88.08,
+              227.88
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_ii",
+      "key": "sign"
+    },
+    {
+      "id": "Signature of US person Date",
+      "label": "Date",
+      "label_box": [
+        1054,
+        1602,
+        1095,
+        1620
+      ],
+      "answer_box": [
+        1094,
+        1567,
+        1544,
+        1625
+      ],
+      "type": "date",
+      "source": "acroform",
+      "confidence": 0.983,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 1,
+      "pdf_field_name": "Signature of US person Date",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "label_words",
+      "pdf": {
+        "name": "Signature of US person Date",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Signature of U.S. person Date",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 1,
+            "box": [
+              1094,
+              1567,
+              1544,
+              1625
+            ],
+            "rect_pt": [
+              393.84,
+              207.0,
+              555.84,
+              227.88
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_ii",
+      "key": "date"
+    },
+    {
+      "id": "THEN check the box for",
+      "label": "THEN check the box for . . .",
+      "label_box": null,
+      "answer_box": [
+        1213,
+        662,
+        1543,
+        699
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "THEN check the box for",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "THEN check the box for",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "THEN check the box for . . .",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1213,
+              662,
+              1543,
+              699
+            ],
+            "rect_pt": [
+              436.68,
+              540.48,
+              555.48,
+              553.68
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "then_check_the_box_for"
+    },
+    {
+      "id": "Corporation",
+      "label": "Corporation",
+      "label_box": null,
+      "answer_box": [
+        1012,
+        701,
+        1210,
+        729
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Corporation",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Corporation",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Corporation",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1012,
+              701,
+              1210,
+              729
+            ],
+            "rect_pt": [
+              364.32,
+              529.44,
+              435.48,
+              539.64
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "corporation"
+    },
+    {
+      "id": "Corporation_2",
+      "label": "Corporation.",
+      "label_box": null,
+      "answer_box": [
+        1335,
+        701,
+        1543,
+        729
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Corporation_2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Corporation_2",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Corporation.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1335,
+              701,
+              1543,
+              729
+            ],
+            "rect_pt": [
+              480.6,
+              529.44,
+              555.6,
+              539.64
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "corporation_2"
+    },
+    {
+      "id": "Individual or   Sole proprietorship",
+      "label": "Individual or Sole proprietorship",
+      "label_box": null,
+      "answer_box": [
+        1079,
+        733,
+        1209,
+        791
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Individual or   Sole proprietorship",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Individual or   Sole proprietorship",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Individual or   Sole proprietorship",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1079,
+              733,
+              1209,
+              791
+            ],
+            "rect_pt": [
+              388.44,
+              507.12,
+              435.12,
+              528.24
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "individual_or_sole_proprietorship"
+    },
+    {
+      "id": "Individualsole proprietor_2",
+      "label": "Individual/sole proprietor.",
+      "label_box": null,
+      "answer_box": [
+        1213,
+        752,
+        1543,
+        791
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Individualsole proprietor_2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Individualsole proprietor_2",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Individual/sole proprietor.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1213,
+              752,
+              1543,
+              791
+            ],
+            "rect_pt": [
+              436.68,
+              507.12,
+              555.48,
+              521.28
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "individual_sole_proprietor_2"
+    },
+    {
+      "id": "Partnership_3",
+      "label": "Partnership.",
+      "label_box": null,
+      "answer_box": [
+        1331,
+        948,
+        1543,
+        977
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Partnership_3",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Partnership_3",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Partnership.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1331,
+              948,
+              1543,
+              977
+            ],
+            "rect_pt": [
+              479.04,
+              440.4,
+              555.6,
+              450.72
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "partnership_2"
+    },
+    {
+      "id": "Partnership_2",
+      "label": "• Partnership",
+      "label_box": [
+        883,
+        953,
+        1010,
+        973
+      ],
+      "answer_box": [
+        1008,
+        948,
+        1210,
+        977
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.761,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Partnership_2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Partnership_2",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Partnership",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1008,
+              948,
+              1210,
+              977
+            ],
+            "rect_pt": [
+              362.88,
+              440.4,
+              435.48,
+              450.72
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "partnership_3"
+    },
+    {
+      "id": "Trustestate_3",
+      "label": "Trust/estate.",
+      "label_box": null,
+      "answer_box": [
+        1335,
+        979,
+        1543,
+        1007
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Trustestate_3",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Trustestate_3",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Trust/estate.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1335,
+              979,
+              1543,
+              1007
+            ],
+            "rect_pt": [
+              480.72,
+              429.6,
+              555.6,
+              439.56
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "trust_estate_2"
+    },
+    {
+      "id": "Trustestate_2",
+      "label": "• Trust/estate",
+      "label_box": [
+        883,
+        983,
+        1015,
+        1004
+      ],
+      "answer_box": [
+        1013,
+        979,
+        1210,
+        1007
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.708,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 3,
+      "pdf_field_name": "Trustestate_2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Trustestate_2",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Trust/estate",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 3,
+            "box": [
+              1013,
+              979,
+              1210,
+              1007
+            ],
+            "rect_pt": [
+              364.56,
+              429.6,
+              435.48,
+              439.56
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_what_is_fatca_reporting",
+      "key": "trust_estate_3"
+    },
+    {
+      "id": "IF the payment is for",
+      "label": "IF",
+      "label_box": [
+        154,
+        868,
+        173,
+        888
+      ],
+      "answer_box": [
+        155,
+        883,
+        486,
+        920
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.565,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 4,
+      "pdf_field_name": "IF the payment is for",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "IF the payment is for",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "IF the payment is for . . .",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 4,
+            "box": [
+              155,
+              883,
+              486,
+              920
+            ],
+            "rect_pt": [
+              55.68,
+              460.8,
+              175.08,
+              474.0
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_line_4_exemptions",
+      "key": "if"
+    },
+    {
+      "id": "Interest and dividend payments",
+      "label": "• Interest and dividend payments",
+      "label_box": [
+        160,
+        927,
+        471,
+        947
+      ],
+      "answer_box": [
+        155,
+        943,
+        486,
+        974
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.883,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 4,
+      "pdf_field_name": "Interest and dividend payments",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Interest and dividend payments",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Interest and dividend payments",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 4,
+            "box": [
+              155,
+              943,
+              486,
+              974
+            ],
+            "rect_pt": [
+              55.68,
+              441.36,
+              175.08,
+              452.64
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_line_4_exemptions",
+      "key": "interest_and_dividend_payments"
+    },
+    {
+      "id": "Broker transactions",
+      "label": "• Broker transactions",
+      "label_box": [
+        160,
+        981,
+        361,
+        1001
+      ],
+      "answer_box": [
+        157,
+        999,
+        484,
+        1144
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.848,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 4,
+      "pdf_field_name": "Broker transactions",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Broker transactions",
+        "field_type": "Tx",
+        "flags": {
+          "multiline": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Broker transactions",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 4,
+            "box": [
+              157,
+              999,
+              484,
+              1144
+            ],
+            "rect_pt": [
+              56.4,
+              380.16,
+              174.36,
+              432.48
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_line_4_exemptions",
+      "key": "broker_transactions"
+    },
+    {
+      "id": "Exempt payees 1 through 4",
+      "label": "payees",
+      "label_box": [
+        575,
+        1151,
+        641,
+        1171
+      ],
+      "answer_box": [
+        490,
+        1167,
+        822,
+        1198
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.627,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 4,
+      "pdf_field_name": "Exempt payees 1 through 4",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_above",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Exempt payees 1 through 4",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Exempt payees 1 through 4.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 4,
+            "box": [
+              490,
+              1167,
+              822,
+              1198
+            ],
+            "rect_pt": [
+              176.4,
+              360.72,
+              295.8,
+              372.0
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i_taxpayer_identification_number_ti",
+      "key": "payees"
+    },
+    {
+      "id": "Generally exempt payees 1 through 52",
+      "label": "Generally, exempt payees 1 through 5.2",
+      "label_box": null,
+      "answer_box": [
+        490,
+        1249,
+        822,
+        1280
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 4,
+      "pdf_field_name": "Generally exempt payees 1 through 52",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Generally exempt payees 1 through 52",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Generally, exempt payees 1 through 5.2",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 4,
+            "box": [
+              490,
+              1249,
+              822,
+              1280
+            ],
+            "rect_pt": [
+              176.4,
+              331.08,
+              295.8,
+              342.48
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i_taxpayer_identification_number_ti",
+      "key": "generally_exempt_payees_1_through_5_2"
+    },
+    {
+      "id": "Exempt payees 1 through 4_2",
+      "label": "Exempt payees 1 through 4.",
+      "label_box": null,
+      "answer_box": [
+        491,
+        1304,
+        821,
+        1357
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.5,
+      "needs_review": true,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 4,
+      "pdf_field_name": "Exempt payees 1 through 4_2",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "tooltip",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "Exempt payees 1 through 4_2",
+        "field_type": "Tx",
+        "flags": {},
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "Exempt payees 1 through 4.",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 4,
+            "box": [
+              491,
+              1304,
+              821,
+              1357
+            ],
+            "rect_pt": [
+              176.64,
+              303.48,
+              295.56,
+              322.68
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_part_i_taxpayer_identification_number_ti",
+      "key": "exempt_payees_1_through_4"
+    },
+    {
+      "id": "The owner Legal entity4 The corporation The organization The partnership The broker or nominee The public entity The trust",
+      "label": "broker or nominee",
+      "label_box": [
+        1280,
+        500,
+        1428,
+        518
+      ],
+      "answer_box": [
+        1428,
+        266,
+        1543,
+        752
+      ],
+      "type": "text",
+      "source": "acroform",
+      "confidence": 0.833,
+      "needs_review": false,
+      "editable": false,
+      "ask_user": true,
+      "skip_reason": null,
+      "hidden": false,
+      "page": 5,
+      "pdf_field_name": "The owner Legal entity4 The corporation The organization The partnership The broker or nominee The public entity The trust",
+      "required": false,
+      "answer_method": "acroform_widget",
+      "options": [],
+      "label_source": "layoutlm_left",
+      "label_alternatives": [],
+      "type_source": "pdf_field",
+      "pdf": {
+        "name": "The owner Legal entity4 The corporation The organization The partnership The broker or nominee The public entity The trust",
+        "field_type": "Tx",
+        "flags": {
+          "multiline": true
+        },
+        "required": false,
+        "read_only": false,
+        "calculated": false,
+        "tooltip": "The owner Legal entity4 The corporation The organization The partnership The broker or nominee The public entity The trust",
+        "max_length": null,
+        "default_value": null,
+        "value": null,
+        "option_values": [],
+        "format_script": null,
+        "widgets": [
+          {
+            "page": 5,
+            "box": [
+              1428,
+              266,
+              1543,
+              752
+            ],
+            "rect_pt": [
+              514.08,
+              521.16,
+              555.36,
+              696.36
+            ],
+            "export_value": "BBox",
+            "hidden": false
+          }
+        ]
+      },
+      "section": "section_signature_requirements_complete_the_cert",
+      "key": "broker_or_nominee"
+    }
+  ]
+}

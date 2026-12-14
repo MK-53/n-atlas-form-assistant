@@ -1,0 +1,2036 @@
+[
+  {
+    "text": "Card/PIN Release Form",
+    "box": [
+      104,
+      119,
+      516,
+      158
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Card/PIN",
+        "box": [
+          104,
+          119,
+          263,
+          158
+        ]
+      },
+      {
+        "text": "Release",
+        "box": [
+          274,
+          119,
+          412,
+          158
+        ]
+      },
+      {
+        "text": "Form",
+        "box": [
+          423,
+          119,
+          516,
+          158
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Guaranty Trust Bank Ltd",
+    "box": [
+      978,
+      232,
+      1167,
+      249
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Guaranty",
+        "box": [
+          978,
+          232,
+          1051,
+          249
+        ]
+      },
+      {
+        "text": "Trust",
+        "box": [
+          1055,
+          232,
+          1094,
+          249
+        ]
+      },
+      {
+        "text": "Bank",
+        "box": [
+          1098,
+          232,
+          1137,
+          249
+        ]
+      },
+      {
+        "text": "Ltd",
+        "box": [
+          1142,
+          232,
+          1167,
+          249
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Date",
+    "box": [
+      100,
+      292,
+      162,
+      320
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Date",
+        "box": [
+          100,
+          292,
+          162,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "text": "BVN:",
+    "box": [
+      523,
+      292,
+      587,
+      320
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "BVN:",
+        "box": [
+          523,
+          292,
+          587,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Day",
+    "box": [
+      201,
+      312,
+      250,
+      340
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Day",
+        "box": [
+          201,
+          312,
+          250,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Month",
+    "box": [
+      273,
+      312,
+      361,
+      340
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Month",
+        "box": [
+          273,
+          312,
+          361,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Year",
+    "box": [
+      408,
+      312,
+      466,
+      340
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Year",
+        "box": [
+          408,
+          312,
+          466,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Customer Details",
+    "box": [
+      100,
+      392,
+      319,
+      420
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Customer",
+        "box": [
+          100,
+          392,
+          224,
+          420
+        ]
+      },
+      {
+        "text": "Details",
+        "box": [
+          231,
+          392,
+          319,
+          420
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Please tick required section as appropriate",
+    "box": [
+      508,
+      392,
+      1056,
+      420
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Please",
+        "box": [
+          508,
+          392,
+          588,
+          420
+        ]
+      },
+      {
+        "text": "tick",
+        "box": [
+          596,
+          392,
+          642,
+          420
+        ]
+      },
+      {
+        "text": "required",
+        "box": [
+          650,
+          392,
+          761,
+          420
+        ]
+      },
+      {
+        "text": "section",
+        "box": [
+          769,
+          392,
+          860,
+          420
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          868,
+          392,
+          894,
+          420
+        ]
+      },
+      {
+        "text": "appropriate",
+        "box": [
+          902,
+          392,
+          1056,
+          420
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Account No.:",
+    "box": [
+      100,
+      492,
+      267,
+      520
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Account",
+        "box": [
+          100,
+          492,
+          206,
+          520
+        ]
+      },
+      {
+        "text": "No.:",
+        "box": [
+          214,
+          492,
+          267,
+          520
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Releasing Branch:",
+    "box": [
+      700,
+      492,
+      929,
+      520
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Releasing",
+        "box": [
+          700,
+          492,
+          824,
+          520
+        ]
+      },
+      {
+        "text": "Branch:",
+        "box": [
+          831,
+          492,
+          929,
+          520
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Account Name:",
+    "box": [
+      100,
+      559,
+      298,
+      587
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Account",
+        "box": [
+          100,
+          559,
+          206,
+          587
+        ]
+      },
+      {
+        "text": "Name:",
+        "box": [
+          214,
+          559,
+          298,
+          587
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Card Type:",
+    "box": [
+      100,
+      631,
+      235,
+      659
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Card",
+        "box": [
+          100,
+          631,
+          160,
+          659
+        ]
+      },
+      {
+        "text": "Type:",
+        "box": [
+          168,
+          631,
+          235,
+          659
+        ]
+      }
+    ]
+  },
+  {
+    "text": "MasterCard Dollar",
+    "box": [
+      282,
+      631,
+      518,
+      659
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "MasterCard",
+        "box": [
+          282,
+          631,
+          432,
+          659
+        ]
+      },
+      {
+        "text": "Dollar",
+        "box": [
+          439,
+          631,
+          518,
+          659
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PIN Type:",
+    "box": [
+      680,
+      631,
+      799,
+      659
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PIN",
+        "box": [
+          680,
+          631,
+          723,
+          659
+        ]
+      },
+      {
+        "text": "Type:",
+        "box": [
+          731,
+          631,
+          799,
+          659
+        ]
+      }
+    ]
+  },
+  {
+    "text": "MasterCard Dollar",
+    "box": [
+      822,
+      631,
+      1058,
+      659
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "MasterCard",
+        "box": [
+          822,
+          631,
+          972,
+          659
+        ]
+      },
+      {
+        "text": "Dollar",
+        "box": [
+          979,
+          631,
+          1058,
+          659
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Visa Card Dollar",
+    "box": [
+      285,
+      687,
+      492,
+      714
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Visa",
+        "box": [
+          285,
+          687,
+          337,
+          714
+        ]
+      },
+      {
+        "text": "Card",
+        "box": [
+          345,
+          687,
+          405,
+          714
+        ]
+      },
+      {
+        "text": "Dollar",
+        "box": [
+          413,
+          687,
+          492,
+          714
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Visa Card Dollar",
+    "box": [
+      824,
+      687,
+      1030,
+      714
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Visa",
+        "box": [
+          824,
+          687,
+          876,
+          714
+        ]
+      },
+      {
+        "text": "Card",
+        "box": [
+          884,
+          687,
+          944,
+          714
+        ]
+      },
+      {
+        "text": "Dollar",
+        "box": [
+          952,
+          687,
+          1030,
+          714
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Naira MasterCard",
+    "box": [
+      285,
+      742,
+      512,
+      770
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Naira",
+        "box": [
+          285,
+          742,
+          355,
+          770
+        ]
+      },
+      {
+        "text": "MasterCard",
+        "box": [
+          363,
+          742,
+          512,
+          770
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Naira MasterCard",
+    "box": [
+      829,
+      742,
+      1056,
+      770
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Naira",
+        "box": [
+          829,
+          742,
+          899,
+          770
+        ]
+      },
+      {
+        "text": "MasterCard",
+        "box": [
+          906,
+          742,
+          1056,
+          770
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Proxy Details (For card collection only)",
+    "box": [
+      100,
+      809,
+      594,
+      837
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Proxy",
+        "box": [
+          100,
+          809,
+          171,
+          837
+        ]
+      },
+      {
+        "text": "Details",
+        "box": [
+          179,
+          809,
+          267,
+          837
+        ]
+      },
+      {
+        "text": "(For",
+        "box": [
+          275,
+          809,
+          325,
+          837
+        ]
+      },
+      {
+        "text": "card",
+        "box": [
+          333,
+          809,
+          389,
+          837
+        ]
+      },
+      {
+        "text": "collection",
+        "box": [
+          396,
+          809,
+          521,
+          837
+        ]
+      },
+      {
+        "text": "only)",
+        "box": [
+          529,
+          809,
+          594,
+          837
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Please tick required section as appropriate",
+    "box": [
+      671,
+      809,
+      1161,
+      837
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Please",
+        "box": [
+          671,
+          809,
+          745,
+          837
+        ]
+      },
+      {
+        "text": "tick",
+        "box": [
+          750,
+          809,
+          792,
+          837
+        ]
+      },
+      {
+        "text": "required",
+        "box": [
+          797,
+          809,
+          898,
+          837
+        ]
+      },
+      {
+        "text": "section",
+        "box": [
+          903,
+          809,
+          986,
+          837
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          991,
+          809,
+          1016,
+          837
+        ]
+      },
+      {
+        "text": "appropriate",
+        "box": [
+          1021,
+          809,
+          1161,
+          837
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Please complete if you are picking on behalf of the account holder",
+    "box": [
+      100,
+      876,
+      963,
+      903
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Please",
+        "box": [
+          100,
+          876,
+          180,
+          903
+        ]
+      },
+      {
+        "text": "complete",
+        "box": [
+          188,
+          876,
+          308,
+          903
+        ]
+      },
+      {
+        "text": "if",
+        "box": [
+          316,
+          876,
+          335,
+          903
+        ]
+      },
+      {
+        "text": "you",
+        "box": [
+          342,
+          876,
+          390,
+          903
+        ]
+      },
+      {
+        "text": "are",
+        "box": [
+          398,
+          876,
+          440,
+          903
+        ]
+      },
+      {
+        "text": "picking",
+        "box": [
+          447,
+          876,
+          542,
+          903
+        ]
+      },
+      {
+        "text": "on",
+        "box": [
+          549,
+          876,
+          583,
+          903
+        ]
+      },
+      {
+        "text": "behalf",
+        "box": [
+          591,
+          876,
+          674,
+          903
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          682,
+          876,
+          710,
+          903
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          718,
+          876,
+          761,
+          903
+        ]
+      },
+      {
+        "text": "account",
+        "box": [
+          769,
+          876,
+          870,
+          903
+        ]
+      },
+      {
+        "text": "holder",
+        "box": [
+          878,
+          876,
+          963,
+          903
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Proxy Name:",
+    "box": [
+      100,
+      942,
+      262,
+      970
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Proxy",
+        "box": [
+          100,
+          942,
+          171,
+          970
+        ]
+      },
+      {
+        "text": "Name:",
+        "box": [
+          179,
+          942,
+          262,
+          970
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Phone No. :",
+    "box": [
+      100,
+      1009,
+      250,
+      1037
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Phone",
+        "box": [
+          100,
+          1009,
+          182,
+          1037
+        ]
+      },
+      {
+        "text": "No.",
+        "box": [
+          190,
+          1009,
+          234,
+          1037
+        ]
+      },
+      {
+        "text": ":",
+        "box": [
+          242,
+          1009,
+          250,
+          1037
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Declaration:",
+    "box": [
+      100,
+      1081,
+      258,
+      1109
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Declaration:",
+        "box": [
+          100,
+          1081,
+          258,
+          1109
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I hereby confirm that I picked up Card and/or PIN (Personal Identification Num-",
+    "box": [
+      100,
+      1120,
+      1167,
+      1148
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          100,
+          1120,
+          108,
+          1148
+        ]
+      },
+      {
+        "text": "hereby",
+        "box": [
+          119,
+          1120,
+          209,
+          1148
+        ]
+      },
+      {
+        "text": "confirm",
+        "box": [
+          220,
+          1120,
+          320,
+          1148
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          332,
+          1120,
+          386,
+          1148
+        ]
+      },
+      {
+        "text": "I",
+        "box": [
+          397,
+          1120,
+          405,
+          1148
+        ]
+      },
+      {
+        "text": "picked",
+        "box": [
+          416,
+          1120,
+          501,
+          1148
+        ]
+      },
+      {
+        "text": "up",
+        "box": [
+          512,
+          1120,
+          546,
+          1148
+        ]
+      },
+      {
+        "text": "Card",
+        "box": [
+          558,
+          1120,
+          618,
+          1148
+        ]
+      },
+      {
+        "text": "and/or",
+        "box": [
+          629,
+          1120,
+          714,
+          1148
+        ]
+      },
+      {
+        "text": "PIN",
+        "box": [
+          725,
+          1120,
+          769,
+          1148
+        ]
+      },
+      {
+        "text": "(Personal",
+        "box": [
+          780,
+          1120,
+          899,
+          1148
+        ]
+      },
+      {
+        "text": "Identification",
+        "box": [
+          910,
+          1120,
+          1085,
+          1148
+        ]
+      },
+      {
+        "text": "Num-",
+        "box": [
+          1096,
+          1120,
+          1167,
+          1148
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ber) with the account details above. I undertake absolute responsibility for",
+    "box": [
+      100,
+      1153,
+      1167,
+      1181
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ber)",
+        "box": [
+          100,
+          1153,
+          153,
+          1181
+        ]
+      },
+      {
+        "text": "with",
+        "box": [
+          170,
+          1153,
+          229,
+          1181
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          246,
+          1153,
+          290,
+          1181
+        ]
+      },
+      {
+        "text": "account",
+        "box": [
+          307,
+          1153,
+          409,
+          1181
+        ]
+      },
+      {
+        "text": "details",
+        "box": [
+          427,
+          1153,
+          512,
+          1181
+        ]
+      },
+      {
+        "text": "above.",
+        "box": [
+          529,
+          1153,
+          616,
+          1181
+        ]
+      },
+      {
+        "text": "I",
+        "box": [
+          633,
+          1153,
+          641,
+          1181
+        ]
+      },
+      {
+        "text": "undertake",
+        "box": [
+          659,
+          1153,
+          793,
+          1181
+        ]
+      },
+      {
+        "text": "absolute",
+        "box": [
+          811,
+          1153,
+          922,
+          1181
+        ]
+      },
+      {
+        "text": "responsibility",
+        "box": [
+          939,
+          1153,
+          1111,
+          1181
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          1128,
+          1153,
+          1167,
+          1181
+        ]
+      }
+    ]
+  },
+  {
+    "text": "safeguarding my card and PIN and relieve the bank from any liability aris-",
+    "box": [
+      100,
+      1187,
+      1167,
+      1215
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "safeguarding",
+        "box": [
+          100,
+          1187,
+          271,
+          1215
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          289,
+          1187,
+          327,
+          1215
+        ]
+      },
+      {
+        "text": "card",
+        "box": [
+          344,
+          1187,
+          400,
+          1215
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          417,
+          1187,
+          466,
+          1215
+        ]
+      },
+      {
+        "text": "PIN",
+        "box": [
+          483,
+          1187,
+          527,
+          1215
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          544,
+          1187,
+          593,
+          1215
+        ]
+      },
+      {
+        "text": "relieve",
+        "box": [
+          610,
+          1187,
+          697,
+          1215
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          714,
+          1187,
+          757,
+          1215
+        ]
+      },
+      {
+        "text": "bank",
+        "box": [
+          774,
+          1187,
+          839,
+          1215
+        ]
+      },
+      {
+        "text": "from",
+        "box": [
+          856,
+          1187,
+          920,
+          1215
+        ]
+      },
+      {
+        "text": "any",
+        "box": [
+          937,
+          1187,
+          983,
+          1215
+        ]
+      },
+      {
+        "text": "liability",
+        "box": [
+          1000,
+          1187,
+          1096,
+          1215
+        ]
+      },
+      {
+        "text": "aris-",
+        "box": [
+          1113,
+          1187,
+          1167,
+          1215
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ing from unauthorized access on my account except where it is proven that",
+    "box": [
+      100,
+      1220,
+      1167,
+      1248
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ing",
+        "box": [
+          100,
+          1220,
+          142,
+          1248
+        ]
+      },
+      {
+        "text": "from",
+        "box": [
+          157,
+          1220,
+          220,
+          1248
+        ]
+      },
+      {
+        "text": "unauthorized",
+        "box": [
+          236,
+          1220,
+          412,
+          1248
+        ]
+      },
+      {
+        "text": "access",
+        "box": [
+          427,
+          1220,
+          505,
+          1248
+        ]
+      },
+      {
+        "text": "on",
+        "box": [
+          520,
+          1220,
+          554,
+          1248
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          569,
+          1220,
+          608,
+          1248
+        ]
+      },
+      {
+        "text": "account",
+        "box": [
+          623,
+          1220,
+          725,
+          1248
+        ]
+      },
+      {
+        "text": "except",
+        "box": [
+          741,
+          1220,
+          826,
+          1248
+        ]
+      },
+      {
+        "text": "where",
+        "box": [
+          841,
+          1220,
+          923,
+          1248
+        ]
+      },
+      {
+        "text": "it",
+        "box": [
+          938,
+          1220,
+          957,
+          1248
+        ]
+      },
+      {
+        "text": "is",
+        "box": [
+          972,
+          1220,
+          991,
+          1248
+        ]
+      },
+      {
+        "text": "proven",
+        "box": [
+          1006,
+          1220,
+          1097,
+          1248
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          1113,
+          1220,
+          1167,
+          1248
+        ]
+      }
+    ]
+  },
+  {
+    "text": "the fraud arose as a direct result of the Bank’s gross negligence or misconduct.",
+    "box": [
+      100,
+      1253,
+      1167,
+      1281
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "the",
+        "box": [
+          100,
+          1253,
+          143,
+          1281
+        ]
+      },
+      {
+        "text": "fraud",
+        "box": [
+          155,
+          1253,
+          226,
+          1281
+        ]
+      },
+      {
+        "text": "arose",
+        "box": [
+          238,
+          1253,
+          307,
+          1281
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          319,
+          1253,
+          345,
+          1281
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          357,
+          1253,
+          372,
+          1281
+        ]
+      },
+      {
+        "text": "direct",
+        "box": [
+          384,
+          1253,
+          458,
+          1281
+        ]
+      },
+      {
+        "text": "result",
+        "box": [
+          469,
+          1253,
+          542,
+          1281
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          554,
+          1253,
+          581,
+          1281
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          593,
+          1253,
+          636,
+          1281
+        ]
+      },
+      {
+        "text": "Bank’s",
+        "box": [
+          648,
+          1253,
+          730,
+          1281
+        ]
+      },
+      {
+        "text": "gross",
+        "box": [
+          741,
+          1253,
+          808,
+          1281
+        ]
+      },
+      {
+        "text": "negligence",
+        "box": [
+          819,
+          1253,
+          962,
+          1281
+        ]
+      },
+      {
+        "text": "or",
+        "box": [
+          973,
+          1253,
+          1001,
+          1281
+        ]
+      },
+      {
+        "text": "misconduct.",
+        "box": [
+          1013,
+          1253,
+          1167,
+          1281
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Authorized Signatory",
+    "box": [
+      200,
+      1420,
+      478,
+      1448
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Authorized",
+        "box": [
+          200,
+          1420,
+          347,
+          1448
+        ]
+      },
+      {
+        "text": "Signatory",
+        "box": [
+          354,
+          1420,
+          478,
+          1448
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Authorized Signatory",
+    "box": [
+      800,
+      1420,
+      1078,
+      1448
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Authorized",
+        "box": [
+          800,
+          1420,
+          947,
+          1448
+        ]
+      },
+      {
+        "text": "Signatory",
+        "box": [
+          955,
+          1420,
+          1078,
+          1448
+        ]
+      }
+    ]
+  },
+  {
+    "text": "*Please note that a fee of N1,000 will apply for your Naira Debit Card.",
+    "box": [
+      100,
+      1487,
+      1008,
+      1515
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "*Please",
+        "box": [
+          100,
+          1487,
+          196,
+          1515
+        ]
+      },
+      {
+        "text": "note",
+        "box": [
+          204,
+          1487,
+          264,
+          1515
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          271,
+          1487,
+          326,
+          1515
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          333,
+          1487,
+          349,
+          1515
+        ]
+      },
+      {
+        "text": "fee",
+        "box": [
+          356,
+          1487,
+          398,
+          1515
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          406,
+          1487,
+          434,
+          1515
+        ]
+      },
+      {
+        "text": "N1,000",
+        "box": [
+          441,
+          1487,
+          531,
+          1515
+        ]
+      },
+      {
+        "text": "will",
+        "box": [
+          539,
+          1487,
+          585,
+          1515
+        ]
+      },
+      {
+        "text": "apply",
+        "box": [
+          593,
+          1487,
+          664,
+          1515
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          671,
+          1487,
+          710,
+          1515
+        ]
+      },
+      {
+        "text": "your",
+        "box": [
+          718,
+          1487,
+          776,
+          1515
+        ]
+      },
+      {
+        "text": "Naira",
+        "box": [
+          784,
+          1487,
+          854,
+          1515
+        ]
+      },
+      {
+        "text": "Debit",
+        "box": [
+          861,
+          1487,
+          932,
+          1515
+        ]
+      },
+      {
+        "text": "Card.",
+        "box": [
+          940,
+          1487,
+          1008,
+          1515
+        ]
+      }
+    ]
+  },
+  {
+    "text": "GTCO",
+    "box": [
+      1044,
+      146,
+      1165,
+      214
+    ],
+    "score": 0.9996827840805054,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "For Official Use",
+    "box": [
+      106,
+      110,
+      303,
+      138
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "For",
+        "box": [
+          106,
+          110,
+          147,
+          138
+        ]
+      },
+      {
+        "text": "Official",
+        "box": [
+          155,
+          110,
+          249,
+          138
+        ]
+      },
+      {
+        "text": "Use",
+        "box": [
+          256,
+          110,
+          303,
+          138
+        ]
+      }
+    ]
+  },
+  {
+    "text": "CIS:",
+    "box": [
+      106,
+      227,
+      152,
+      255
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "CIS:",
+        "box": [
+          106,
+          227,
+          152,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "text": "OPS Head:",
+    "box": [
+      637,
+      227,
+      771,
+      255
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "OPS",
+        "box": [
+          637,
+          227,
+          688,
+          255
+        ]
+      },
+      {
+        "text": "Head:",
+        "box": [
+          695,
+          227,
+          771,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Name/Signature/Date",
+    "box": [
+      252,
+      260,
+      530,
+      288
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Name/Signature/Date",
+        "box": [
+          252,
+          260,
+          530,
+          288
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Name/Signature/Date",
+    "box": [
+      829,
+      260,
+      1107,
+      288
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Name/Signature/Date",
+        "box": [
+          829,
+          260,
+          1107,
+          288
+        ]
+      }
+    ]
+  }
+]

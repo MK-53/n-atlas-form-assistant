@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+samples/*_boxes*.png
+samples/*_fields*.json
+samples/*_ocr.json
+samples/real/*.pdf
+models/
+*.xlsx
+
+# scripts/run_corpus.py output
+corpus_out/
+corpus_summary.csv
+
+# voice_answers.py output
+answers_report.json
+answers_audio/
+
+# Local web UI: per-session uploads, answers and filled PDFs (deleted automatically)
+.sessions/
+
+# python -m evaluation: per-run details (history.csv is kept)
+evaluation/results/*/
+
+# The supervisor's working log is kept locally, not in the repository
+REPORT.md

@@ -1,0 +1,32 @@
+# Versions installed in .venv (Python 3.11.9, Windows 11, CPU) when this file was written.
+# Install: .venv\Scripts\python.exe -m pip install -r requirements.txt
+# The model files are not installed by pip; see README section 4.
+
+# Stage 1: reading PDFs, OCR, layout
+numpy==2.3.5
+opencv-contrib-python==4.10.0.84
+pillow==13.0.0
+pypdf==6.21.3
+pdfplumber==0.11.10
+pypdfium2==5.14.0
+pymupdf==2.0
+paddlepaddle==3.2.2
+paddleocr==3.7.0
+torch==2.14.1
+transformers==5.21.0
+huggingface_hub==2.3.0
+
+# Stage 4: N-ATLaS on CPU
+llama_cpp_python==0.3.36
+
+# Spoken answers: Hausa ASR, microphone
+sounddevice==0.5.6
+soundfile==0.14.0
+# Optional noise reduction before ASR (off by default: asr.py --denoise or ASR_DENOISE=1); pulls scipy
+noisereduce==3.0.3
+
+# Local web UI (python -m ui)
+fastapi==0.162.0
+uvicorn==0.54.0
+python-multipart==0.0.33
+httpx==0.28.1

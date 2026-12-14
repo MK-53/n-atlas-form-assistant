@@ -1,0 +1,71 @@
+/* Print stylesheet for the N-ATLAS code guide (built with build_guide.py, headless Chrome). */
+@page {
+  size: A4;
+  margin: 16mm 16mm 16mm 16mm;
+  @top-right { content: "N-ATLAS Form Assistant · Code guide"; font: 8pt "Segoe UI", sans-serif; color: #6b7280; }
+  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8.5pt "Segoe UI", sans-serif; color: #374151; }
+}
+@page :first {
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+
+:root { --ink: #1f2937; --accent: #1d3557; --muted: #6b7280; --line: #d1d5db; --tint: #f3f5f8; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
+  font-size: 10pt; line-height: 1.42; color: var(--ink); background: #fff; margin: 0;
+}
+h1, h2, h3, h4 { color: var(--accent); line-height: 1.2; break-after: avoid; }
+h1 { font-size: 26pt; margin: 0 0 6mm; }
+h2 { font-size: 17pt; margin: 0 0 4mm; padding-bottom: 2mm; border-bottom: 1.5px solid var(--accent); }
+h2.chapter { margin-top: 9mm; }
+h2.newpage { break-before: page; margin-top: 0; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm; }
+h4 { font-size: 10.8pt; margin: 4mm 0 1.5mm; }
+p { margin: 0 0 2.6mm; }
+ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
+li { margin: 0 0 1mm; }
+a { color: var(--accent); text-decoration: none; }
+code, pre, .mono { font-family: "Cascadia Mono", Consolas, monospace; }
+code { font-size: 9pt; background: var(--tint); padding: 0 1mm; border-radius: 2px; }
+pre {
+  font-size: 8pt; line-height: 1.32; background: var(--tint); border-left: 3px solid var(--accent);
+  padding: 2.2mm 3mm; margin: 0 0 1.5mm; white-space: pre-wrap; overflow-wrap: anywhere; break-inside: avoid;
+}
+pre code { background: none; padding: 0; font-size: inherit; }
+.src { font-size: 8pt; color: var(--muted); margin: 0 0 1mm; break-after: avoid; }
+.explain { margin: 0 0 3.5mm; }
+.explain::before { content: "In plain words: "; font-weight: 600; color: var(--accent); }
+table { border-collapse: collapse; width: 100%; margin: 0 0 3.5mm; font-size: 8.9pt; break-inside: auto; }
+th, td { border: 1px solid var(--line); padding: 1.2mm 1.8mm; text-align: left; vertical-align: top; }
+th { background: var(--tint); color: var(--accent); }
+tr { break-inside: avoid; }
+tr:first-child { break-after: avoid; }
+td code, th code { font-size: 8.4pt; }
+.note { border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 2mm 3mm; margin: 0 0 3.5mm; break-inside: avoid; }
+.note p:last-child { margin-bottom: 0; }
+.term { font-weight: 600; }
+figure { margin: 2mm 0 4mm; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; border: 1px solid var(--line); }
+figure.plain img { border: none; }
+figcaption { font-size: 8.8pt; color: var(--muted); margin-top: 1.5mm; }
+.io { display: grid; grid-template-columns: 26mm 1fr; gap: 0.8mm 3mm; margin: 0 0 3.5mm; font-size: 9.8pt; break-inside: avoid; }
+.io b { color: var(--accent); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+/* cover */
+.cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; break-after: page; }
+.cover .kicker { font-size: 11pt; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; margin-bottom: 3mm; }
+.cover .sub { font-size: 13pt; max-width: 140mm; }
+.cover .meta { margin-top: 18mm; font-size: 9.5pt; color: var(--muted); }
+.cover .rule { width: 40mm; border-top: 3px solid var(--accent); margin: 8mm 0; }
+
+/* table of contents */
+.toc { margin-bottom: 8mm; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc li { display: flex; align-items: baseline; margin: 0 0 1.6mm; }
+.toc li.sub { padding-left: 7mm; font-size: 9.6pt; margin-bottom: 1mm; }
+.toc li a { color: var(--ink); }
+.toc li .dots { flex: 1; border-bottom: 1px dotted #9ca3af; margin: 0 2mm; transform: translateY(-1mm); }
+.toc li .pg { min-width: 6mm; text-align: right; font-variant-numeric: tabular-nums; }

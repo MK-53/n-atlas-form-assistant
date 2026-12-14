@@ -1,0 +1,4036 @@
+[
+  {
+    "text": "PLEASE NOTE: THIS FORM IS NOT FOR SALE. REPORT ANY SUCH PRACTICE TO: 0700-CALL-NIMC (0700-225-5646)",
+    "box": [
+      103,
+      8,
+      1134,
+      30
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PLEASE",
+        "box": [
+          103,
+          8,
+          171,
+          30
+        ]
+      },
+      {
+        "text": "NOTE:",
+        "box": [
+          176,
+          8,
+          233,
+          30
+        ]
+      },
+      {
+        "text": "THIS",
+        "box": [
+          238,
+          8,
+          280,
+          30
+        ]
+      },
+      {
+        "text": "FORM",
+        "box": [
+          285,
+          8,
+          342,
+          30
+        ]
+      },
+      {
+        "text": "IS",
+        "box": [
+          347,
+          8,
+          363,
+          30
+        ]
+      },
+      {
+        "text": "NOT",
+        "box": [
+          368,
+          8,
+          409,
+          30
+        ]
+      },
+      {
+        "text": "FOR",
+        "box": [
+          414,
+          8,
+          452,
+          30
+        ]
+      },
+      {
+        "text": "SALE.",
+        "box": [
+          457,
+          8,
+          507,
+          30
+        ]
+      },
+      {
+        "text": "REPORT",
+        "box": [
+          512,
+          8,
+          586,
+          30
+        ]
+      },
+      {
+        "text": "ANY",
+        "box": [
+          590,
+          8,
+          630,
+          30
+        ]
+      },
+      {
+        "text": "SUCH",
+        "box": [
+          635,
+          8,
+          686,
+          30
+        ]
+      },
+      {
+        "text": "PRACTICE",
+        "box": [
+          691,
+          8,
+          780,
+          30
+        ]
+      },
+      {
+        "text": "TO:",
+        "box": [
+          785,
+          8,
+          817,
+          30
+        ]
+      },
+      {
+        "text": "0700-CALL-NIMC",
+        "box": [
+          822,
+          8,
+          978,
+          30
+        ]
+      },
+      {
+        "text": "(0700-225-5646)",
+        "box": [
+          982,
+          8,
+          1134,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ANY PHYSICAL CHALLENGES?",
+    "box": [
+      642,
+      1979,
+      1023,
+      2004
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ANY",
+        "box": [
+          642,
+          1979,
+          695,
+          2004
+        ]
+      },
+      {
+        "text": "PHYSICAL",
+        "box": [
+          702,
+          1979,
+          828,
+          2004
+        ]
+      },
+      {
+        "text": "CHALLENGES?",
+        "box": [
+          835,
+          1979,
+          1023,
+          2004
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I",
+    "box": [
+      1343,
+      1980,
+      1348,
+      1999
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          1343,
+          1980,
+          1348,
+          1999
+        ]
+      }
+    ]
+  },
+  {
+    "text": "BLIND",
+    "box": [
+      139,
+      2021,
+      204,
+      2048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "BLIND",
+        "box": [
+          139,
+          2021,
+          204,
+          2048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "DEAF",
+    "box": [
+      356,
+      2021,
+      413,
+      2048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "DEAF",
+        "box": [
+          356,
+          2021,
+          413,
+          2048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "DUMB",
+    "box": [
+      565,
+      2021,
+      635,
+      2048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "DUMB",
+        "box": [
+          565,
+          2021,
+          635,
+          2048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PARALYZED",
+    "box": [
+      740,
+      2021,
+      864,
+      2048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PARALYZED",
+        "box": [
+          740,
+          2021,
+          864,
+          2048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "OTHERS",
+    "box": [
+      954,
+      2021,
+      1040,
+      2048
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "OTHERS",
+        "box": [
+          954,
+          2021,
+          1040,
+          2048
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ABOUT TH E CARD",
+    "box": [
+      708,
+      2070,
+      946,
+      2096
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ABOUT",
+        "box": [
+          708,
+          2070,
+          801,
+          2096
+        ]
+      },
+      {
+        "text": "TH",
+        "box": [
+          809,
+          2070,
+          844,
+          2096
+        ]
+      },
+      {
+        "text": "E",
+        "box": [
+          845,
+          2070,
+          863,
+          2096
+        ]
+      },
+      {
+        "text": "CARD",
+        "box": [
+          870,
+          2070,
+          946,
+          2096
+        ]
+      }
+    ]
+  },
+  {
+    "text": "* CARD TYPE:",
+    "box": [
+      115,
+      2105,
+      237,
+      2128
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "*",
+        "box": [
+          115,
+          2105,
+          126,
+          2128
+        ]
+      },
+      {
+        "text": "CARD",
+        "box": [
+          131,
+          2105,
+          182,
+          2128
+        ]
+      },
+      {
+        "text": "TYPE:",
+        "box": [
+          187,
+          2105,
+          237,
+          2128
+        ]
+      }
+    ]
+  },
+  {
+    "text": "* ISSUING BANK:",
+    "box": [
+      115,
+      2137,
+      267,
+      2159
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "*",
+        "box": [
+          115,
+          2137,
+          126,
+          2159
+        ]
+      },
+      {
+        "text": "ISSUING",
+        "box": [
+          131,
+          2137,
+          206,
+          2159
+        ]
+      },
+      {
+        "text": "BANK:",
+        "box": [
+          211,
+          2137,
+          267,
+          2159
+        ]
+      }
+    ]
+  },
+  {
+    "text": "YOUR NATIONAL IDENTIFICATION NUMBER",
+    "box": [
+      145,
+      2179,
+      708,
+      2205
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "YOUR",
+        "box": [
+          145,
+          2179,
+          221,
+          2205
+        ]
+      },
+      {
+        "text": "NATIONAL",
+        "box": [
+          228,
+          2179,
+          365,
+          2205
+        ]
+      },
+      {
+        "text": "IDENTIFICATION",
+        "box": [
+          372,
+          2179,
+          584,
+          2205
+        ]
+      },
+      {
+        "text": "NUMBER",
+        "box": [
+          592,
+          2179,
+          708,
+          2205
+        ]
+      }
+    ]
+  },
+  {
+    "text": "NATIONAL IDENTIFICATION NUMBER (NIN):",
+    "box": [
+      145,
+      2216,
+      614,
+      2242
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "NATIONAL",
+        "box": [
+          145,
+          2216,
+          258,
+          2242
+        ]
+      },
+      {
+        "text": "IDENTIFICATION",
+        "box": [
+          264,
+          2216,
+          439,
+          2242
+        ]
+      },
+      {
+        "text": "NUMBER",
+        "box": [
+          445,
+          2216,
+          544,
+          2242
+        ]
+      },
+      {
+        "text": "(NIN):",
+        "box": [
+          550,
+          2216,
+          614,
+          2242
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ALL FIELDS MARKED",
+    "box": [
+      114,
+      2260,
+      250,
+      2277
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ALL",
+        "box": [
+          114,
+          2260,
+          137,
+          2277
+        ]
+      },
+      {
+        "text": "FIELDS",
+        "box": [
+          141,
+          2260,
+          186,
+          2277
+        ]
+      },
+      {
+        "text": "MARKED",
+        "box": [
+          190,
+          2260,
+          250,
+          2277
+        ]
+      }
+    ]
+  },
+  {
+    "text": "* MUST BE FILLED",
+    "box": [
+      272,
+      2252,
+      403,
+      2280
+    ],
+    "score": 1.0,
+    "page": 1,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "*",
+        "box": [
+          272,
+          2252,
+          286,
+          2280
+        ]
+      },
+      {
+        "text": "MUST",
+        "box": [
+          292,
+          2260,
+          334,
+          2277
+        ]
+      },
+      {
+        "text": "BE",
+        "box": [
+          337,
+          2260,
+          355,
+          2277
+        ]
+      },
+      {
+        "text": "FILLED",
+        "box": [
+          358,
+          2260,
+          403,
+          2277
+        ]
+      }
+    ]
+  },
+  {
+    "text": "v2.0",
+    "box": [
+      1488,
+      53,
+      1538,
+      80
+    ],
+    "score": 0.9726638793945312,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "NATIONAL IDENTIFICATION NUMBER (NIN)",
+    "box": [
+      374,
+      72,
+      1541,
+      125
+    ],
+    "score": 0.9935699105262756,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Nimc",
+    "box": [
+      112,
+      88,
+      366,
+      177
+    ],
+    "score": 0.9998146891593933,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "ENROLMENT FORM",
+    "box": [
+      1047,
+      128,
+      1539,
+      168
+    ],
+    "score": 0.9995620846748352,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Commission",
+    "box": [
+      196,
+      165,
+      288,
+      198
+    ],
+    "score": 0.9909407496452332,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "PLEASE FILL THE FORM IN BLOCK LETTERS AND TICK AS APPROPRIATE",
+    "box": [
+      506,
+      187,
+      1145,
+      207
+    ],
+    "score": 0.9999378323554993,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "providing assured identity",
+    "box": [
+      143,
+      202,
+      343,
+      222
+    ],
+    "score": 0.9999870657920837,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "*",
+    "box": [
+      122,
+      289,
+      139,
+      308
+    ],
+    "score": 0.9999775886535645,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "TITLE (Mr / Mrs/ Master/ Miss/ Ms):",
+    "box": [
+      137,
+      284,
+      549,
+      312
+    ],
+    "score": 0.9776877164840698,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "*LASTNAME:",
+    "box": [
+      118,
+      323,
+      270,
+      350
+    ],
+    "score": 0.9998263120651245,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* FIRST NAME:",
+    "box": [
+      119,
+      363,
+      283,
+      387
+    ],
+    "score": 0.9670868515968323,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "MIDDLE NAME:",
+    "box": [
+      138,
+      403,
+      311,
+      427
+    ],
+    "score": 0.9997240900993347,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER NAMES:",
+    "box": [
+      140,
+      445,
+      312,
+      469
+    ],
+    "score": 0.9998629689216614,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "MAIDEN NAME:",
+    "box": [
+      139,
+      480,
+      317,
+      504
+    ],
+    "score": 0.9997191429138184,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Previous Surname:",
+    "box": [
+      137,
+      564,
+      344,
+      588
+    ],
+    "score": 0.9998354315757751,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Previous First Name:",
+    "box": [
+      137,
+      604,
+      364,
+      628
+    ],
+    "score": 0.9999247789382935,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "Previous Middle Name:",
+    "box": [
+      137,
+      643,
+      394,
+      667
+    ],
+    "score": 0.9998961091041565,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* TOWN/CITY OF RESIDENCE:",
+    "box": [
+      118,
+      723,
+      458,
+      752
+    ],
+    "score": 0.9948145151138306,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* COUNTRY OF RESIDENCE:",
+    "box": [
+      119,
+      764,
+      436,
+      791
+    ],
+    "score": 0.9946209192276001,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "*STATE OF RESIDENCE:",
+    "box": [
+      120,
+      805,
+      390,
+      829
+    ],
+    "score": 0.9888705015182495,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* LOCAL GOVERNMENT AREA OF RESIDENCE:",
+    "box": [
+      117,
+      842,
+      631,
+      869
+    ],
+    "score": 0.9885298013687134,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* ADDRESS OF RESIDENCE:",
+    "box": [
+      121,
+      884,
+      418,
+      907
+    ],
+    "score": 0.9781783819198608,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "POSTAL",
+    "box": [
+      1144,
+      957,
+      1198,
+      978
+    ],
+    "score": 0.9999141097068787,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "CODE",
+    "box": [
+      1151,
+      973,
+      1194,
+      992
+    ],
+    "score": 0.9999324679374695,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* DATE OF BIRTH:",
+    "box": [
+      119,
+      1045,
+      313,
+      1069
+    ],
+    "score": 0.9833890199661255,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* DATE OF BIRTH VERIFICATION:",
+    "box": [
+      119,
+      1082,
+      469,
+      1105
+    ],
+    "score": 0.9867038130760193,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "VERIFIED",
+    "box": [
+      534,
+      1081,
+      645,
+      1105
+    ],
+    "score": 0.9998923540115356,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "APPROXIMATE",
+    "box": [
+      756,
+      1080,
+      924,
+      1107
+    ],
+    "score": 0.9999580979347229,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "DECLARED",
+    "box": [
+      1032,
+      1081,
+      1159,
+      1105
+    ],
+    "score": 0.9999576807022095,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF BIRTH - COUNTRY:",
+    "box": [
+      120,
+      1116,
+      450,
+      1141
+    ],
+    "score": 0.9961059093475342,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF BIRTH - STATE:",
+    "box": [
+      121,
+      1157,
+      407,
+      1181
+    ],
+    "score": 0.9942770600318909,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF BIRTH - LGA:",
+    "box": [
+      120,
+      1197,
+      388,
+      1222
+    ],
+    "score": 0.9952749013900757,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - COUNTRY",
+    "box": [
+      120,
+      1282,
+      460,
+      1305
+    ],
+    "score": 0.9930711388587952,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - STATE",
+    "box": [
+      119,
+      1315,
+      417,
+      1338
+    ],
+    "score": 0.9940457940101624,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - LGA",
+    "box": [
+      119,
+      1348,
+      398,
+      1371
+    ],
+    "score": 0.9983264803886414,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - TOWN",
+    "box": [
+      121,
+      1381,
+      425,
+      1404
+    ],
+    "score": 0.9916565418243408,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - COUNTRY",
+    "box": [
+      120,
+      1459,
+      460,
+      1482
+    ],
+    "score": 0.982964813709259,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - STATE",
+    "box": [
+      119,
+      1492,
+      418,
+      1515
+    ],
+    "score": 0.9927617907524109,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN",
+    "box": [
+      120,
+      1526,
+      334,
+      1547
+    ],
+    "score": 0.9727226495742798,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "LGA",
+    "box": [
+      347,
+      1524,
+      400,
+      1550
+    ],
+    "score": 0.9999886155128479,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN",
+    "box": [
+      122,
+      1559,
+      333,
+      1580
+    ],
+    "score": 0.9896512031555176,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "TOWN",
+    "box": [
+      345,
+      1558,
+      426,
+      1582
+    ],
+    "score": 0.9999317526817322,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - COUNTRY",
+    "box": [
+      120,
+      1638,
+      460,
+      1661
+    ],
+    "score": 0.9818659424781799,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - STATE",
+    "box": [
+      120,
+      1671,
+      417,
+      1694
+    ],
+    "score": 0.990123450756073,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - LGA",
+    "box": [
+      120,
+      1703,
+      398,
+      1727
+    ],
+    "score": 0.985913872718811,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* PLACE OF ORIGIN - TOWN",
+    "box": [
+      121,
+      1738,
+      425,
+      1761
+    ],
+    "score": 0.9848191142082214,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "*GENDER: (M/F)",
+    "box": [
+      126,
+      1817,
+      319,
+      1846
+    ],
+    "score": 0.9830930829048157,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "TRIBAL MARKS",
+    "box": [
+      369,
+      1821,
+      526,
+      1842
+    ],
+    "score": 0.9992828369140625,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "HAIR COLOUR",
+    "box": [
+      598,
+      1819,
+      754,
+      1843
+    ],
+    "score": 0.9998941421508789,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "HUNCH BACK",
+    "box": [
+      1141,
+      1820,
+      1291,
+      1844
+    ],
+    "score": 0.997707724571228,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "* HEIGHT: centimetres",
+    "box": [
+      123,
+      1854,
+      350,
+      1879
+    ],
+    "score": 0.9759957194328308,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "VISIBLE SCARS",
+    "box": [
+      506,
+      1854,
+      662,
+      1878
+    ],
+    "score": 0.9997382760047913,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHERS",
+    "box": [
+      731,
+      1853,
+      821,
+      1878
+    ],
+    "score": 0.9999940991401672,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "*RESIDENCE STATUS:",
+    "box": [
+      120,
+      1891,
+      356,
+      1916
+    ],
+    "score": 0.9998077750205994,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "BIRTH",
+    "box": [
+      538,
+      1891,
+      617,
+      1919
+    ],
+    "score": 0.9972892999649048,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "NATURALIZATION",
+    "box": [
+      698,
+      1894,
+      896,
+      1915
+    ],
+    "score": 0.99991375207901,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "REGISTRATION",
+    "box": [
+      1000,
+      1894,
+      1165,
+      1915
+    ],
+    "score": 0.9999563097953796,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "*NATIONALITY:",
+    "box": [
+      119,
+      1930,
+      304,
+      1956
+    ],
+    "score": 0.9999455809593201,
+    "page": 1,
+    "source": "ocr"
+  },
+  {
+    "text": "PLEASE NOTE: THIS FORM IS NOT FOR SALE. REPORT ANY SUCH PRACTICE TO: 0700-CALL-NIMC (0700-225-5646)",
+    "box": [
+      105,
+      8,
+      1136,
+      30
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PLEASE",
+        "box": [
+          105,
+          8,
+          173,
+          30
+        ]
+      },
+      {
+        "text": "NOTE:",
+        "box": [
+          178,
+          8,
+          235,
+          30
+        ]
+      },
+      {
+        "text": "THIS",
+        "box": [
+          240,
+          8,
+          282,
+          30
+        ]
+      },
+      {
+        "text": "FORM",
+        "box": [
+          287,
+          8,
+          344,
+          30
+        ]
+      },
+      {
+        "text": "IS",
+        "box": [
+          349,
+          8,
+          365,
+          30
+        ]
+      },
+      {
+        "text": "NOT",
+        "box": [
+          370,
+          8,
+          411,
+          30
+        ]
+      },
+      {
+        "text": "FOR",
+        "box": [
+          416,
+          8,
+          454,
+          30
+        ]
+      },
+      {
+        "text": "SALE.",
+        "box": [
+          459,
+          8,
+          509,
+          30
+        ]
+      },
+      {
+        "text": "REPORT",
+        "box": [
+          514,
+          8,
+          588,
+          30
+        ]
+      },
+      {
+        "text": "ANY",
+        "box": [
+          592,
+          8,
+          632,
+          30
+        ]
+      },
+      {
+        "text": "SUCH",
+        "box": [
+          637,
+          8,
+          688,
+          30
+        ]
+      },
+      {
+        "text": "PRACTICE",
+        "box": [
+          693,
+          8,
+          782,
+          30
+        ]
+      },
+      {
+        "text": "TO:",
+        "box": [
+          787,
+          8,
+          819,
+          30
+        ]
+      },
+      {
+        "text": "0700-CALL-NIMC",
+        "box": [
+          824,
+          8,
+          980,
+          30
+        ]
+      },
+      {
+        "text": "(0700-225-5646)",
+        "box": [
+          984,
+          8,
+          1136,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "text": "YOUR SUPPORTING DOCUMENTS",
+    "box": [
+      608,
+      36,
+      1044,
+      63
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "YOUR",
+        "box": [
+          608,
+          36,
+          684,
+          63
+        ]
+      },
+      {
+        "text": "SUPPORTING",
+        "box": [
+          692,
+          36,
+          866,
+          63
+        ]
+      },
+      {
+        "text": "DOCUMENTS",
+        "box": [
+          873,
+          36,
+          1044,
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "text": "L",
+    "box": [
+      1400,
+      37,
+      1408,
+      56
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "L",
+        "box": [
+          1400,
+          37,
+          1408,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I confirm that I am fully aware that the above data shall be used for securing a National Identification Number (NIN), issuance of National Identity Card,",
+    "box": [
+      105,
+      2028,
+      1563,
+      2050
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          105,
+          2028,
+          111,
+          2050
+        ]
+      },
+      {
+        "text": "confirm",
+        "box": [
+          119,
+          2028,
+          189,
+          2050
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          198,
+          2028,
+          235,
+          2050
+        ]
+      },
+      {
+        "text": "I",
+        "box": [
+          244,
+          2028,
+          250,
+          2050
+        ]
+      },
+      {
+        "text": "am",
+        "box": [
+          258,
+          2028,
+          287,
+          2050
+        ]
+      },
+      {
+        "text": "fully",
+        "box": [
+          296,
+          2028,
+          334,
+          2050
+        ]
+      },
+      {
+        "text": "aware",
+        "box": [
+          343,
+          2028,
+          399,
+          2050
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          408,
+          2028,
+          445,
+          2050
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          454,
+          2028,
+          484,
+          2050
+        ]
+      },
+      {
+        "text": "above",
+        "box": [
+          492,
+          2028,
+          548,
+          2050
+        ]
+      },
+      {
+        "text": "data",
+        "box": [
+          556,
+          2028,
+          597,
+          2050
+        ]
+      },
+      {
+        "text": "shall",
+        "box": [
+          605,
+          2028,
+          647,
+          2050
+        ]
+      },
+      {
+        "text": "be",
+        "box": [
+          655,
+          2028,
+          678,
+          2050
+        ]
+      },
+      {
+        "text": "used",
+        "box": [
+          687,
+          2028,
+          730,
+          2050
+        ]
+      },
+      {
+        "text": "for",
+        "box": [
+          739,
+          2028,
+          765,
+          2050
+        ]
+      },
+      {
+        "text": "securing",
+        "box": [
+          775,
+          2028,
+          851,
+          2050
+        ]
+      },
+      {
+        "text": "a",
+        "box": [
+          859,
+          2028,
+          870,
+          2050
+        ]
+      },
+      {
+        "text": "National",
+        "box": [
+          879,
+          2028,
+          955,
+          2050
+        ]
+      },
+      {
+        "text": "Identification",
+        "box": [
+          964,
+          2028,
+          1084,
+          2050
+        ]
+      },
+      {
+        "text": "Number",
+        "box": [
+          1093,
+          2028,
+          1168,
+          2050
+        ]
+      },
+      {
+        "text": "(NIN),",
+        "box": [
+          1176,
+          2028,
+          1230,
+          2050
+        ]
+      },
+      {
+        "text": "issuance",
+        "box": [
+          1238,
+          2028,
+          1315,
+          2050
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          1324,
+          2028,
+          1343,
+          2050
+        ]
+      },
+      {
+        "text": "National",
+        "box": [
+          1351,
+          2028,
+          1428,
+          2050
+        ]
+      },
+      {
+        "text": "Identity",
+        "box": [
+          1437,
+          2028,
+          1506,
+          2050
+        ]
+      },
+      {
+        "text": "Card,",
+        "box": [
+          1515,
+          2028,
+          1563,
+          2050
+        ]
+      }
+    ]
+  },
+  {
+    "text": "authentication and or updating my demographic and biometric information in the National Identity Database.",
+    "box": [
+      105,
+      2055,
+      1095,
+      2077
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "authentication",
+        "box": [
+          105,
+          2055,
+          237,
+          2077
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          242,
+          2055,
+          276,
+          2077
+        ]
+      },
+      {
+        "text": "or",
+        "box": [
+          281,
+          2055,
+          301,
+          2077
+        ]
+      },
+      {
+        "text": "updating",
+        "box": [
+          306,
+          2055,
+          386,
+          2077
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          391,
+          2055,
+          419,
+          2077
+        ]
+      },
+      {
+        "text": "demographic",
+        "box": [
+          424,
+          2055,
+          543,
+          2077
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          548,
+          2055,
+          582,
+          2077
+        ]
+      },
+      {
+        "text": "biometric",
+        "box": [
+          587,
+          2055,
+          674,
+          2077
+        ]
+      },
+      {
+        "text": "information",
+        "box": [
+          679,
+          2055,
+          787,
+          2077
+        ]
+      },
+      {
+        "text": "in",
+        "box": [
+          792,
+          2055,
+          808,
+          2077
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          813,
+          2055,
+          843,
+          2077
+        ]
+      },
+      {
+        "text": "National",
+        "box": [
+          848,
+          2055,
+          925,
+          2077
+        ]
+      },
+      {
+        "text": "Identity",
+        "box": [
+          930,
+          2055,
+          1000,
+          2077
+        ]
+      },
+      {
+        "text": "Database.",
+        "box": [
+          1005,
+          2055,
+          1095,
+          2077
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I understand that my identity information will be shared with my consent during authentication or as per organizations authorized by the Commission in accordance",
+    "box": [
+      105,
+      2082,
+      1563,
+      2104
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "I",
+        "box": [
+          105,
+          2082,
+          111,
+          2104
+        ]
+      },
+      {
+        "text": "understand",
+        "box": [
+          115,
+          2082,
+          218,
+          2104
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          222,
+          2082,
+          260,
+          2104
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          263,
+          2082,
+          291,
+          2104
+        ]
+      },
+      {
+        "text": "identity",
+        "box": [
+          295,
+          2082,
+          364,
+          2104
+        ]
+      },
+      {
+        "text": "information",
+        "box": [
+          368,
+          2082,
+          476,
+          2104
+        ]
+      },
+      {
+        "text": "will",
+        "box": [
+          480,
+          2082,
+          511,
+          2104
+        ]
+      },
+      {
+        "text": "be",
+        "box": [
+          515,
+          2082,
+          538,
+          2104
+        ]
+      },
+      {
+        "text": "shared",
+        "box": [
+          541,
+          2082,
+          603,
+          2104
+        ]
+      },
+      {
+        "text": "with",
+        "box": [
+          607,
+          2082,
+          647,
+          2104
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          651,
+          2082,
+          679,
+          2104
+        ]
+      },
+      {
+        "text": "consent",
+        "box": [
+          683,
+          2082,
+          754,
+          2104
+        ]
+      },
+      {
+        "text": "during",
+        "box": [
+          758,
+          2082,
+          817,
+          2104
+        ]
+      },
+      {
+        "text": "authentication",
+        "box": [
+          821,
+          2082,
+          953,
+          2104
+        ]
+      },
+      {
+        "text": "or",
+        "box": [
+          957,
+          2082,
+          977,
+          2104
+        ]
+      },
+      {
+        "text": "as",
+        "box": [
+          981,
+          2082,
+          1000,
+          2104
+        ]
+      },
+      {
+        "text": "per",
+        "box": [
+          1004,
+          2082,
+          1034,
+          2104
+        ]
+      },
+      {
+        "text": "organizations",
+        "box": [
+          1038,
+          2082,
+          1160,
+          2104
+        ]
+      },
+      {
+        "text": "authorized",
+        "box": [
+          1164,
+          2082,
+          1261,
+          2104
+        ]
+      },
+      {
+        "text": "by",
+        "box": [
+          1265,
+          2082,
+          1287,
+          2104
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          1291,
+          2082,
+          1321,
+          2104
+        ]
+      },
+      {
+        "text": "Commission",
+        "box": [
+          1325,
+          2082,
+          1435,
+          2104
+        ]
+      },
+      {
+        "text": "in",
+        "box": [
+          1439,
+          2082,
+          1455,
+          2104
+        ]
+      },
+      {
+        "text": "accordance",
+        "box": [
+          1459,
+          2082,
+          1563,
+          2104
+        ]
+      }
+    ]
+  },
+  {
+    "text": "with the NIMC Act and extant Laws. I further affirm that all statements/information appearing in this registration form are made by me, true, correct, and complete",
+    "box": [
+      105,
+      2109,
+      1563,
+      2131
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "with",
+        "box": [
+          105,
+          2109,
+          145,
+          2131
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          149,
+          2109,
+          180,
+          2131
+        ]
+      },
+      {
+        "text": "NIMC",
+        "box": [
+          184,
+          2109,
+          235,
+          2131
+        ]
+      },
+      {
+        "text": "Act",
+        "box": [
+          239,
+          2109,
+          269,
+          2131
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          273,
+          2109,
+          307,
+          2131
+        ]
+      },
+      {
+        "text": "extant",
+        "box": [
+          311,
+          2109,
+          369,
+          2131
+        ]
+      },
+      {
+        "text": "Laws.",
+        "box": [
+          373,
+          2109,
+          424,
+          2131
+        ]
+      },
+      {
+        "text": "I",
+        "box": [
+          428,
+          2109,
+          433,
+          2131
+        ]
+      },
+      {
+        "text": "further",
+        "box": [
+          438,
+          2109,
+          501,
+          2131
+        ]
+      },
+      {
+        "text": "affirm",
+        "box": [
+          505,
+          2109,
+          560,
+          2131
+        ]
+      },
+      {
+        "text": "that",
+        "box": [
+          565,
+          2109,
+          602,
+          2131
+        ]
+      },
+      {
+        "text": "all",
+        "box": [
+          606,
+          2109,
+          627,
+          2131
+        ]
+      },
+      {
+        "text": "statements/information",
+        "box": [
+          631,
+          2109,
+          849,
+          2131
+        ]
+      },
+      {
+        "text": "appearing",
+        "box": [
+          853,
+          2109,
+          944,
+          2131
+        ]
+      },
+      {
+        "text": "in",
+        "box": [
+          948,
+          2109,
+          965,
+          2131
+        ]
+      },
+      {
+        "text": "this",
+        "box": [
+          969,
+          2109,
+          1002,
+          2131
+        ]
+      },
+      {
+        "text": "registration",
+        "box": [
+          1006,
+          2109,
+          1111,
+          2131
+        ]
+      },
+      {
+        "text": "form",
+        "box": [
+          1115,
+          2109,
+          1159,
+          2131
+        ]
+      },
+      {
+        "text": "are",
+        "box": [
+          1164,
+          2109,
+          1193,
+          2131
+        ]
+      },
+      {
+        "text": "made",
+        "box": [
+          1198,
+          2109,
+          1250,
+          2131
+        ]
+      },
+      {
+        "text": "by",
+        "box": [
+          1254,
+          2109,
+          1276,
+          2131
+        ]
+      },
+      {
+        "text": "me,",
+        "box": [
+          1279,
+          2109,
+          1314,
+          2131
+        ]
+      },
+      {
+        "text": "true,",
+        "box": [
+          1318,
+          2109,
+          1361,
+          2131
+        ]
+      },
+      {
+        "text": "correct,",
+        "box": [
+          1366,
+          2109,
+          1435,
+          2131
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          1440,
+          2109,
+          1474,
+          2131
+        ]
+      },
+      {
+        "text": "complete",
+        "box": [
+          1478,
+          2109,
+          1563,
+          2131
+        ]
+      }
+    ]
+  },
+  {
+    "text": "to the best of my knowledge and belief.",
+    "box": [
+      105,
+      2136,
+      464,
+      2159
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "to",
+        "box": [
+          105,
+          2136,
+          124,
+          2159
+        ]
+      },
+      {
+        "text": "the",
+        "box": [
+          129,
+          2136,
+          159,
+          2159
+        ]
+      },
+      {
+        "text": "best",
+        "box": [
+          164,
+          2136,
+          203,
+          2159
+        ]
+      },
+      {
+        "text": "of",
+        "box": [
+          208,
+          2136,
+          226,
+          2159
+        ]
+      },
+      {
+        "text": "my",
+        "box": [
+          231,
+          2136,
+          259,
+          2159
+        ]
+      },
+      {
+        "text": "knowledge",
+        "box": [
+          264,
+          2136,
+          363,
+          2159
+        ]
+      },
+      {
+        "text": "and",
+        "box": [
+          368,
+          2136,
+          402,
+          2159
+        ]
+      },
+      {
+        "text": "belief.",
+        "box": [
+          407,
+          2136,
+          464,
+          2159
+        ]
+      }
+    ]
+  },
+  {
+    "text": "*Date",
+    "box": [
+      1168,
+      2163,
+      1222,
+      2186
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "*Date",
+        "box": [
+          1168,
+          2163,
+          1222,
+          2186
+        ]
+      }
+    ]
+  },
+  {
+    "text": "D",
+    "box": [
+      1247,
+      2163,
+      1261,
+      2186
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "D",
+        "box": [
+          1247,
+          2163,
+          1261,
+          2186
+        ]
+      }
+    ]
+  },
+  {
+    "text": "D",
+    "box": [
+      1291,
+      2163,
+      1305,
+      2186
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "D",
+        "box": [
+          1291,
+          2163,
+          1305,
+          2186
+        ]
+      }
+    ]
+  },
+  {
+    "text": "M M",
+    "box": [
+      1370,
+      2163,
+      1423,
+      2186
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "M",
+        "box": [
+          1370,
+          2163,
+          1389,
+          2186
+        ]
+      },
+      {
+        "text": "M",
+        "box": [
+          1404,
+          2163,
+          1423,
+          2186
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Y",
+    "box": [
+      1473,
+      2163,
+      1484,
+      2186
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Y",
+        "box": [
+          1473,
+          2163,
+          1484,
+          2186
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Y",
+    "box": [
+      1519,
+      2163,
+      1530,
+      2186
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Y",
+        "box": [
+          1519,
+          2163,
+          1530,
+          2186
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Applicant’s Signature",
+    "box": [
+      206,
+      2183,
+      444,
+      2210
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "Applicant’s",
+        "box": [
+          206,
+          2183,
+          330,
+          2210
+        ]
+      },
+      {
+        "text": "Signature",
+        "box": [
+          337,
+          2183,
+          444,
+          2210
+        ]
+      }
+    ]
+  },
+  {
+    "text": "……………………………………….",
+    "box": [
+      564,
+      2219,
+      884,
+      2248
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "……………………………………….",
+        "box": [
+          564,
+          2219,
+          884,
+          2248
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ALL FIELDS MARKED",
+    "box": [
+      1236,
+      2228,
+      1371,
+      2245
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "ALL",
+        "box": [
+          1236,
+          2228,
+          1259,
+          2245
+        ]
+      },
+      {
+        "text": "FIELDS",
+        "box": [
+          1263,
+          2228,
+          1308,
+          2245
+        ]
+      },
+      {
+        "text": "MARKED",
+        "box": [
+          1311,
+          2228,
+          1371,
+          2245
+        ]
+      }
+    ]
+  },
+  {
+    "text": "* MUST BE FILLED",
+    "box": [
+      1394,
+      2220,
+      1524,
+      2248
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "*",
+        "box": [
+          1394,
+          2220,
+          1408,
+          2248
+        ]
+      },
+      {
+        "text": "MUST",
+        "box": [
+          1414,
+          2228,
+          1455,
+          2245
+        ]
+      },
+      {
+        "text": "BE",
+        "box": [
+          1459,
+          2228,
+          1476,
+          2245
+        ]
+      },
+      {
+        "text": "FILLED",
+        "box": [
+          1480,
+          2228,
+          1524,
+          2245
+        ]
+      }
+    ]
+  },
+  {
+    "text": "PLEASE NOTE: THIS FORM IS NOT FOR SALE. REPORT ANY SUCH PRACTICE TO: 0700-CALL-NIMC (0700-225-5646)",
+    "box": [
+      323,
+      2256,
+      1337,
+      2278
+    ],
+    "score": 1.0,
+    "page": 2,
+    "source": "pdf_text",
+    "words": [
+      {
+        "text": "PLEASE",
+        "box": [
+          323,
+          2256,
+          389,
+          2278
+        ]
+      },
+      {
+        "text": "NOTE:",
+        "box": [
+          394,
+          2256,
+          450,
+          2278
+        ]
+      },
+      {
+        "text": "THIS",
+        "box": [
+          455,
+          2256,
+          496,
+          2278
+        ]
+      },
+      {
+        "text": "FORM",
+        "box": [
+          501,
+          2256,
+          557,
+          2278
+        ]
+      },
+      {
+        "text": "IS",
+        "box": [
+          562,
+          2256,
+          578,
+          2278
+        ]
+      },
+      {
+        "text": "NOT",
+        "box": [
+          583,
+          2256,
+          623,
+          2278
+        ]
+      },
+      {
+        "text": "FOR",
+        "box": [
+          627,
+          2256,
+          665,
+          2278
+        ]
+      },
+      {
+        "text": "SALE.",
+        "box": [
+          669,
+          2256,
+          719,
+          2278
+        ]
+      },
+      {
+        "text": "REPORT",
+        "box": [
+          724,
+          2256,
+          796,
+          2278
+        ]
+      },
+      {
+        "text": "ANY",
+        "box": [
+          801,
+          2256,
+          839,
+          2278
+        ]
+      },
+      {
+        "text": "SUCH",
+        "box": [
+          844,
+          2256,
+          894,
+          2278
+        ]
+      },
+      {
+        "text": "PRACTICE",
+        "box": [
+          899,
+          2256,
+          986,
+          2278
+        ]
+      },
+      {
+        "text": "TO:",
+        "box": [
+          991,
+          2256,
+          1023,
+          2278
+        ]
+      },
+      {
+        "text": "0700-CALL-NIMC",
+        "box": [
+          1028,
+          2256,
+          1181,
+          2278
+        ]
+      },
+      {
+        "text": "(0700-225-5646)",
+        "box": [
+          1186,
+          2256,
+          1337,
+          2278
+        ]
+      }
+    ]
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      680,
+      63,
+      867,
+      76
+    ],
+    "score": 0.9803873896598816,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1164,
+      64,
+      1363,
+      77
+    ],
+    "score": 0.9703100323677063,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "ANY IDENTITY REFERENCE",
+    "box": [
+      125,
+      85,
+      329,
+      102
+    ],
+    "score": 0.998331606388092,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      115,
+      868,
+      129
+    ],
+    "score": 0.9952641129493713,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1163,
+      117,
+      1361,
+      131
+    ],
+    "score": 0.9992495775222778,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "IMMIGRATION DOCUMENT",
+    "box": [
+      125,
+      141,
+      355,
+      155
+    ],
+    "score": 0.9996302723884583,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      170,
+      868,
+      184
+    ],
+    "score": 0.9976762533187866,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1163,
+      171,
+      1360,
+      185
+    ],
+    "score": 0.9995737075805664,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "NATIONAL INSURANCE",
+    "box": [
+      125,
+      196,
+      317,
+      213
+    ],
+    "score": 0.99935382604599,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      680,
+      224,
+      869,
+      241
+    ],
+    "score": 0.9991083145141602,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1162,
+      226,
+      1359,
+      240
+    ],
+    "score": 0.9972200393676758,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "NIGERIA DRIVER LICENCE",
+    "box": [
+      126,
+      249,
+      340,
+      266
+    ],
+    "score": 0.9997735619544983,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      279,
+      868,
+      293
+    ],
+    "score": 0.9965029954910278,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1163,
+      281,
+      1360,
+      295
+    ],
+    "score": 0.9994853138923645,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "NIGERIAN PASSPORT",
+    "box": [
+      124,
+      302,
+      302,
+      322
+    ],
+    "score": 0.9999231696128845,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      335,
+      868,
+      349
+    ],
+    "score": 0.99700927734375,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1162,
+      335,
+      1361,
+      352
+    ],
+    "score": 0.9835079312324524,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER DESIGNATED DOCUMENT",
+    "box": [
+      126,
+      359,
+      403,
+      376
+    ],
+    "score": 0.9999072551727295,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      389,
+      868,
+      403
+    ],
+    "score": 0.9970160126686096,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1162,
+      390,
+      1360,
+      403
+    ],
+    "score": 0.9889785051345825,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER NATIONAL IDENTITY CARD",
+    "box": [
+      124,
+      413,
+      408,
+      432
+    ],
+    "score": 0.9998162984848022,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      443,
+      868,
+      457
+    ],
+    "score": 0.9970861673355103,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1163,
+      444,
+      1361,
+      458
+    ],
+    "score": 0.9998546838760376,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER PASSPORT",
+    "box": [
+      123,
+      467,
+      275,
+      487
+    ],
+    "score": 0.9999839663505554,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT NUMBER",
+    "box": [
+      681,
+      497,
+      868,
+      511
+    ],
+    "score": 0.9978145360946655,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DOCUMENT EXPIRY DATE",
+    "box": [
+      1162,
+      498,
+      1359,
+      512
+    ],
+    "score": 0.9993292093276978,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER TRAVEL DOCUMENT",
+    "box": [
+      126,
+      522,
+      358,
+      539
+    ],
+    "score": 0.9653639197349548,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*",
+    "box": [
+      118,
+      607,
+      135,
+      625
+    ],
+    "score": 0.9999583959579468,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MARITAL STATUS:",
+    "box": [
+      141,
+      606,
+      333,
+      627
+    ],
+    "score": 0.9998346567153931,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "DIVORCED",
+    "box": [
+      389,
+      606,
+      511,
+      627
+    ],
+    "score": 0.9998847246170044,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MARRIED",
+    "box": [
+      570,
+      605,
+      679,
+      629
+    ],
+    "score": 0.9999381303787231,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "SEPARATED",
+    "box": [
+      749,
+      605,
+      878,
+      626
+    ],
+    "score": 0.9999792575836182,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "SINGLE",
+    "box": [
+      965,
+      605,
+      1050,
+      629
+    ],
+    "score": 0.999971330165863,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "WIDOWED",
+    "box": [
+      1128,
+      605,
+      1251,
+      629
+    ],
+    "score": 0.9999192357063293,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MAIN NATIVE LANGUAGE SPOKEN:",
+    "box": [
+      141,
+      638,
+      523,
+      660
+    ],
+    "score": 0.9998363256454468,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*",
+    "box": [
+      119,
+      675,
+      137,
+      693
+    ],
+    "score": 0.9999780654907227,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "LANGUAGE YOU READ AND WRITE:",
+    "box": [
+      142,
+      674,
+      511,
+      694
+    ],
+    "score": 0.9997004270553589,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER LANGUAGE SPOKEN:",
+    "box": [
+      141,
+      705,
+      451,
+      728
+    ],
+    "score": 0.9999151825904846,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "EDUCATION LEVEL:",
+    "box": [
+      121,
+      738,
+      330,
+      759
+    ],
+    "score": 0.9996570348739624,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "CERTIFICATION",
+    "box": [
+      338,
+      739,
+      511,
+      760
+    ],
+    "score": 0.9999443292617798,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "NONE",
+    "box": [
+      547,
+      737,
+      621,
+      762
+    ],
+    "score": 0.9992702603340149,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "POST-GRADUATE",
+    "box": [
+      652,
+      739,
+      838,
+      760
+    ],
+    "score": 0.9999637603759766,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "PRIMARY",
+    "box": [
+      879,
+      737,
+      985,
+      761
+    ],
+    "score": 0.9999827146530151,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "SECONDARY",
+    "box": [
+      1022,
+      738,
+      1161,
+      759
+    ],
+    "score": 0.9999625086784363,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "TERTIARY",
+    "box": [
+      1205,
+      737,
+      1319,
+      761
+    ],
+    "score": 0.9990756511688232,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "RELIGION:",
+    "box": [
+      120,
+      772,
+      235,
+      793
+    ],
+    "score": 0.9998769760131836,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "CHRISTIANITY",
+    "box": [
+      314,
+      772,
+      475,
+      792
+    ],
+    "score": 0.9999622702598572,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "ISLAM",
+    "box": [
+      540,
+      769,
+      616,
+      794
+    ],
+    "score": 0.9998119473457336,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "TRADITIONAL",
+    "box": [
+      691,
+      772,
+      845,
+      792
+    ],
+    "score": 0.9999586343765259,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OTHER",
+    "box": [
+      924,
+      770,
+      1006,
+      794
+    ],
+    "score": 0.9999555349349976,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "OCCUPATION/PROFESSION:",
+    "box": [
+      120,
+      803,
+      424,
+      826
+    ],
+    "score": 0.9999322295188904,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "TELEPHONE:",
+    "box": [
+      122,
+      837,
+      262,
+      858
+    ],
+    "score": 0.9999502301216125,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "EMPLOYMENT STATUS:",
+    "box": [
+      122,
+      871,
+      372,
+      891
+    ],
+    "score": 0.9997861385345459,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "EMPLOYED",
+    "box": [
+      447,
+      870,
+      569,
+      891
+    ],
+    "score": 0.9999772906303406,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "UNEMPLOYED",
+    "box": [
+      645,
+      871,
+      800,
+      891
+    ],
+    "score": 0.9999697804450989,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "PENSIONER",
+    "box": [
+      877,
+      871,
+      1006,
+      891
+    ],
+    "score": 0.9999396204948425,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "SELF EMPLOYED",
+    "box": [
+      1085,
+      871,
+      1261,
+      891
+    ],
+    "score": 0.9994563460350037,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*HOME DELIVERY OF THE CARD (courier fees will apply):",
+    "box": [
+      121,
+      898,
+      623,
+      925
+    ],
+    "score": 0.9928174018859863,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "YES",
+    "box": [
+      636,
+      900,
+      679,
+      924
+    ],
+    "score": 0.9999268651008606,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "NO",
+    "box": [
+      719,
+      898,
+      761,
+      925
+    ],
+    "score": 0.9996638298034668,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* Note that the option 'NO' indicates COLLECTION AT POINT OF REGISTRATION",
+    "box": [
+      822,
+      900,
+      1509,
+      924
+    ],
+    "score": 0.9757002592086792,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "EMAIL ADDRESS:",
+    "box": [
+      124,
+      932,
+      309,
+      953
+    ],
+    "score": 0.9995765686035156,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*",
+    "box": [
+      122,
+      1003,
+      141,
+      1021
+    ],
+    "score": 0.9999871253967285,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "FATHER'S SURNAME:",
+    "box": [
+      141,
+      1001,
+      385,
+      1022
+    ],
+    "score": 0.9995644688606262,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* FATHER'S FIRST NAME:",
+    "box": [
+      120,
+      1037,
+      409,
+      1060
+    ],
+    "score": 0.9832502603530884,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "FATHER'S MIDDLE NAME:",
+    "box": [
+      142,
+      1074,
+      440,
+      1097
+    ],
+    "score": 0.9991259574890137,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "FATHER'S NIN (if available):",
+    "box": [
+      142,
+      1109,
+      406,
+      1137
+    ],
+    "score": 0.9932454228401184,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*",
+    "box": [
+      122,
+      1152,
+      139,
+      1170
+    ],
+    "score": 0.9999823570251465,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MOTHER'S SURNAME:",
+    "box": [
+      141,
+      1148,
+      403,
+      1171
+    ],
+    "score": 0.999548614025116,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*",
+    "box": [
+      122,
+      1189,
+      140,
+      1207
+    ],
+    "score": 0.9999815225601196,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MOTHER'S FIRST NAME:",
+    "box": [
+      141,
+      1187,
+      426,
+      1210
+    ],
+    "score": 0.9996711611747742,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MOTHER'S MIDDLE NAME:",
+    "box": [
+      143,
+      1225,
+      457,
+      1248
+    ],
+    "score": 0.9993160963058472,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MOTHER'S MAIDEN NAME:",
+    "box": [
+      143,
+      1263,
+      462,
+      1286
+    ],
+    "score": 0.9807875752449036,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MOTHER'S NIN (if available):",
+    "box": [
+      142,
+      1300,
+      422,
+      1326
+    ],
+    "score": 0.9817890524864197,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "*SURNAME:",
+    "box": [
+      114,
+      1371,
+      235,
+      1400
+    ],
+    "score": 0.9998276829719543,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* FIRST NAME:",
+    "box": [
+      114,
+      1406,
+      251,
+      1434
+    ],
+    "score": 0.9664444327354431,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MIDDLE NAME:",
+    "box": [
+      115,
+      1445,
+      258,
+      1465
+    ],
+    "score": 0.9996469616889954,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* NATIONAL IDENTIFICATION NUMBER",
+    "box": [
+      114,
+      1477,
+      466,
+      1500
+    ],
+    "score": 0.9835832118988037,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* SURNAME OF NEXT OF KIN:",
+    "box": [
+      121,
+      1544,
+      448,
+      1569
+    ],
+    "score": 0.9922115802764893,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* FIRST NAME OF NEXT OF KIN:",
+    "box": [
+      121,
+      1579,
+      467,
+      1602
+    ],
+    "score": 0.984077513217926,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "MIDDLE NAME OF NEXT OF KIN:",
+    "box": [
+      144,
+      1613,
+      495,
+      1633
+    ],
+    "score": 0.9790255427360535,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* RELATIONSHIP WITH NEXT OF KIN:",
+    "box": [
+      121,
+      1645,
+      521,
+      1668
+    ],
+    "score": 0.989267110824585,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* COUNTRY OF RESIDENCE",
+    "box": [
+      118,
+      1710,
+      416,
+      1735
+    ],
+    "score": 0.9795665144920349,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* STATE OF RESIDENCE",
+    "box": [
+      120,
+      1745,
+      371,
+      1768
+    ],
+    "score": 0.9957736730575562,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* LOCAL GOVERNMENT AREA OF RESIDENCE",
+    "box": [
+      119,
+      1778,
+      609,
+      1801
+    ],
+    "score": 0.9795176386833191,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* TOWN/CITY OF RESIDENCE",
+    "box": [
+      120,
+      1810,
+      440,
+      1835
+    ],
+    "score": 0.996789276599884,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "* STREET ADDRESS",
+    "box": [
+      121,
+      1846,
+      331,
+      1866
+    ],
+    "score": 0.9591398239135742,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "POSTAL",
+    "box": [
+      1215,
+      1914,
+      1265,
+      1932
+    ],
+    "score": 0.9999863505363464,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "CODE",
+    "box": [
+      1220,
+      1929,
+      1262,
+      1948
+    ],
+    "score": 0.9999762177467346,
+    "page": 2,
+    "source": "ocr"
+  },
+  {
+    "text": "NEXT OF KIN'S NIN:",
+    "box": [
+      143,
+      1956,
+      357,
+      1978
+    ],
+    "score": 0.9759805202484131,
+    "page": 2,
+    "source": "ocr"
+  }
+]

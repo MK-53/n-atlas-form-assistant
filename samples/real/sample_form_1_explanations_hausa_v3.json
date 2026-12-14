@@ -1,0 +1,158 @@
+{
+  "form": {
+    "source_file": "samples\\real\\sample_form_1.pdf",
+    "language": "hausa",
+    "language_name": "Hausa",
+    "model": "N-ATLaS-GGUF-Q4_K_M.gguf",
+    "review_status": "unreviewed_model_output",
+    "note": "Machine output from N-ATLaS, not checked by a fluent Hausa speaker. Fill the form with the English option values."
+  },
+  "explanations": {
+    "Name": {
+      "id": "Name",
+      "key": "please_enter_your_name",
+      "label": "Please enter your name",
+      "type": "text",
+      "section": "Sample Fillable PDF",
+      "label_translated": "Don Allah a shigar da sunan ku",
+      "explanation": "Rubuta sunan ku a nan.",
+      "options": [],
+      "status": "ok",
+      "error": null,
+      "needs_review": false,
+      "review_reasons": [],
+      "model_reply": "LABEL: Don Allah a shigar da sunan ku\nEXPLANATION: Rubuta sunan ku a nan.",
+      "retried": false,
+      "retry_kept": null,
+      "retry_error": null,
+      "first_reply": null,
+      "first_review_reasons": [],
+      "second_reply": null,
+      "second_review_reasons": [],
+      "review_status": "unreviewed_model_output"
+    },
+    "Dropdown2": {
+      "id": "Dropdown2",
+      "key": "please_select_an_item_from_the_combo_dro",
+      "label": "Please select an item from the combo/dropdown list",
+      "type": "choice",
+      "section": "Sample Fillable PDF",
+      "label_translated": "Don zaɓar wani abu daga jerin haɗin gwiwa/zaɓi",
+      "explanation": "Don Allah zaɓi wani abu daga jerin zaɓuɓɓukan da aka bayar.",
+      "options": [
+        {
+          "value": "Choice 1",
+          "translated": "Zabi 1"
+        },
+        {
+          "value": "Choice 2",
+          "translated": "Zabi 2"
+        },
+        {
+          "value": "Choice 3",
+          "translated": "Zabi 3"
+        },
+        {
+          "value": "Choice 4",
+          "translated": "Zabi 4"
+        }
+      ],
+      "status": "ok",
+      "error": null,
+      "needs_review": false,
+      "review_reasons": [],
+      "model_reply": "LABEL: Don zaɓar wani abu daga jerin haɗin gwiwa/zaɓi\nEXPLANATION: Don Allah zaɓi wani abu daga jerin zaɓuɓɓukan da aka bayar.\nOPTION 1: Zabi 1\nOPTION 2: Zabi 2\nOPTION 3: Zabi 3\nOPTION 4: Zabi 4",
+      "retried": false,
+      "retry_kept": null,
+      "retry_error": null,
+      "first_reply": null,
+      "first_review_reasons": [],
+      "second_reply": null,
+      "second_review_reasons": [],
+      "review_status": "unreviewed_model_output"
+    },
+    "Option 1+Option 2+Option 3": {
+      "id": "Option 1+Option 2+Option 3",
+      "key": "check_all_that_apply",
+      "label": "Check all that apply",
+      "type": "choice",
+      "section": "Sample Fillable PDF",
+      "label_translated": "Zaɓi duk abin da ya dace",
+      "explanation": "Zaɓi ɗaya ko fiye daga cikin zaɓuɓɓukan da ke ƙasa.",
+      "options": [
+        {
+          "value": "Option 1",
+          "translated": "Zaɓi 1"
+        },
+        {
+          "value": "Option 2",
+          "translated": "Zaɓi 2"
+        },
+        {
+          "value": "Option 3",
+          "translated": "Zaɓi 3"
+        }
+      ],
+      "status": "ok",
+      "error": null,
+      "needs_review": false,
+      "review_reasons": [],
+      "model_reply": "LABEL: Zaɓi duk abin da ya dace\nEXPLANATION: Zaɓi ɗaya ko fiye daga cikin zaɓuɓɓukan da ke ƙasa.\nOPTION 1: Zaɓi 1\nOPTION 2: Zaɓi 2\nOPTION 3: Zaɓi 3",
+      "retried": false,
+      "retry_kept": null,
+      "retry_error": null,
+      "first_reply": null,
+      "first_review_reasons": [],
+      "second_reply": null,
+      "second_review_reasons": [],
+      "review_status": "unreviewed_model_output"
+    },
+    "Name of Dependent": {
+      "id": "Name of Dependent",
+      "key": "name_of_dependent",
+      "label": "Name of Dependent",
+      "type": "text",
+      "section": "Sample Fillable PDF",
+      "label_translated": "Sunan Mai dogaro",
+      "explanation": "Ku shigar da sunan wanda ke dogara da ku.",
+      "options": [],
+      "status": "ok",
+      "error": null,
+      "needs_review": false,
+      "review_reasons": [],
+      "model_reply": "LABEL: Sunan Mai dogaro\nEXPLANATION: Ku shigar da sunan wanda ke dogara da ku.",
+      "retried": false,
+      "retry_kept": null,
+      "retry_error": null,
+      "first_reply": null,
+      "first_review_reasons": [],
+      "second_reply": null,
+      "second_review_reasons": [],
+      "review_status": "unreviewed_model_output"
+    },
+    "Age\t of Dependent": {
+      "id": "Age\t of Dependent",
+      "key": "age_of_dependent",
+      "label": "Age of Dependent",
+      "type": "number",
+      "section": "Sample Fillable PDF",
+      "label_translated": "Shekarun Dogaro",
+      "explanation": "Don Allah a shigar da shekarun wanda kuke kula da shi.",
+      "options": [],
+      "status": "ok",
+      "error": null,
+      "needs_review": false,
+      "review_reasons": [],
+      "model_reply": "LABEL: Shekarun Dogaro\nEXPLANATION: Don Allah a shigar da shekarun wanda kuke kula da shi.",
+      "retried": false,
+      "retry_kept": null,
+      "retry_error": null,
+      "first_reply": null,
+      "first_review_reasons": [],
+      "second_reply": null,
+      "second_review_reasons": [],
+      "review_status": "unreviewed_model_output"
+    }
+  },
+  "skipped": []
+}

@@ -1,0 +1,129 @@
+Full Name
+  label   same    'Cikakken Suna' -> 'Cikakken Suna'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Residential Address
+  label   same    'Adireshin Gida' -> 'Adireshin Gida'   [review: correct]
+  explanation changed
+  checks old: informal address (kake)
+  checks new: -
+Ward/Village/Town
+  label   same    'Ward/Village/Town' -> 'Ward/Village/Town'   [review: wrong]
+  correction 'Unguwa/Kauye/Gari': not matched
+  explanation changed
+  checks old: label left in English; gives an example ('misali'); quotes text not in the field data: 'Abuja'; informal address (ka, kake, kana)
+  checks new: label left in English; informal address (kake)
+Local Government Area
+  label   same    'Yankin Gudanarwa na Gida' -> 'Yankin Gudanarwa na Gida'   [review: correct]
+  explanation changed
+  checks old: gives an example ('misali')
+  checks new: -
+State
+  label   same    'Jihar' -> 'Jihar'   [review: correct]
+  explanation changed
+  checks old: gives an example ('misali'); quotes text not in the field data: 'Lagos'; informal address (kake, kana)
+  checks new: -
+E-mail
+  label   same    'Imel' -> 'Imel'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Date of Birth
+  label   same    'Ranar Haihuwa' -> 'Ranar Haihuwa'   [review: correct]
+  explanation changed
+  checks old: gives a format not in the field data: 'YYYY-MM-DD'
+  checks new: -
+Telephone
+  label   same    'Lambar Waya' -> 'Lambar Waya'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Agric. Business/Farm Address
+  label   same    'Adireshin Kasuwancin Noma/Farm' -> 'Adireshin Kasuwancin Noma/Farm'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Major Commodity Association
+  label   CHANGED 'Babban Kungiyar Kayayyakin Kayayyaki' -> 'Babban Sashen Kasuwanci'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Other Commodity Association
+  label   CHANGED 'Sauran Kungiyoyin Kayayyakin' -> 'Sauran Kayayyakin Haɗin Gwiwa'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+How Long
+  label   same    'Yawan Lokaci' -> 'Yawan Lokaci'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Registration No.
+  label   same    'Rajistar No.' -> 'Rajistar No.'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Rank in the Association
+  label   CHANGED 'Matsayin a cikin Kungiyar' -> 'Matsayin a cikin Ƙungiyar'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)
+  label   CHANGED 'Shin kai mai samar da sabis ne (Mai shigo da noma, dillali, mai sarrafa, mai tallatawa, na sauran (Bayyana))' -> 'Shin ku masu samar da sabis ne (Shigar Noma, Dillali, Mai sarrafa, Mai tallata, Sauran (A bayyana))?'   [review: correct]
+  explanation changed
+  checks old: explanation has more than 2 sentences; informal address in the label (kai); informal address (ka, kai)
+  checks new: informal address (kai)
+Size of Farm(s) /Agric. Business
+  label   CHANGED 'Girman Gona(s) / Kasuwancin Agric.' -> 'Girman Gona(s) / Kasuwancin Noma'   [review: correct]
+  explanation changed
+  checks old: explanation has more than 2 sentences
+  checks new: -
+Type / Livestock
+  label   same    "Nau'in / Dabbobi" -> "Nau'in / Dabbobi"   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Bank Details
+  label   CHANGED 'Banki Bayani' -> 'Bayanan Banki'   [review: awkward]
+  correction 'bayanan banki': matched
+  explanation changed
+  checks old: -
+  checks new: -
+Input Uses - Types, Quantities and Sources
+  label   CHANGED "Shigar Amfani - Nau'o'i, Yawa da Hanyoyin" -> "Shigar da Amfani - Nau'o'i, Yawa da Hanyoyin"   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+Have you ever taken Insurance on your farm or Agric. Business
+  label   CHANGED 'Shin kun taba shigar da inshorar gonar ku ko kasuwancin noma?' -> 'Kuna da ku taba daukar inshora a gonar ku ko kasuwancin noma?'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: quotes text not in the field data: 'eh'
+Next of Kin
+  label   CHANGED 'Mafi kusa da dangi' -> 'Mahaifiyar da ta gabata'   [review: correct]
+  explanation changed
+  checks old: -
+  checks new: -
+
+Totals:
+  fields: 21
+  labels changed: 9
+  explanations changed: 21
+  reviewed correct: label kept: 11
+  reviewed correct: label changed (needs re-review): 8
+  flagged, old: 7
+  flagged, new: 3
+  reviewed wrong: label kept: 1
+  reviewed wrong: label changed (needs re-review): 0
+  corrections matched exactly: 1
+  reviewed awkward: label kept: 0
+  reviewed awkward: label changed (needs re-review): 1
+Check reasons (old -> new):
+  explanation has more than 2 sentences: 2 -> 0
+  gives a format not in the field data: 1 -> 0
+  gives an example: 3 -> 0
+  informal address: 4 -> 2
+  informal address in the label: 1 -> 0
+  label left in English: 1 -> 1
+  quotes text not in the field data: 2 -> 1

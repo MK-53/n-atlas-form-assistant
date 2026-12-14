@@ -1,0 +1,100 @@
+21 of 25 fields are asked; explaining them in Yoruba...
+  [1/21]   33.6s  ok         'Full Name'
+  [2/21]   25.8s  ok         'Residential Address'
+  [3/21]   28.0s  ok         'Ward/Village/Town'
+  [4/21]   31.2s  ok         'Local Government Area'
+  [5/21]   27.7s  ok         'State'
+  [6/21]   32.8s  ok         'E-mail'
+  [7/21]   41.3s  ok         'Date of Birth'
+  [8/21]   43.9s  ok         'Telephone'  (asked again, kept second)
+  [9/21]   33.6s  ok         'Agric. Business/Farm Address'
+  [10/21]   36.1s  ok         'Major Commodity Association'
+  [11/21]   31.4s  ok         'Other Commodity Association'
+  [12/21]   32.8s  ok         'How Long'
+  [13/21]   45.2s  ok         'Registration No.'
+  [14/21]   30.4s  ok         'Rank in the Association'
+  [15/21]   53.4s  ok         'Are you a service provider (Agric input, Dealer, Processor, Marketer, Other (Specify)'
+  [16/21]   48.5s  ok         'Size of Farm(s) /Agric. Business'
+  [17/21]   26.9s  ok         'Type / Livestock'
+  [18/21]   28.1s  ok         'Bank Details'
+  [19/21]   40.5s  ok         'Input Uses - Types, Quantities and Sources'
+  [20/21]   52.4s  ok         'Have you ever taken Insurance on your farm or Agric. Business'
+  [21/21]   39.2s  ok         'Next of Kin'
+
+English label                  | Translated label               | Explanation                                                 
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Full Name                      | Orukọ kikun                    | Fi orukọ rẹ silẹ ni kikun.                                  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Residential Address            | Adirẹsi ibugbe                 | Fi adirẹsi ile rẹ sii ni Yoruba.                            
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Ward/Village/Town              | Àgbègbè/Ìlú/Ìlú                | Kí ni àgbègbè, ìlú, tàbí abúlé rẹ.                          
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Urban/Urban Area'                                          
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Local Government Area          | Àgbègbè Ìjọba Àgbègbè          | Àgbègbè ìjọba tí o ń gbé.                                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+State                          | Ìpínlẹ̀                        | Kí ni ìpínlẹ̀ tí o ti wà.                                   
+-------------------------------+--------------------------------+-------------------------------------------------------------
+E-mail                         | Àdírẹ́sì Ìmèlì                 | Kọ àdírẹ́sì ìmèlì rẹ síbí.                                  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Date of Birth                  | Ọjọ́ Ìbí                       | Ọjọ́, oṣù, àti ọdún ní ìtòlẹ́sẹẹsẹ kankan, pẹ̀lú àwọn nọ́ńbà
+                               |                                | tàbí orúkọ oṣù                                              
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Telephone                      | Tẹlifóònù                      | Tẹ nọmba tẹlifóònù rẹ sii.                                  
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Agric. Business/Farm Address   | Adirẹsi Iṣowo/Adirẹsi Ilẹ      | Kọ adirẹsi ti iṣowo iṣẹ-ogbin rẹ tabi oko rẹ.               
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Business  
+                               |                                | Address/Residential Address'                                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Major Commodity Association    | Àjọ Àkọ́kọ́ Ọjà                | Kí ni ọjà pàtàkì tàbí iṣẹ́ tí o ní í ṣe pẹ̀lú.              
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'First     
+                               |                                | Trade Union'                                                
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Other Commodity Association    | Àwọn ẹgbẹ́ ọjà míì             | Tí o bá ní ìbáṣepọ̀ pẹ̀lú ẹgbẹ́ ọjà míì, kí o sì fi orúkọ   
+                               |                                | rẹ̀ hàn.                                                    
+-------------------------------+--------------------------------+-------------------------------------------------------------
+How Long                       | Bó ṣe pẹ́ tó                   | Kí ni ìgbà tí o ti jẹ́ ọmọ ẹgbẹ́?                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Registration No.               | Nọ́mbà ìforúkọsílẹ̀            | Nọ́mbà kan tí ó ní àwọn nọ́ńbà (àwọn àmì àkópọ̀, àwọn àmì   
+                               |                                | ẹgbẹ̀rún tàbí àmì kan % jẹ́ àfọwọ́si)                       
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Enrollment
+                               |                                | Number'                                                     
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Rank in the Association        | Ipo ninu Ẹgbẹ                  | Sọ ipo rẹ lọwọlọwọ ninu ẹgbẹ.                               
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Are you a service provider     | Ṣé o jẹ́ olùpèsè iṣẹ́          | Kọ́kọ́ orúkọ iṣẹ́ rẹ̀ tàbí irú iṣẹ́ tí o ṣe.                
+(Agric input, Dealer,          | (Ìtẹ́wọ́gbà ọgbin, Dídá,       |                                                             
+Processor, Marketer, Other     | Ilana, Tita, Ìyàtọ̀ (Sọ̀rọ̀))? |                                                             
+(Specify)                      |                                |                                                             
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Are you a 
+                               |                                | service provider (Agriculture, Consulting, Marketing, Sales,
+                               |                                | Voice (Over))?'                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Size of Farm(s) /Agric.        | Iwọn Ọgbin(s) / Iṣowo Ogbin    | Kí ni iwọn ọgbin(s) tàbí iṣẹ́ iṣẹ́ àgbẹ̀ rẹ?                
+Business                       |                                |                                                             
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Agricultural Productivity / Agricultural Commerce'         
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Type / Livestock               | Iru/Ẹran                       | Tí o bá mọ irú ẹranko náà, fi irú ẹranko náà sílẹ̀.         
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as 'Type/Meat'
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Bank Details                   | Àlàyé ìforúkọsílẹ̀             | Àlàyé ìforúkọsílẹ̀ rẹ̀                                      
+  NEEDS REVIEW                 | -                              | back-translation differs: the label came back as            
+                               |                                | 'Registration details'                                      
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Input Uses - Types, Quantities | Àwọn ìlò - Irú, Ìwọn àti Àwọn  | Kí ló jẹ́ pé o fẹ́ fi hàn nípa àwọn ìlò tí o fẹ́ ṣe, ìwọ̀n  
+and Sources                    | orísun                         | tí o fẹ́ lo, àti ibi tí o ti rí wọn.                        
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Have you ever taken Insurance  | Nígbà gbogbo, ṣe o ti gba      | Sọ bẹẹni ti o ba ti gba ìdánilójú lórí oko rẹ tàbí ìṣòwò    
+on your farm or Agric.         | ìdánilójú lórí oko rẹ tàbí     | àgbẹ̀ rẹ ní ìgbà kankan.                                    
+Business                       | ìṣòwò àgbẹ̀ rẹ?                |                                                             
+  option: Yes                  | Bẹẹni                          | -                                                           
+  option: No                   | Rara                           | -                                                           
+-------------------------------+--------------------------------+-------------------------------------------------------------
+Next of Kin                    | Àwọn ìbátan tó sunwọ̀n sí i    | Kíyè sí i, fi orúkọ, ìbáṣepọ̀, àti ìbáṣepọ̀ tó wà láàárín   
+                               |                                | àwọn ìbátan rẹ.                                             
+-------------------------------+--------------------------------+-------------------------------------------------------------
+21 fields (21 ok); per field: mean 36.3s, min 25.8s, max 53.4s; total 762.7s.
+8 of 21 flagged needs_review by the automatic checks (see review_reasons).
+4 fields not asked (office use, signature, read-only, hidden...).
+Saved samples/actual_nigerian_forms/afan_explanations_yoruba_v3.json. review_status: unreviewed_model_output - a fluent speaker must check it.
